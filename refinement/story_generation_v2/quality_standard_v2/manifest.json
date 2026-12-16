@@ -1,0 +1,29 @@
+{
+  "snapshot_version": "story-quality-standard-v2",
+  "files": [
+    {
+      "path": "STANDARD.md",
+      "bytes": 2963,
+      "sha256": "7472248e2f727a7712cbed1c083738e096b4d4fd4f1978ace4f10fb1ba0ecbc0"
+    },
+    {
+      "path": "standard.json",
+      "bytes": 7930,
+      "sha256": "a738ff20263af9d0e29cfcd3a6ec1f181c5c95f2d47b08ad8013c49015199c88"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "tools/scope_free_contract.py",
+      "sha256": "c6642bfb7a8003712b636427dbb7f7e8359045fb0731953a843b629634978eb5"
+    },
+    {
+      "path": "tools/build_scope_free.py",
+      "sha256": "2320d0e1fd419ea484e6448de7453cbe406aec4ad951df2d758273336644cac8"
+    },
+    {
+      "path": "refinement/story_generation_v2/quality_standard_v1/manifest.json",
+      "sha256": "076cd423ad4ee7822217dbefbf7a49131b7f42d898d97cc36eaea7fdae01dc5d"
+    }
+  ]
+}

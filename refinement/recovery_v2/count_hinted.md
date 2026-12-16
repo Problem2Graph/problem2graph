@@ -1,0 +1,1 @@
+The document has exactly {objective_count} independently intended structural objective(s). Return the most likely {objective_count} objective tuple(s). Preserve the requested count while selecting only outcomes supported by the document.

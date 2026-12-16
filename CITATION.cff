@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this resource, please cite the matching version."
+title: "Problem2Graph: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations"
+type: dataset
+version: 1.0.1
+url: "https://github.com/Problem2Graph/problem2graph/releases/tag/v1.0.1"
+repository-code: "https://github.com/Problem2Graph/problem2graph"
+authors:
+  - family-names: Bu
+    given-names: Fanchen
+  - family-names: Lee
+    given-names: Soo Yong
+  - family-names: Shin
+    given-names: Kijung

@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GraphFormBench fixed genre library v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "library_version",
+    "status",
+    "shared_interpretation",
+    "genres"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "graphformbench.genre_library.v1"
+    },
+    "library_version": {
+      "const": "genre-library-v2"
+    },
+    "status": {
+      "const": "fixed_internal_genres"
+    },
+    "shared_interpretation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "purpose",
+        "assignment",
+        "semantic_invariants",
+        "generation_parameters",
+        "review"
+      ],
+      "properties": {
+        "purpose": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "assignment": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "semantic_invariants": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "generation_parameters": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "review": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "genres": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "genre_id",
+          "name",
+          "definition",
+          "scope_and_boundaries",
+          "format_conventions",
+          "writing_guidelines"
+        ],
+        "properties": {
+          "genre_id": {
+            "enum": [
+              "operational_email",
+              "team_conversation",
+              "meeting_notes"
+            ]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "definition": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "scope_and_boundaries": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "format_conventions": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "writing_guidelines": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "genre_id": {
+                  "const": "operational_email"
+                }
+              },
+              "required": [
+                "genre_id"
+              ]
+            },
+            "then": {
+              "properties": {
+                "name": {
+                  "const": "Operational email"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "genre_id": {
+                  "const": "team_conversation"
+                }
+              },
+              "required": [
+                "genre_id"
+              ]
+            },
+            "then": {
+              "properties": {
+                "name": {
+                  "const": "Team conversation"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "genre_id": {
+                  "const": "meeting_notes"
+                }
+              },
+              "required": [
+                "genre_id"
+              ]
+            },
+            "then": {
+              "properties": {
+                "name": {
+                  "const": "Meeting notes"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "genre_id": {
+                "const": "operational_email"
+              }
+            },
+            "required": [
+              "genre_id"
+            ]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "genre_id": {
+                "const": "team_conversation"
+              }
+            },
+            "required": [
+              "genre_id"
+            ]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "genre_id": {
+                "const": "meeting_notes"
+              }
+            },
+            "required": [
+              "genre_id"
+            ]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ]
+    }
+  }
+}

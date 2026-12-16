@@ -1,0 +1,93 @@
+{
+  "snapshot_version": "recovery-protocol-v2",
+  "files": [
+    {
+      "path": "PROTOCOL.md",
+      "bytes": 3083,
+      "sha256": "c02539d8940884ba658af0df3ebad5a8dfce6109bc754504926639c4e618089b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 532,
+      "sha256": "e006d3ddfba699799b326a8839be51124ad8b54f0e41b784cb37ffa27500dae3"
+    },
+    {
+      "path": "config.json",
+      "bytes": 2097,
+      "sha256": "4a1b7382f42c57a0ad60d67e9e45215886cc19a8e7eba6545bf5f878c6a068f7"
+    },
+    {
+      "path": "count_hinted.md",
+      "bytes": 237,
+      "sha256": "5667c106eaf79af4b71b6a3bfc17400aac797b907d257b40f5038ab73ea5033e"
+    },
+    {
+      "path": "count_inferred.md",
+      "bytes": 188,
+      "sha256": "eb6027a31423cc2d10c53640c3758127742806381772ec30d133d7ebdd4783dc"
+    },
+    {
+      "path": "judge_response.schema.json",
+      "bytes": 850,
+      "sha256": "c2ebff012467f8ae144564880f4d1ef475069667290ab191ad85bcc1841d9810"
+    },
+    {
+      "path": "meaning_judge.md",
+      "bytes": 2401,
+      "sha256": "8b3467435e8815b3a6de0ea143146e35b86cba0df282b0d6115d88f10f518d21"
+    },
+    {
+      "path": "objective_definitions.json",
+      "bytes": 5706,
+      "sha256": "38ef396172b85e23e0729f453485d4ec3807177b7d80745205b4135c8ecc4918"
+    },
+    {
+      "path": "output.schema.json",
+      "bytes": 3402,
+      "sha256": "8a00742bcbdb310308b3ddfa54f781772689e8b6d49ca6374ab701771d678bf4"
+    },
+    {
+      "path": "solver_shared.md",
+      "bytes": 1723,
+      "sha256": "d3456894e8ba501ba54d37d8826685fc13b920530c10173707c61166f0256582"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "tools/recovery_protocol_v2.py",
+      "sha256": "d79f6d19561459d2dd095a64d44dadc9354344fc3977622710b439fa32487a21"
+    },
+    {
+      "path": "tools/run_recovery_v2.py",
+      "sha256": "d677feb505e9fcde268c5061306b4a2e7a028fb60c8d3e1f3e2a2ae9143f874a"
+    },
+    {
+      "path": "tools/run_story_pilot.py",
+      "sha256": "94871da588b3fdff23fec83a9e46e37a26f5ae98108285f9e770eb95d8bf0c74"
+    },
+    {
+      "path": "graphformbench/story_pilot_clients.py",
+      "sha256": "535c8e8759d173c2b061c036d8cfc6a922c9fbe435886bd3b6a63de20a6a342c"
+    },
+    {
+      "path": "tools/retry_story_pilot.py",
+      "sha256": "1ec3d05cd78e86809f881ce2c555eb945768f70f918aa89917a95f112b3e8a4a"
+    },
+    {
+      "path": "refinement/task_v2/task_output.schema.json",
+      "sha256": "8a00742bcbdb310308b3ddfa54f781772689e8b6d49ca6374ab701771d678bf4"
+    },
+    {
+      "path": "refinement/objective_library_v3/manifest.json",
+      "sha256": "62d310a150ffa6db1be3d1ee8c5470e80d140c609fd024355357fbeeef8a0ae3"
+    },
+    {
+      "path": "refinement/objective_library_v3/objectives.json",
+      "sha256": "103d1b367cb4b7b40b42c4c80828bb02831110ebd417f9a02f914c61721867eb"
+    },
+    {
+      "path": "tools/scope_free_contract.py",
+      "sha256": "c6642bfb7a8003712b636427dbb7f7e8359045fb0731953a843b629634978eb5"
+    }
+  ]
+}

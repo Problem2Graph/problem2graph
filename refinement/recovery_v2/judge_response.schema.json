@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "node_meaning",
+    "edge_meaning"
+  ],
+  "properties": {
+    "node_meaning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "okay",
+        "rationale"
+      ],
+      "properties": {
+        "okay": {
+          "type": "boolean"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    },
+    "edge_meaning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "okay",
+        "rationale"
+      ],
+      "properties": {
+        "okay": {
+          "type": "boolean"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    }
+  }
+}

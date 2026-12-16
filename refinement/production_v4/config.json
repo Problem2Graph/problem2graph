@@ -1,0 +1,35 @@
+{
+  "schema_version": "graphformbench.production_config.v4",
+  "runner_version": "production-controller-v4",
+  "roles": {
+    "writer": "openai",
+    "paraphraser": "anthropic",
+    "refiner": "google"
+  },
+  "models": {
+    "openai": "gpt-6.1-terra",
+    "anthropic": "claude-haiku-5-5",
+    "google": "gemini-3.8-flash"
+  },
+  "reasoning_effort": "medium",
+  "sampling_overrides": null,
+  "max_response_tokens": 8192,
+  "timeout_seconds": 180,
+  "transport_retries": 2,
+  "response_corrections": 2,
+  "repair_requests": 2,
+  "default_authorization": "deny",
+  "hard_cost_cap": null,
+  "schedule": "refinement/objective_combinations_v4/sampling_plan.json",
+  "batch_policy": "18 first, then at most54; explicit run+batch spending approval",
+  "prompt_version": "production-prompts-v3",
+  "quotation_policy": "quotation-evidence-v1",
+  "final_review_fallback": {
+    "provider": "anthropic",
+    "primary": "claude-haiku-5-5",
+    "fallback": "claude-haiku-4-5-20251001",
+    "trigger": "explicit_provider_refusal",
+    "parser": "json-envelope-v1"
+  },
+  "max_http_attempts_per_slot": 128
+}

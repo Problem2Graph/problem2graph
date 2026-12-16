@@ -1,0 +1,1391 @@
+{
+  "schema_version": "graphformbench.application_taxonomy.v1",
+  "taxonomy_version": "taxonomy-v6",
+  "status": "fixed_internal_taxonomy",
+  "interpretation": {
+    "task_scope": "Recover node meaning, edge meaning, and supported structural objective tuples; this is a conceptual graph abstraction rather than a complete executable model of the application.",
+    "assignment_rule": "Assign each scenario by its primary node/edge semantics and represented system function. The six fields are coverage strata, not an exhaustive or uniquely correct ontology.",
+    "abstraction_policy": "All claims are conditional on the declared static binary simple homogeneous graph and scenario scope. Graph paths alone do not establish causal influence, temporal realizability, physical feasibility, biological function, economic outcomes, or operational intervention efficacy.",
+    "objective_policy": "Active construction uses the exhaustive three-field applicability register and conditional combinations. Each story independently supports one to three objective families, directions and decision effects. Domain abstraction boundaries remain unchanged; historical approvals and scores do not transfer.",
+    "grounding_policy": "Each grounding entry records a reference and the claim it supports. Literature-grounded relations and benchmark modeling assumptions are distinguished. Existing direct/mapped objective evidence and review provenance remain in the versioned portfolio.",
+    "evaluation_boundary": "This fixes the internal taxonomy, not the benchmark's empirical validation. Ten baseline development packets remain flagged for reassessment. Existing diagnostic or submitted scores do not automatically evaluate this version."
+  },
+  "fields": [
+    {
+      "field_id": "1",
+      "name": "Infrastructure & Mobility Systems",
+      "definition": "Graph applications involving physical infrastructure and the provision or movement of essential services, people, and goods.",
+      "scope_and_boundaries": "Includes utility, transportation, and freight/logistics systems. Assign physical facilities, routes, and service connections here; economic exchange and production relations belong in Economic & Financial Systems, and logical software or host relations belong in Computing & Cyber Systems.",
+      "grounding": [
+        {
+          "reference": "Newman, M. E. J. 2018. *Networks*. 2nd ed. Oxford: Oxford University Press. https://doi.org/10.1093/oso/9780198805090.001.0001",
+          "supports": "Provides broad network-science context for technological networks. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Barthélemy, Marc. 2011. “Spatial Networks.” *Physics Reports* 499 (1–3): 1–101. https://doi.org/10.1016/j.physrep.2010.11.002",
+          "supports": "Grounds spatial, infrastructure, and transportation network applications. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Friesz, Terry L., and Patrick T. Harker. 1986. “Freight Network Equilibrium: A Review of the State of the Art.” In *Analytical Studies in Transport Economics*, edited by Andrew F. Daughety, 161–206. Cambridge: Cambridge University Press. https://doi.org/10.1017/CBO9780511895913.008",
+          "supports": "Grounds the freight-network component of this field. The exact six-field grouping is a benchmark design choice."
+        }
+      ],
+      "domains": [
+        {
+          "domain_id": "1.1",
+          "name": "Energy & Utility Networks",
+          "definition": "Graph applications representing systems that supply, distribute, or share energy and essential utility services.",
+          "scope_and_boundaries": "Includes transmission-bus topology, engineered water-distribution junctions, and microgrid power-sharing capability. Transport service belongs in Transportation & Mobility Networks; ecosystem river passage belongs in Ecological & Environmental Networks. Binary topology does not supply electrical or hydraulic feasibility.",
+          "grounding": [
+            {
+              "reference": "Chen, Bo, Jianhui Wang, Xiaonan Lu, Chen Chen, and Shijia Zhao. 2021. “Networked Microgrids for Grid Resilience, Robustness, and Efficiency: A Review.” *IEEE Transactions on Smart Grid* 12 (1): 18–32. https://doi.org/10.1109/TSG.2020.3010570",
+              "supports": "Inherited domain-level literature anchor for Energy & Utility Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Pagani, Giuliano Andrea, and Marco Aiello. 2013. “The Power Grid as a Complex Network: A Survey.” *Physica A: Statistical Mechanics and its Applications* 392 (11): 2688–2700. https://doi.org/10.1016/j.physa.2013.01.023",
+              "supports": "Grounds the retained Transmission topology abstraction within this domain. Imported source-to-graph mapping: The review documents graph representations of power grids in which electrical stations/buses are vertices and transmission lines are links. Restricting the vertex definition to transmission buses gives the proposed homogeneous bus-to-bus topology."
+            },
+            {
+              "reference": "Yazdani, Alireza, and Paul Jeffrey. 2011. “Complex Network Analysis of Water Distribution Systems.” *Chaos* 21 (1): 016111. https://doi.org/10.1063/1.3540339",
+              "supports": "Grounds the retained Water distribution abstraction within this domain. Imported source-to-graph mapping: The study represents engineered water-distribution systems as networks of junction vertices connected by pipe links. That directly supports water-distribution junctions as nodes and physical pipes as pairwise edges."
+            },
+            {
+              "reference": "Chen, Bo, Jianhui Wang, Xiaonan Lu, Chen Chen, and Shijia Zhao. 2021. “Networked Microgrids for Grid Resilience, Robustness, and Efficiency: A Review.” *IEEE Transactions on Smart Grid* 12 (1): 18–32. https://doi.org/10.1109/TSG.2020.3010570; Islam, Mojaharul, and Fuwen Yang. 2021. “Control and Optimisation of Networked Microgrids: A Review.” *IET Renewable Power Generation* 15 (6): 1133–1148. https://doi.org/10.1049/rpg2.12111",
+              "supports": "Grounds the retained Networked microgrid power-sharing capability abstraction within this domain. Imported source-to-graph mapping: Chen et al. establishes networked microgrids as autonomous subsystems whose interconnection supports resilience, robustness, and efficiency. Islam and Yang explicitly describe neighboring microgrids connected through electrical links to exchange surplus and shortage power. The scenario therefore represents system-level power-sharing capability between microgrids rather than component-level transmission topology or realized power flow."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "INF-ENU-01",
+              "name": "Transmission topology",
+              "node_meaning": "transmission bus",
+              "edge_meaning": "a physical transmission line directly connects two transmission buses",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Static undirected binary simple graph; collapse parallel circuits to one edge, omit electrical weights, and exclude self-loops.",
+              "grounding": [
+                {
+                  "reference": "Pagani, Giuliano Andrea, and Marco Aiello. 2013. “The Power Grid as a Complex Network: A Survey.” *Physica A: Statistical Mechanics and its Applications* 392 (11): 2688–2700. https://doi.org/10.1016/j.physa.2013.01.023",
+                  "supports": "Imported source-to-graph mapping: The review documents graph representations of power grids in which electrical stations/buses are vertices and transmission lines are links. Restricting the vertex definition to transmission buses gives the proposed homogeneous bus-to-bus topology."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/INF-ENU-01"
+            },
+            {
+              "scenario_id": "INF-ENU-02",
+              "name": "Water distribution",
+              "node_meaning": "water-distribution junction",
+              "edge_meaning": "a pipe directly connects two water-distribution junctions",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Static undirected binary simple graph; collapse parallel pipes, omit diameter/length/flow weights, and exclude self-loops.",
+              "grounding": [
+                {
+                  "reference": "Yazdani, Alireza, and Paul Jeffrey. 2011. “Complex Network Analysis of Water Distribution Systems.” *Chaos* 21 (1): 016111. https://doi.org/10.1063/1.3540339",
+                  "supports": "Imported source-to-graph mapping: The study represents engineered water-distribution systems as networks of junction vertices connected by pipe links. That directly supports water-distribution junctions as nodes and physical pipes as pairwise edges."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/INF-ENU-02"
+            },
+            {
+              "scenario_id": "INF-ENU-04",
+              "name": "Networked microgrid power-sharing capability",
+              "node_meaning": "microgrid",
+              "edge_meaning": "a direct electrical interconnection permits two microgrids to exchange power under the stated operating rules",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Static undirected binary capability graph; retain whether a direct interconnection permits power sharing under the stated operating rules, omit realized flow direction/amount and capacity, collapse redundant parallel interconnections, and exclude self-loops.",
+              "grounding": [
+                {
+                  "reference": "Chen, Bo, Jianhui Wang, Xiaonan Lu, Chen Chen, and Shijia Zhao. 2021. “Networked Microgrids for Grid Resilience, Robustness, and Efficiency: A Review.” *IEEE Transactions on Smart Grid* 12 (1): 18–32. https://doi.org/10.1109/TSG.2020.3010570; Islam, Mojaharul, and Fuwen Yang. 2021. “Control and Optimisation of Networked Microgrids: A Review.” *IET Renewable Power Generation* 15 (6): 1133–1148. https://doi.org/10.1049/rpg2.12111",
+                  "supports": "Imported source-to-graph mapping: Chen et al. establishes networked microgrids as autonomous subsystems whose interconnection supports resilience, robustness, and efficiency. Islam and Yang explicitly describe neighboring microgrids connected through electrical links to exchange surplus and shortage power. The scenario therefore represents system-level power-sharing capability between microgrids rather than component-level transmission topology or realized power flow."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/INF-ENU-04"
+            }
+          ]
+        },
+        {
+          "domain_id": "1.2",
+          "name": "Transportation & Mobility Networks",
+          "definition": "Graph applications representing road and public-transportation connectivity for moving people and vehicles.",
+          "scope_and_boundaries": "Includes road-junction travel, consecutive transit-stop service, and line-to-line transfer capability. These relations have different node meanings and hop interpretations. Freight facility/service relations belong in Freight & Logistics Networks; hop counts do not imply travel time, fare, or physical distance.",
+          "grounding": [
+            {
+              "reference": "Lin, Jingyi, and Yifang Ban. 2013. “Complex Network Topology of Transportation Systems.” *Transport Reviews* 33 (6): 658–685. https://doi.org/10.1080/01441647.2013.848955",
+              "supports": "Inherited domain-level literature anchor for Transportation & Mobility Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Boeing, Geoff. 2017. “OSMnx: New Methods for Acquiring, Constructing, Analyzing, and Visualizing Complex Street Networks.” *Computers, Environment and Urban Systems* 65: 126–139. https://doi.org/10.1016/j.compenvurbsys.2017.05.004",
+              "supports": "Grounds the retained Road topology abstraction within this domain. Imported source-to-graph mapping: Boeing constructs directed drivable street graphs with intersections/dead ends as nodes and street segments as edges, retaining one-way restrictions. Narrowing nodes to road junctions and adding an arc only in a permitted travel direction exactly supports the revised formulation."
+            },
+            {
+              "reference": "General Transit Feed Specification. “Schedule Reference.” https://gtfs.org/documentation/schedule/reference/; Shanmukhappa, Tanuja, Ivan Wang-Hei Ho, and Chi K. Tse. 2018. “Spatial Analysis of Bus Transport Networks Using Network Theory.” *Physica A: Statistical Mechanics and its Applications* 502: 295–314. https://doi.org/10.1016/j.physa.2018.02.111",
+              "supports": "Grounds the retained Transit-stop service abstraction within this domain. Imported source-to-graph mapping: GTFS defines each trip through an ordered `stop_sequence`, so consecutive eligible stop records provide the directed stop-to-stop service relation. The network-analysis paper independently grounds the standard stop-level representation and the use of shortest paths and centrality for operationally meaningful stop analysis. The benchmark retains direction, collapses repeated scheduled services, and deliberately omits time, frequency, distance, and line identity."
+            },
+            {
+              "reference": "Sui, Yi, Fengjing Shao, Xiang Yu, Rencheng Sun, and Shujing Li. 2019. “Public Transport Network Model Based on Layer Operations.” *Physica A: Statistical Mechanics and its Applications* 523: 984–995. https://doi.org/10.1016/j.physa.2019.04.269; Zhao, Fang, and Ike Ubaka. 2004. “Transit Network Optimization—Minimizing Transfers and Optimizing Route Directness.” *Journal of Public Transportation* 7 (1): 63–82. https://doi.org/10.5038/2375-0901.7.1.4",
+              "supports": "Grounds the retained Transit-line transfer abstraction within this domain. Imported source-to-graph mapping: The paper explicitly describes a route/line-level transfer representation in which routes are nodes and links capture non-walking transfers at shared stations or permitted walking transfers. Restricting edges to transfers recognized under the transit system’s rules excludes mere geometric crossings."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "INF-TRM-01",
+              "name": "Road topology",
+              "node_meaning": "road junction",
+              "edge_meaning": "a road segment permits direct travel from road junction i to road junction j; a two-way segment produces reciprocal directed edges",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Static directed binary simple graph; encode a two-way segment by reciprocal arcs, collapse parallel same-direction segments, omit travel-time/distance weights, and exclude self-loops.",
+              "grounding": [
+                {
+                  "reference": "Boeing, Geoff. 2017. “OSMnx: New Methods for Acquiring, Constructing, Analyzing, and Visualizing Complex Street Networks.” *Computers, Environment and Urban Systems* 65: 126–139. https://doi.org/10.1016/j.compenvurbsys.2017.05.004",
+                  "supports": "Imported source-to-graph mapping: Boeing constructs directed drivable street graphs with intersections/dead ends as nodes and street segments as edges, retaining one-way restrictions. Narrowing nodes to road junctions and adding an arc only in a permitted travel direction exactly supports the revised formulation."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/INF-TRM-01"
+            },
+            {
+              "scenario_id": "INF-TRM-02",
+              "name": "Transit-stop service",
+              "node_meaning": "transit stop",
+              "edge_meaning": "a scheduled transit trip serves stop j immediately after stop i in its ordered stop sequence",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Static directed binary simple graph for a declared service schedule and service window; add i-to-j when at least one eligible trip serves stop j immediately after stop i, collapse repeated services, and exclude self-loops.",
+              "grounding": [
+                {
+                  "reference": "General Transit Feed Specification. “Schedule Reference.” https://gtfs.org/documentation/schedule/reference/; Shanmukhappa, Tanuja, Ivan Wang-Hei Ho, and Chi K. Tse. 2018. “Spatial Analysis of Bus Transport Networks Using Network Theory.” *Physica A: Statistical Mechanics and its Applications* 502: 295–314. https://doi.org/10.1016/j.physa.2018.02.111",
+                  "supports": "Imported source-to-graph mapping: GTFS defines each trip through an ordered `stop_sequence`, so consecutive eligible stop records provide the directed stop-to-stop service relation. The network-analysis paper independently grounds the standard stop-level representation and the use of shortest paths and centrality for operationally meaningful stop analysis. The benchmark retains direction, collapses repeated scheduled services, and deliberately omits time, frequency, distance, and line identity."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/INF-TRM-02"
+            },
+            {
+              "scenario_id": "INF-TRM-04",
+              "name": "Transit-line transfer",
+              "node_meaning": "transit line",
+              "edge_meaning": "passengers can transfer between two lines at a designated transfer location under the transit system's rules",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Static undirected binary simple capability graph at a system snapshot; merge multiple qualifying transfer locations into one line pair and exclude self-loops.",
+              "grounding": [
+                {
+                  "reference": "Sui, Yi, Fengjing Shao, Xiang Yu, Rencheng Sun, and Shujing Li. 2019. “Public Transport Network Model Based on Layer Operations.” *Physica A: Statistical Mechanics and its Applications* 523: 984–995. https://doi.org/10.1016/j.physa.2019.04.269; Zhao, Fang, and Ike Ubaka. 2004. “Transit Network Optimization—Minimizing Transfers and Optimizing Route Directness.” *Journal of Public Transportation* 7 (1): 63–82. https://doi.org/10.5038/2375-0901.7.1.4",
+                  "supports": "Imported source-to-graph mapping: The paper explicitly describes a route/line-level transfer representation in which routes are nodes and links capture non-walking transfers at shared stations or permitted walking transfers. Restricting edges to transfers recognized under the transit system’s rules excludes mere geometric crossings."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/INF-TRM-04"
+            }
+          ]
+        },
+        {
+          "domain_id": "1.3",
+          "name": "Freight & Logistics Networks",
+          "definition": "Graph applications representing goods movement, warehouse traversal, and operational order grouping.",
+          "scope_and_boundaries": "Includes parcel-facility service, warehouse travel points, and order similarity used for batching. Passenger mobility belongs in Transportation & Mobility Networks. Firm-to-firm production inputs and country-to-country merchandise exchange belong in Trade & Production Networks, rather than being classified by the transport used.",
+          "grounding": [
+            {
+              "reference": "Hesse, Markus, and Jean-Paul Rodrigue. 2004. “The Transport Geography of Logistics and Freight Distribution.” *Journal of Transport Geography* 12 (3): 171–184. https://doi.org/10.1016/j.jtrangeo.2003.12.004",
+              "supports": "Inherited domain-level literature anchor for Freight & Logistics Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Lin, Cheng-Chang, and Sheu-Hua Chen. 2004. “The Hierarchical Network Design Problem for Time-Definite Express Common Carriers.” *Transportation Research Part B: Methodological* 38 (3): 271–283. https://doi.org/10.1016/S0191-2615(03)00013-4; Jiang, Yuan, Baofeng Sun, Gendao Li, Zhibin Lin, Changxu Zheng, and Xiuxiu Shen. 2017. “Highway Passenger Transport Based Express Parcel Service Network Design: Model and Algorithm.” *Journal of Advanced Transportation* 2017: 1712325. https://doi.org/10.1155/2017/1712325",
+              "supports": "Grounds the retained Parcel service network abstraction within this domain. Imported source-to-graph mapping: The sources describe parcel centers, depots, stations, transshipment centers, and hubs joined by directed line-haul services, with explicit parcel path-selection and service-network-design decisions. A scheduled leg that moves parcels directly between two facilities without an intervening sorting facility therefore defines one capability edge. The binary graph deliberately omits schedule times, cost, capacity, volume, and frequency."
+            },
+            {
+              "reference": "Roodbergen, Kees Jan, and René de Koster. 2001. “Routing Methods for Warehouses with Multiple Cross Aisles.” *International Journal of Production Research* 39 (9): 1865–1883. https://doi.org/10.1080/00207540110028128; Bock, Stefan, Nils Boysen, Rebecca Braken, and Tobias Kroll. 2025. “The Price of Safety: Order Picking in Warehouses with In-House Traffic Regulations.” *IISE Transactions* 57 (10): 1230–1244. https://doi.org/10.1080/24725854.2024.2434922",
+              "supports": "Grounds the retained Warehouse traversal topology abstraction within this domain. Imported source-to-graph mapping: Roodbergen and de Koster establishes routing through aisle and cross-aisle warehouse layouts. Bock et al. converts warehouse layouts into order-picking graphs under traffic rules such as one-way movement, supporting fixed travel points as nodes and permitted directed traversal segments as edges."
+            },
+            {
+              "reference": "Chen, Mu-Chen, and Hsiao-Pin Wu. 2005. “An Association-Based Clustering Approach to Order Batching Considering Customer Demand Patterns.” *Omega* 33 (4): 333–343. https://doi.org/10.1016/j.omega.2004.05.003",
+              "supports": "Grounds the retained Order similarity for batching abstraction within this domain. Imported source-to-graph mapping: Chen and Wu represent customer orders through their requested product items and quantify pairwise order associations for downstream clustering into batches. Applying a named set-overlap coefficient and threshold to requested-SKU sets yields a transparent undirected binary input graph without treating batch membership as the edge."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "INF-FRL-02",
+              "name": "Parcel service network",
+              "node_meaning": "parcel-network facility",
+              "edge_meaning": "at least one scheduled line-haul service directly transports parcels from facility i to facility j without an intervening sorting facility",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Static directed binary simple graph for a published service schedule; merge repeated departures on the same facility pair, omit volume/frequency, and exclude self-loops.",
+              "grounding": [
+                {
+                  "reference": "Lin, Cheng-Chang, and Sheu-Hua Chen. 2004. “The Hierarchical Network Design Problem for Time-Definite Express Common Carriers.” *Transportation Research Part B: Methodological* 38 (3): 271–283. https://doi.org/10.1016/S0191-2615(03)00013-4; Jiang, Yuan, Baofeng Sun, Gendao Li, Zhibin Lin, Changxu Zheng, and Xiuxiu Shen. 2017. “Highway Passenger Transport Based Express Parcel Service Network Design: Model and Algorithm.” *Journal of Advanced Transportation* 2017: 1712325. https://doi.org/10.1155/2017/1712325",
+                  "supports": "Imported source-to-graph mapping: The sources describe parcel centers, depots, stations, transshipment centers, and hubs joined by directed line-haul services, with explicit parcel path-selection and service-network-design decisions. A scheduled leg that moves parcels directly between two facilities without an intervening sorting facility therefore defines one capability edge. The binary graph deliberately omits schedule times, cost, capacity, volume, and frequency."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/INF-FRL-02"
+            },
+            {
+              "scenario_id": "INF-FRL-03",
+              "name": "Warehouse traversal topology",
+              "node_meaning": "warehouse travel point",
+              "edge_meaning": "permitted traversal along one aisle segment leads directly from travel point i to travel point j without an intervening travel point; a two-way segment produces reciprocal directed edges",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Static directed binary simple graph; create reciprocal arcs only for two-way segments, collapse parallel same-direction segments, omit distance, and exclude self-loops.",
+              "grounding": [
+                {
+                  "reference": "Roodbergen, Kees Jan, and René de Koster. 2001. “Routing Methods for Warehouses with Multiple Cross Aisles.” *International Journal of Production Research* 39 (9): 1865–1883. https://doi.org/10.1080/00207540110028128; Bock, Stefan, Nils Boysen, Rebecca Braken, and Tobias Kroll. 2025. “The Price of Safety: Order Picking in Warehouses with In-House Traffic Regulations.” *IISE Transactions* 57 (10): 1230–1244. https://doi.org/10.1080/24725854.2024.2434922",
+                  "supports": "Imported source-to-graph mapping: Roodbergen and de Koster establishes routing through aisle and cross-aisle warehouse layouts. Bock et al. converts warehouse layouts into order-picking graphs under traffic rules such as one-way movement, supporting fixed travel points as nodes and permitted directed traversal segments as edges."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/INF-FRL-03"
+            },
+            {
+              "scenario_id": "INF-FRL-05",
+              "name": "Order similarity for batching",
+              "node_meaning": "customer order",
+              "edge_meaning": "two orders' requested-SKU sets meet a declared overlap-similarity threshold",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Static undirected binary simple graph for a fixed order pool; threshold one named overlap measure, omit similarity weights, and exclude self-comparisons.",
+              "grounding": [
+                {
+                  "reference": "Chen, Mu-Chen, and Hsiao-Pin Wu. 2005. “An Association-Based Clustering Approach to Order Batching Considering Customer Demand Patterns.” *Omega* 33 (4): 333–343. https://doi.org/10.1016/j.omega.2004.05.003",
+                  "supports": "Imported source-to-graph mapping: Chen and Wu represent customer orders through their requested product items and quantify pairwise order associations for downstream clustering into batches. Applying a named set-overlap coefficient and threshold to requested-SKU sets yields a transparent undirected binary input graph without treating batch membership as the edge."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/INF-FRL-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "field_id": "2",
+      "name": "Biological & Ecological Systems",
+      "definition": "Graph applications representing biological organization and ecological interactions across molecular, neural, and environmental scales.",
+      "scope_and_boundaries": "Includes molecular/cellular, neural, and ecological systems. Environmental networks belong here when used to represent ecosystem organization or passage; engineered utility distribution belongs in Infrastructure & Mobility Systems. The graph abstraction does not by itself establish biological function or intervention efficacy.",
+      "grounding": [
+        {
+          "reference": "Barabási, Albert-László, and Zoltán N. Oltvai. 2004. “Network Biology: Understanding the Cell's Functional Organization.” *Nature Reviews Genetics* 5: 101–113. https://doi.org/10.1038/nrg1272",
+          "supports": "Grounds molecular and cellular network applications. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Bullmore, Ed, and Olaf Sporns. 2009. “Complex Brain Networks: Graph Theoretical Analysis of Structural and Functional Systems.” *Nature Reviews Neuroscience* 10: 186–198. https://doi.org/10.1038/nrn2575",
+          "supports": "Grounds neural network applications. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Proulx, Stephen R., Daniel E. L. Promislow, and Patrick C. Phillips. 2005. “Network Thinking in Ecology and Evolution.” *Trends in Ecology & Evolution* 20 (6): 345–353. https://doi.org/10.1016/j.tree.2005.04.004",
+          "supports": "Grounds network applications in ecology and evolution. The exact six-field grouping is a benchmark design choice."
+        }
+      ],
+      "domains": [
+        {
+          "domain_id": "2.1",
+          "name": "Molecular & Cellular Networks",
+          "definition": "Graph applications representing molecular and cellular interaction, regulation, and biochemical organization.",
+          "scope_and_boundaries": "The retained abstractions distinguish protein physical interaction, inter-gene transcriptional regulation, and projected metabolite conversion relations. Neuron/brain-region relations belong in Neural Connectivity Networks; species/landscape relations belong in Ecological & Environmental Networks. Pairwise projection is not a full biochemical model.",
+          "grounding": [
+            {
+              "reference": "Barabási, Albert-László, and Zoltán N. Oltvai. 2004. “Network Biology: Understanding the Cell's Functional Organization.” *Nature Reviews Genetics* 5: 101–113. https://doi.org/10.1038/nrg1272",
+              "supports": "Inherited domain-level literature anchor for Molecular & Cellular Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Barabási, Albert-László, and Zoltán N. Oltvai. 2004. “Network Biology: Understanding the Cell’s Functional Organization.” *Nature Reviews Genetics* 5: 101–113. https://doi.org/10.1038/nrg1272",
+              "supports": "Grounds the retained Protein physical interaction abstraction within this domain. Imported source-to-graph mapping: The review treats protein-interaction networks with proteins as nodes and experimentally documented physical protein–protein interactions as links, distinct from broader functional association. This directly supports the homogeneous pairwise abstraction."
+            },
+            {
+              "reference": "Karlebach, Guy, and Ron Shamir. 2008. “Modelling and Analysis of Gene Regulatory Networks.” *Nature Reviews Molecular Cell Biology* 9: 770–780. https://doi.org/10.1038/nrm2503; Schlitt, Thomas, and Alvis Brazma. 2007. “Current Approaches to Gene Regulatory Network Modelling.” *BMC Bioinformatics* 8 (Suppl 6): S9. https://doi.org/10.1186/1471-2105-8-S6-S9; Salgado, Heladia, Irma Martínez-Flores, Víctor H. Bustamante, Kevin Alquicira-Hernández, Jair S. García-Sotelo, Delfino García-Alonso, and Julio Collado-Vides. 2018. “Using RegulonDB, the *Escherichia coli* K-12 Gene Regulatory Transcriptional Network Database.” *Current Protocols in Bioinformatics* 61 (1): 1.32.1–1.32.30. https://doi.org/10.1002/cpbi.43",
+              "supports": "Grounds the retained Gene regulatory network abstraction within this domain. Imported source-to-graph mapping: The literature supports genes and their encoded regulatory products as sources of directed transcriptional control over target genes. Projecting the regulatory product encoded by gene `i` back to source gene `i` yields the stated gene-to-gene edge `i→j`; organism, condition, and evidence-source choices remain explicit downstream inputs."
+            },
+            {
+              "reference": "Pearcy, Nicole, Jonathan J. Crofts, and Nadia Chuzhanova. 2015. “Network Motif Frequency Vectors Reveal Evolving Metabolic Network Organisation.” *Molecular BioSystems* 11 (1): 77–85. https://doi.org/10.1039/C4MB00430B",
+              "supports": "Grounds the retained Metabolic conversion abstraction within this domain. The source supports metabolite substrate/product graph projection. The enabled-pair intervention model is an explicit benchmark abstraction; the reference is not evidence that graph paths establish biochemical feasibility."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "BIO-MOL-01",
+              "name": "Protein physical interaction",
+              "node_meaning": "protein",
+              "edge_meaning": "two distinct protein species have a documented pairwise physical interaction",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Static undirected binary simple graph for a declared evidence database/release; collapse repeated assays, omit confidence/strength, and exclude self-interactions.",
+              "grounding": [
+                {
+                  "reference": "Barabási, Albert-László, and Zoltán N. Oltvai. 2004. “Network Biology: Understanding the Cell’s Functional Organization.” *Nature Reviews Genetics* 5: 101–113. https://doi.org/10.1038/nrg1272",
+                  "supports": "Imported source-to-graph mapping: The review treats protein-interaction networks with proteins as nodes and experimentally documented physical protein–protein interactions as links, distinct from broader functional association. This directly supports the homogeneous pairwise abstraction."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/BIO-MOL-01"
+            },
+            {
+              "scenario_id": "BIO-MOL-02",
+              "name": "Gene regulatory network",
+              "node_meaning": "gene",
+              "edge_meaning": "a regulatory product encoded by gene i directly regulates transcription of gene j",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Static directed binary simple graph of inter-gene transcriptional regulation for a specified organism, condition, and evidence source; collapse repeated evidence for the same ordered gene pair.",
+              "grounding": [
+                {
+                  "reference": "Karlebach, Guy, and Ron Shamir. 2008. “Modelling and Analysis of Gene Regulatory Networks.” *Nature Reviews Molecular Cell Biology* 9: 770–780. https://doi.org/10.1038/nrm2503; Schlitt, Thomas, and Alvis Brazma. 2007. “Current Approaches to Gene Regulatory Network Modelling.” *BMC Bioinformatics* 8 (Suppl 6): S9. https://doi.org/10.1186/1471-2105-8-S6-S9; Salgado, Heladia, Irma Martínez-Flores, Víctor H. Bustamante, Kevin Alquicira-Hernández, Jair S. García-Sotelo, Delfino García-Alonso, and Julio Collado-Vides. 2018. “Using RegulonDB, the *Escherichia coli* K-12 Gene Regulatory Transcriptional Network Database.” *Current Protocols in Bioinformatics* 61 (1): 1.32.1–1.32.30. https://doi.org/10.1002/cpbi.43",
+                  "supports": "Imported source-to-graph mapping: The literature supports genes and their encoded regulatory products as sources of directed transcriptional control over target genes. Projecting the regulatory product encoded by gene `i` back to source gene `i` yields the stated gene-to-gene edge `i→j`; organism, condition, and evidence-source choices remain explicit downstream inputs."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/BIO-MOL-02"
+            },
+            {
+              "scenario_id": "BIO-MOL-03",
+              "name": "Metabolic conversion",
+              "node_meaning": "metabolite",
+              "edge_meaning": "a declared enabled substrate-to-product pair derived from a curated reaction directly links metabolite i to metabolite j",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Model only structural reachability in a static directed binary simple projection of a fixed reaction database. Declare reversible-reaction and currency-metabolite policies; collapse repeated substrate/product pairs and exclude self-loops. The admissible pair library comes from curated reactions. An intervention enables, disables, or protects explicitly declared projected pairs; a simulated disruption removes the specified projected pair or metabolite, not an unspecified biochemical reaction. Enabling a pair is a structural modeling decision and does not assert that an enzyme can implement it. Paths do not establish co-reactant availability, stoichiometric balance, thermodynamic feasibility, flux, or biochemical synthesis. If a task instead removes reactions, it must supply reaction-to-pair provenance and retain a pair while any enabled supporting reaction remains. The current objective uses concern projected-pair interventions only.",
+              "grounding": [
+                {
+                  "reference": "Pearcy, Nicole, Jonathan J. Crofts, and Nadia Chuzhanova. 2015. “Network Motif Frequency Vectors Reveal Evolving Metabolic Network Organisation.” *Molecular BioSystems* 11 (1): 77–85. https://doi.org/10.1039/C4MB00430B",
+                  "supports": "The source supports metabolite substrate/product graph projection. The enabled-pair intervention model is an explicit benchmark abstraction; the reference is not evidence that graph paths establish biochemical feasibility."
+                },
+                {
+                  "reference": "Ravikrishnan, A., Nasre, M., & Raman, K. (2018). Enumerating all possible biosynthetic pathways in metabolic networks. Scientific Reports, 8, 9932. https://doi.org/10.1038/s41598-018-28007-7",
+                  "supports": "Explains that substrate graphs omit multiple-reactant requirements; supports limiting the current graph-path claims to structural projection rather than feasible synthesis."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/BIO-MOL-03"
+            }
+          ]
+        },
+        {
+          "domain_id": "2.2",
+          "name": "Neural Connectivity Networks",
+          "definition": "Graph applications representing anatomical or model-derived relations among neurons and brain regions.",
+          "scope_and_boundaries": "Distinguishes chemical synapses, tractography-derived regional connectivity, and fitted effective-connectivity parameters. Preserve each scenario's observation/model basis and direction. Structural or fitted paths do not establish neural function, clinical benefit, or a realizable physiological intervention.",
+          "grounding": [
+            {
+              "reference": "Bullmore, Ed, and Olaf Sporns. 2009. “Complex Brain Networks: Graph Theoretical Analysis of Structural and Functional Systems.” *Nature Reviews Neuroscience* 10: 186–198. https://doi.org/10.1038/nrn2575",
+              "supports": "Inherited domain-level literature anchor for Neural Connectivity Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Varshney, Lav R., Beth L. Chen, Eric Paniagua, David H. Hall, and Dmitri B. Chklovskii. 2011. “Structural Properties of the *Caenorhabditis elegans* Neuronal Network.” *PLOS Computational Biology* 7 (2): e1001066. https://doi.org/10.1371/journal.pcbi.1001066",
+              "supports": "Grounds the retained Chemical synapse abstraction within this domain. Imported source-to-graph mapping: The paper constructs a chemical-synapse network whose labeled vertices are neurons and whose directed connections run from presynaptic to postsynaptic neurons. This supplies both the node type and semantic direction of the proposed edge."
+            },
+            {
+              "reference": "Hagmann, Patric, Leila Cammoun, Xavier Gigandet, Reto Meuli, Christopher J. Honey, Van J. Wedeen, and Olaf Sporns. 2008. “Mapping the Structural Core of Human Cerebral Cortex.” *PLOS Biology* 6 (7): e159. https://doi.org/10.1371/journal.pbio.0060159",
+              "supports": "Grounds the retained Tractography-derived structural connectivity abstraction within this domain. Imported source-to-graph mapping: Hagmann et al. parcellate cortex into regions of interest and use diffusion imaging/tractography to reconstruct interregional fiber connections, producing region-by-region connection matrices. Thresholding the named reconstruction pipeline yields the proposed undirected structural edge without claiming direct anatomical observation."
+            },
+            {
+              "reference": "Friston, Karl J., Lee Harrison, and Will Penny. 2003. “Dynamic Causal Modelling.” *NeuroImage* 19 (4): 1273–1302. https://doi.org/10.1016/S1053-8119(03)00202-7",
+              "supports": "Grounds the retained Model-inferred effective connectivity abstraction within this domain. Imported source-to-graph mapping: Dynamic causal modelling specifies regions as interacting system components and estimates directed coupling/influence parameters among them. Retaining a directed region pair only when the named model includes a parameter passing a declared support criterion yields the proposed model-inferred graph."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "BIO-NEU-01",
+              "name": "Chemical synapse",
+              "node_meaning": "neuron",
+              "edge_meaning": "one neuron forms a chemical synapse onto another neuron",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Static directed binary simple graph; collapse multiple synapses between an ordered neuron pair, omit synapse counts, and exclude autapses/self-loops.",
+              "grounding": [
+                {
+                  "reference": "Varshney, Lav R., Beth L. Chen, Eric Paniagua, David H. Hall, and Dmitri B. Chklovskii. 2011. “Structural Properties of the *Caenorhabditis elegans* Neuronal Network.” *PLOS Computational Biology* 7 (2): e1001066. https://doi.org/10.1371/journal.pcbi.1001066",
+                  "supports": "Imported source-to-graph mapping: The paper constructs a chemical-synapse network whose labeled vertices are neurons and whose directed connections run from presynaptic to postsynaptic neurons. This supplies both the node type and semantic direction of the proposed edge."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/BIO-NEU-01"
+            },
+            {
+              "scenario_id": "BIO-NEU-03",
+              "name": "Tractography-derived structural connectivity",
+              "node_meaning": "brain region",
+              "edge_meaning": "a named diffusion-MRI tractography pipeline reconstructs a connection between two regions that satisfies a declared inclusion threshold",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Static undirected binary simple graph for one atlas, tractography pipeline, and threshold; collapse streamline multiplicity, omit weights, and exclude self-loops.",
+              "grounding": [
+                {
+                  "reference": "Hagmann, Patric, Leila Cammoun, Xavier Gigandet, Reto Meuli, Christopher J. Honey, Van J. Wedeen, and Olaf Sporns. 2008. “Mapping the Structural Core of Human Cerebral Cortex.” *PLOS Biology* 6 (7): e159. https://doi.org/10.1371/journal.pbio.0060159",
+                  "supports": "Imported source-to-graph mapping: Hagmann et al. parcellate cortex into regions of interest and use diffusion imaging/tractography to reconstruct interregional fiber connections, producing region-by-region connection matrices. Thresholding the named reconstruction pipeline yields the proposed undirected structural edge without claiming direct anatomical observation."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/BIO-NEU-03"
+            },
+            {
+              "scenario_id": "BIO-NEU-05",
+              "name": "Model-inferred effective connectivity",
+              "node_meaning": "brain region",
+              "edge_meaning": "a named effective-connectivity model includes a statistically supported directed influence parameter from one region to another",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Static directed binary simple graph for one model specification, dataset, and support rule; omit parameter magnitude, collapse repeated estimates, and exclude self-connections.",
+              "grounding": [
+                {
+                  "reference": "Friston, Karl J., Lee Harrison, and Will Penny. 2003. “Dynamic Causal Modelling.” *NeuroImage* 19 (4): 1273–1302. https://doi.org/10.1016/S1053-8119(03)00202-7",
+                  "supports": "Imported source-to-graph mapping: Dynamic causal modelling specifies regions as interacting system components and estimates directed coupling/influence parameters among them. Retaining a directed region pair only when the named model includes a parameter passing a declared support criterion yields the proposed model-inferred graph."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/BIO-NEU-05"
+            }
+          ]
+        },
+        {
+          "domain_id": "2.3",
+          "name": "Ecological & Environmental Networks",
+          "definition": "Graph applications representing ecological interactions, habitat connectivity, and environmental passage.",
+          "scope_and_boundaries": "Includes trophic species interactions, focal-species habitat movement capability, and modeled river-reach passage. Engineered utility networks belong in Energy & Utility Networks. Declared graph paths concern structural access under the scenario assumptions, not quantities of flow or confirmed ecological effects.",
+          "grounding": [
+            {
+              "reference": "Proulx, Stephen R., Daniel E. L. Promislow, and Patrick C. Phillips. 2005. “Network Thinking in Ecology and Evolution.” *Trends in Ecology & Evolution* 20 (6): 345–353. https://doi.org/10.1016/j.tree.2005.04.004",
+              "supports": "Inherited domain-level literature anchor for Ecological & Environmental Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Delmas, Eva, Mathilde Besson, Marie-Hélène Brice, Laura A. Burkle, Giulio V. Dalla Riva, Marie-Josée Fortin, Dominique Gravel, Paulo R. Guimarães Jr., David H. Hembry, Erica A. Newman, Jens M. Olesen, Mathias M. Pires, Justin D. Yeakel, and Timothée Poisot. 2019. “Analysing Ecological Networks of Species Interactions.” *Biological Reviews* 94 (1): 16–36. https://doi.org/10.1111/brv.12433",
+              "supports": "Grounds the retained Food web abstraction within this domain. Imported source-to-graph mapping: The review treats food webs as species-interaction networks linked by trophic consumption. Fixing the convention from consumer species to consumed species makes the edge direction explicit and avoids silently reversing it to energy-flow direction."
+            },
+            {
+              "reference": "Urban, Dean, and Timothy Keitt. 2001. “Landscape Connectivity: A Graph-Theoretic Perspective.” *Ecology* 82 (5): 1205–1218. https://doi.org/10.1890/0012-9658(2001)082%5B1205:LCAGTP%5D2.0.CO;2; Pavlacky, David C., Jr., Hugh P. Possingham, Andrew J. Lowe, Peter J. Prentis, David J. Green, and Anne W. Goldizen. 2012. “Anthropogenic Landscape Change Promotes Asymmetric Dispersal and Limits Regional Patch Occupancy in a Spatially Structured Bird Population.” *Journal of Animal Ecology* 81 (5): 940–952. https://doi.org/10.1111/j.1365-2656.2012.01975.x",
+              "supports": "Grounds the retained Species-specific habitat connectivity abstraction within this domain. Imported source-to-graph mapping: Urban and Keitt explicitly model habitat patches as graph nodes and functional dispersal connections as edges for a focal species. Pavlacky et al. establishes that emigration and immigration between habitat patches can be asymmetric; therefore a named species-specific model can provide directional patch-to-patch dispersal probabilities that are thresholded into arcs."
+            },
+            {
+              "reference": "Brakebill, John W., David M. Wolock, and Steven E. Terziotti. 2011. “Digital Hydrologic Networks Supporting Applications Related to Spatially Referenced Regression Modeling.” *Journal of the American Water Resources Association* 47 (5): 916–932. https://doi.org/10.1111/j.1752-1688.2011.00578.x; Aho, Ken, Cathy Kriloff, Sarah E. Godsey, Rob Ramos, Chris Wheeler, Yaqi You, Sara Warix, DeWayne Derryberry, Sam Zipper, Rebecca L. Hale, Charles T. Bond, and Kevin A. Kuehn. 2023. “Non-Perennial Stream Networks as Directed Acyclic Graphs: The R Package streamDAG.” *Environmental Modelling & Software* 167: 105775. https://doi.org/10.1016/j.envsoft.2023.105775",
+              "supports": "Grounds the retained River flow abstraction within this domain. The sources ground directed immediate reach adjacency and stream-network structure. Binary process-passage availability and complete closure/protection are declared modeling assumptions, not empirical claims established by those references."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "BIO-ECO-01",
+              "name": "Food web",
+              "node_meaning": "species",
+              "edge_meaning": "one species consumes another species",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Static directed binary simple graph for a declared evidence set/time period; collapse repeated feeding observations, omit interaction frequency, and exclude cannibalism self-loops.",
+              "grounding": [
+                {
+                  "reference": "Delmas, Eva, Mathilde Besson, Marie-Hélène Brice, Laura A. Burkle, Giulio V. Dalla Riva, Marie-Josée Fortin, Dominique Gravel, Paulo R. Guimarães Jr., David H. Hembry, Erica A. Newman, Jens M. Olesen, Mathias M. Pires, Justin D. Yeakel, and Timothée Poisot. 2019. “Analysing Ecological Networks of Species Interactions.” *Biological Reviews* 94 (1): 16–36. https://doi.org/10.1111/brv.12433",
+                  "supports": "Imported source-to-graph mapping: The review treats food webs as species-interaction networks linked by trophic consumption. Fixing the convention from consumer species to consumed species makes the edge direction explicit and avoids silently reversing it to energy-flow direction."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/BIO-ECO-01"
+            },
+            {
+              "scenario_id": "BIO-ECO-03",
+              "name": "Species-specific habitat connectivity",
+              "node_meaning": "habitat patch",
+              "edge_meaning": "a named focal-species dispersal model estimates a direct movement probability from habitat patch i to habitat patch j that meets a declared threshold",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Static directed binary simple graph for one focal species, landscape snapshot, model, and probability threshold; omit probability weights and exclude self-loops.",
+              "grounding": [
+                {
+                  "reference": "Urban, Dean, and Timothy Keitt. 2001. “Landscape Connectivity: A Graph-Theoretic Perspective.” *Ecology* 82 (5): 1205–1218. https://doi.org/10.1890/0012-9658(2001)082%5B1205:LCAGTP%5D2.0.CO;2; Pavlacky, David C., Jr., Hugh P. Possingham, Andrew J. Lowe, Peter J. Prentis, David J. Green, and Anne W. Goldizen. 2012. “Anthropogenic Landscape Change Promotes Asymmetric Dispersal and Limits Regional Patch Occupancy in a Spatially Structured Bird Population.” *Journal of Animal Ecology* 81 (5): 940–952. https://doi.org/10.1111/j.1365-2656.2012.01975.x",
+                  "supports": "Imported source-to-graph mapping: Urban and Keitt explicitly model habitat patches as graph nodes and functional dispersal connections as edges for a focal species. Pavlacky et al. establishes that emigration and immigration between habitat patches can be asymmetric; therefore a named species-specific model can provide directional patch-to-patch dispersal probabilities that are thresholded into arcs."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/BIO-ECO-03"
+            },
+            {
+              "scenario_id": "BIO-ECO-05",
+              "name": "River flow",
+              "node_meaning": "river reach",
+              "edge_meaning": "modeled passage from river reach i directly downstream to adjacent reach j at their shared junction is available under the declared conditions",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Use a static directed binary simple DAG of river reaches, with passage allowed only between immediately downstream adjacent reaches at a shared junction. The underlying geographic adjacency is fixed. The evaluated graph is its declared active-passage subgraph for one stated process. For this idealized structural model, a specified complete closure disables the declared passage arc or reach and its incident arcs; protection prevents the explicitly specified modeled loss. These operations do not assert that the physical junction disappears. A barrier counts only under an explicit assumption that it completely blocks the modeled process at that passage. Remediation without a passage change is not a graph edit. Flow quantities, contaminant concentration, organism behavior, partial permeability, hydraulic feasibility, and intervention efficacy are outside the abstraction. Omit flow/length weights and self-loops.",
+              "grounding": [
+                {
+                  "reference": "Brakebill, John W., David M. Wolock, and Steven E. Terziotti. 2011. “Digital Hydrologic Networks Supporting Applications Related to Spatially Referenced Regression Modeling.” *Journal of the American Water Resources Association* 47 (5): 916–932. https://doi.org/10.1111/j.1752-1688.2011.00578.x; Aho, Ken, Cathy Kriloff, Sarah E. Godsey, Rob Ramos, Chris Wheeler, Yaqi You, Sara Warix, DeWayne Derryberry, Sam Zipper, Rebecca L. Hale, Charles T. Bond, and Kevin A. Kuehn. 2023. “Non-Perennial Stream Networks as Directed Acyclic Graphs: The R Package streamDAG.” *Environmental Modelling & Software* 167: 105775. https://doi.org/10.1016/j.envsoft.2023.105775",
+                  "supports": "The sources ground directed immediate reach adjacency and stream-network structure. Binary process-passage availability and complete closure/protection are declared modeling assumptions, not empirical claims established by those references."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/BIO-ECO-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "field_id": "3",
+      "name": "Social & Institutional Systems",
+      "definition": "Graph applications representing interpersonal, organizational, and political relationships among people and institutional actors.",
+      "scope_and_boundaries": "Includes personal ties and interactions, organizational authority/advice/collaboration, and political cooperation or coercion. Assign by the social or institutional relation, rather than an actor's industry. Economic transactions belong in Economic & Financial Systems; institutional news-content attribution belongs in Information & Knowledge Systems.",
+      "grounding": [
+        {
+          "reference": "Borgatti, Stephen P., Ajay Mehra, Daniel J. Brass, and Giuseppe Labianca. 2009. “Network Analysis in the Social Sciences.” *Science* 323 (5916): 892–895. https://doi.org/10.1126/science.1165821",
+          "supports": "Grounds social-network analysis as an application area. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Brass, Daniel J. 2022. “New Developments in Social Network Analysis.” *Annual Review of Organizational Psychology and Organizational Behavior* 9: 225–246. https://doi.org/10.1146/annurev-orgpsych-012420-090628",
+          "supports": "Grounds organizational-network applications. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Ward, Michael D., Katherine Stovel, and Audrey Sacks. 2011. “Network Analysis and Political Science.” *Annual Review of Political Science* 14: 245–264. https://doi.org/10.1146/annurev.polisci.12.040907.115949",
+          "supports": "Grounds political-network applications. The exact six-field grouping is a benchmark design choice."
+        }
+      ],
+      "domains": [
+        {
+          "domain_id": "3.1",
+          "name": "Interpersonal & Online Social Networks",
+          "definition": "Graph applications representing personal social ties, proximity interactions, and platform-account resharing relations.",
+          "scope_and_boundaries": "Includes friendship nominations, recorded face-to-face encounters, and original-author/reposter attribution between social-media accounts. Organizational authority and professional collaboration belong in Organizational & Collaboration Networks; article attribution between news outlets belongs in Web & Media Networks. Contact and attribution paths are not evidence of actual transmission.",
+          "grounding": [
+            {
+              "reference": "Borgatti, Stephen P., Ajay Mehra, Daniel J. Brass, and Giuseppe Labianca. 2009. “Network Analysis in the Social Sciences.” *Science* 323 (5916): 892–895. https://doi.org/10.1126/science.1165821",
+              "supports": "Inherited domain-level literature anchor for Interpersonal & Online Social Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Moody, James. 2001. “Race, School Integration, and Friendship Segregation in America.” *American Journal of Sociology* 107 (3): 679–716. https://doi.org/10.1086/338954",
+              "supports": "Grounds the retained Friendship nomination abstraction within this domain. Imported source-to-graph mapping: Moody analyzes school friendship networks constructed from students' friendship nominations. A student is therefore a person node, and a nomination by student `i` of student `j` directly supports a directed `i → j` edge without requiring reciprocity."
+            },
+            {
+              "reference": "Barrat, Alain, Ciro Cattuto, Vittoria Colizza, Francesco Gesualdo, Lorenzo Isella, Elisabetta Pandolfi, Juliette-Françoise Pinton, Lorenzo Ravà, Caterina Rizzo, Maria Romano, Julie Stehlé, Alberto E. Tozzi, and Wouter Van den Broeck. 2013. “Empirical Temporal Networks of Face-to-Face Human Interactions.” *The European Physical Journal Special Topics* 222 (6): 1295–1309. https://doi.org/10.1140/epjst/e2013-01927-7",
+              "supports": "Grounds the retained Face-to-face contact abstraction within this domain. Imported source-to-graph mapping: The source treats individuals as participants and sensor-detected face-to-face proximity events as pairwise contacts, and explicitly studies networks aggregated from those events. A person node and an undirected edge for at least one encounter satisfying a declared sensor/duration rule within a fixed window follow directly."
+            },
+            {
+              "reference": "Kwak, Haewoon, Changhyun Lee, Hosung Park, and Sue Moon. 2010. “What Is Twitter, a Social Network or a News Media?” In *Proceedings of the 19th International Conference on World Wide Web*, 591–600. https://doi.org/10.1145/1772690.1772751",
+              "supports": "Grounds the retained Content resharing abstraction within this domain. The source grounds observed original-author/reposter attribution. The current uses are expert-mapped structural audit selections; the source does not establish a forwarding chain or prospective message reach from aggregate paths."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "SOC-IOS-01",
+              "name": "Friendship nomination",
+              "node_meaning": "person",
+              "edge_meaning": "one person nominates another person as a friend under a specified survey",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Use one specified survey wave and roster; collapse duplicate nominations, retain nomination direction, and exclude self-nominations. The result is a static directed simple homogeneous binary graph.",
+              "grounding": [
+                {
+                  "reference": "Moody, James. 2001. “Race, School Integration, and Friendship Segregation in America.” *American Journal of Sociology* 107 (3): 679–716. https://doi.org/10.1086/338954",
+                  "supports": "Imported source-to-graph mapping: Moody analyzes school friendship networks constructed from students' friendship nominations. A student is therefore a person node, and a nomination by student `i` of student `j` directly supports a directed `i → j` edge without requiring reciprocity."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/SOC-IOS-01"
+            },
+            {
+              "scenario_id": "SOC-IOS-02",
+              "name": "Face-to-face contact",
+              "node_meaning": "person",
+              "edge_meaning": "a defined proximity protocol records at least one qualifying encounter between two people within a fixed observation window",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Aggregate qualifying temporal encounters into one undirected binary edge per distinct person pair; discard event order, duration, and repeated-contact counts. This is a static simple projection, not a temporal network and not a claim of friendship or transmission.",
+              "grounding": [
+                {
+                  "reference": "Barrat, Alain, Ciro Cattuto, Vittoria Colizza, Francesco Gesualdo, Lorenzo Isella, Elisabetta Pandolfi, Juliette-Françoise Pinton, Lorenzo Ravà, Caterina Rizzo, Maria Romano, Julie Stehlé, Alberto E. Tozzi, and Wouter Van den Broeck. 2013. “Empirical Temporal Networks of Face-to-Face Human Interactions.” *The European Physical Journal Special Topics* 222 (6): 1295–1309. https://doi.org/10.1140/epjst/e2013-01927-7",
+                  "supports": "Imported source-to-graph mapping: The source treats individuals as participants and sensor-detected face-to-face proximity events as pairwise contacts, and explicitly studies networks aggregated from those events. A person node and an undirected edge for at least one encounter satisfying a declared sensor/duration rule within a fixed window follow directly."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/SOC-IOS-02"
+            },
+            {
+              "scenario_id": "SOC-IOS-05",
+              "name": "Content resharing",
+              "node_meaning": "social-media account",
+              "edge_meaning": "account j uses the platform's explicit reshare mechanism for content originally created by account i",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Use a fixed platform mechanism and observation window. The directed edge runs from original author i to explicit reposter j; aggregate qualifying items to one binary account pair, excluding self-reshares. This is a static simple homogeneous attribution graph. A path may combine different original items and times: it is an attribution-network path, not an observed forwarding chain, proof of exposure, or evidence that one message reached the terminal account. Objective uses select accounts for a retrospective structural audit on the unchanged graph. Declare audit budgets, candidate accounts, and target sets. Hop objectives compare reachable targets only; disconnection is not a shorter path. Do not infer future campaign reach, propagation speed, or causal influence.",
+              "grounding": [
+                {
+                  "reference": "Kwak, Haewoon, Changhyun Lee, Hosung Park, and Sue Moon. 2010. “What Is Twitter, a Social Network or a News Media?” In *Proceedings of the 19th International Conference on World Wide Web*, 591–600. https://doi.org/10.1145/1772690.1772751",
+                  "supports": "The source grounds observed original-author/reposter attribution. The current uses are expert-mapped structural audit selections; the source does not establish a forwarding chain or prospective message reach from aggregate paths."
+                },
+                {
+                  "reference": "Rizoiu et al. (2018). #DebateNight: The Role and Influence of Socialbots on Twitter During the 1st 2016 U.S. Presidential Debate. ICWSM. https://arxiv.org/abs/1802.09808",
+                  "supports": "Distinguishes retweet attribution to the original tweet from the latent forwarding structure; supports the explicit restriction against inferring message diffusion from the aggregate attribution graph."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/SOC-IOS-05"
+            }
+          ]
+        },
+        {
+          "domain_id": "3.2",
+          "name": "Organizational & Collaboration Networks",
+          "definition": "Graph applications representing authority, advice, and collaboration within or across organizations.",
+          "scope_and_boundaries": "Includes direct formal reporting, professional advice seeking, and researcher coauthorship. Personal friendship/proximity belongs in Interpersonal & Online Social Networks; paper-level citation or shared-reference relations belong in Scholarly & Citation Networks. Keep formal authority, informal advice, and publication-based collaboration distinct.",
+          "grounding": [
+            {
+              "reference": "Borgatti, Stephen P., and Pacey C. Foster. 2003. “The Network Paradigm in Organizational Research: A Review and Typology.” *Journal of Management* 29 (6): 991–1013. https://doi.org/10.1016/S0149-2063(03)00087-4",
+              "supports": "Inherited domain-level literature anchor for Organizational & Collaboration Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Hunter, Starling David, Henrik Bentzen, and Jan Taug. 2020. “On the ‘Missing Link’ between Formal Organization and Informal Social Structure.” *Journal of Organization Design* 9: 13. https://doi.org/10.1186/s41469-020-00076-x",
+              "supports": "Grounds the retained Formal reporting abstraction within this domain. Imported source-to-graph mapping: Hunter et al. represent the formal organization through reporting relationships and chain-of-command steps among organizational actors, including supervisor–subordinate pairs and direct reports. An employee is a node, and employee `i` directly reporting to manager `j` supports the directed edge `i → j` at an organizational snapshot."
+            },
+            {
+              "reference": "Cross, Rob, Stephen P. Borgatti, and Andrew Parker. 2001. “Beyond Answers: Dimensions of the Advice Network.” *Social Networks* 23 (3): 215–235. https://doi.org/10.1016/S0378-8733(01)00041-7",
+              "supports": "Grounds the retained Workplace advice abstraction within this domain. Imported source-to-graph mapping: Cross et al. study advice relations within organizations by identifying whom organizational members turn to for information or professional help. Employees are nodes, and employee `i` naming or recording employee `j` as an advice source supports a directed seeker-to-adviser edge `i → j`."
+            },
+            {
+              "reference": "Newman, M. E. J. 2001. “The Structure of Scientific Collaboration Networks.” *Proceedings of the National Academy of Sciences* 98 (2): 404–409. https://doi.org/10.1073/pnas.98.2.404",
+              "supports": "Grounds the retained Research coauthorship abstraction within this domain. Imported source-to-graph mapping: Newman explicitly constructs scientific collaboration networks in which scientists are connected when they have coauthored one or more papers. Researchers are therefore the nodes, and shared authorship of at least one work in a defined corpus and period gives an undirected edge."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "SOC-ORG-01",
+              "name": "Formal reporting",
+              "node_meaning": "employee",
+              "edge_meaning": "one employee formally reports to another employee at a specified organizational snapshot",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Use one personnel snapshot and direct formal supervisor identifiers; do not add indirect managers, informal influence, or communication. Multiple reporting lines may create multiple outgoing edges, but parallel edges and self-loops are excluded.",
+              "grounding": [
+                {
+                  "reference": "Hunter, Starling David, Henrik Bentzen, and Jan Taug. 2020. “On the ‘Missing Link’ between Formal Organization and Informal Social Structure.” *Journal of Organization Design* 9: 13. https://doi.org/10.1186/s41469-020-00076-x",
+                  "supports": "Imported source-to-graph mapping: Hunter et al. represent the formal organization through reporting relationships and chain-of-command steps among organizational actors, including supervisor–subordinate pairs and direct reports. An employee is a node, and employee `i` directly reporting to manager `j` supports the directed edge `i → j` at an organizational snapshot."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/SOC-ORG-01"
+            },
+            {
+              "scenario_id": "SOC-ORG-03",
+              "name": "Workplace advice",
+              "node_meaning": "employee",
+              "edge_meaning": "one employee identifies another as a source of professional advice under a specified survey or request record",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Fix the organization, survey/request instrument, and observation wave; collapse repeated requests, preserve seeker-to-adviser direction, and exclude self-advice. Generic messaging that does not satisfy the advice criterion is not an edge.",
+              "grounding": [
+                {
+                  "reference": "Cross, Rob, Stephen P. Borgatti, and Andrew Parker. 2001. “Beyond Answers: Dimensions of the Advice Network.” *Social Networks* 23 (3): 215–235. https://doi.org/10.1016/S0378-8733(01)00041-7",
+                  "supports": "Imported source-to-graph mapping: Cross et al. study advice relations within organizations by identifying whom organizational members turn to for information or professional help. Employees are nodes, and employee `i` naming or recording employee `j` as an advice source supports a directed seeker-to-adviser edge `i → j`."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/SOC-ORG-03"
+            },
+            {
+              "scenario_id": "SOC-ORG-04",
+              "name": "Research coauthorship",
+              "node_meaning": "researcher",
+              "edge_meaning": "two distinct researchers coauthor at least one work in a defined corpus and period",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Resolve author identities, fix the publication corpus and window, project each multi-author work to unordered pairs of distinct researchers, collapse repeated collaborations, and discard collaboration counts as weights.",
+              "grounding": [
+                {
+                  "reference": "Newman, M. E. J. 2001. “The Structure of Scientific Collaboration Networks.” *Proceedings of the National Academy of Sciences* 98 (2): 404–409. https://doi.org/10.1073/pnas.98.2.404",
+                  "supports": "Imported source-to-graph mapping: Newman explicitly constructs scientific collaboration networks in which scientists are connected when they have coauthored one or more papers. Researchers are therefore the nodes, and shared authorship of at least one work in a defined corpus and period gives an undirected edge."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/SOC-ORG-04"
+            }
+          ]
+        },
+        {
+          "domain_id": "3.3",
+          "name": "Political & International Relations Networks",
+          "definition": "Graph applications representing cooperation and coercion among lawmakers and states.",
+          "scope_and_boundaries": "Includes legislative cosponsorship, formal mutual-defense commitments, and active state-to-state sanctions. Sanctions belong here by their political/coercive relation, while trade and credit claims belong in Economic & Financial Systems. Formal commitments and structural paths do not establish actual assistance or political outcomes.",
+          "grounding": [
+            {
+              "reference": "Ward, Michael D., Katherine Stovel, and Audrey Sacks. 2011. “Network Analysis and Political Science.” *Annual Review of Political Science* 14: 245–264. https://doi.org/10.1146/annurev.polisci.12.040907.115949",
+              "supports": "Inherited domain-level literature anchor for Political & International Relations Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Fowler, James H. 2006. “Connecting the Congress: A Study of Cosponsorship Networks.” *Political Analysis* 14 (4): 456–487. https://doi.org/10.1093/pan/mpl002",
+              "supports": "Grounds the retained Legislative cosponsorship abstraction within this domain. Imported source-to-graph mapping: Fowler states that a directional link can be drawn from each cosponsor of a bill to its sponsor. Lawmakers are nodes, and lawmaker `i` cosponsoring at least one bill sponsored by lawmaker `j` in a specified session directly gives `i → j`."
+            },
+            {
+              "reference": "Correlates of War Project. 2013. *Formal Alliances (v4.1)*. https://correlatesofwar.org/data-sets/formal-alliances/",
+              "supports": "Grounds the retained Mutual-defense alliance abstraction within this domain. Imported source-to-graph mapping: The authoritative COW alliance data distinguish formal defense pacts from neutrality/nonaggression treaties and ententes and identify member states with effective dates. Countries are nodes, and two distinct countries jointly covered by an active defense pact on the reference date receive an undirected edge."
+            },
+            {
+              "reference": "Morgan, T. Clifton, Navin Bapat, and Yoshiharu Kobayashi. 2014. “Threat and Imposition of Economic Sanctions 1945–2005: Updating the TIES Dataset.” *Conflict Management and Peace Science* 31 (5): 541–558. https://doi.org/10.1177/0738894213520379",
+              "supports": "Grounds the retained Interstate economic sanctions abstraction within this domain. Imported source-to-graph mapping: TIES identifies sanctions cases, senders, targets, and whether sanctions were imposed rather than only threatened. Restricting endpoints to states gives country nodes, with a directed edge `i → j` when sender country `i` imposes or maintains active economic sanctions against target country `j` during the fixed period."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "SOC-POL-01",
+              "name": "Legislative cosponsorship",
+              "node_meaning": "lawmaker",
+              "edge_meaning": "lawmaker i cosponsors at least one bill sponsored by lawmaker j within a specified legislative session",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Fix one legislature/chamber and session, aggregate qualifying bills into one binary directed edge, exclude a bill's sponsor from self-cosponsorship, and do not substitute a shared-bill undirected projection.",
+              "grounding": [
+                {
+                  "reference": "Fowler, James H. 2006. “Connecting the Congress: A Study of Cosponsorship Networks.” *Political Analysis* 14 (4): 456–487. https://doi.org/10.1093/pan/mpl002",
+                  "supports": "Imported source-to-graph mapping: Fowler states that a directional link can be drawn from each cosponsor of a bill to its sponsor. Lawmakers are nodes, and lawmaker `i` cosponsoring at least one bill sponsored by lawmaker `j` in a specified session directly gives `i → j`."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/SOC-POL-01"
+            },
+            {
+              "scenario_id": "SOC-POL-03",
+              "name": "Mutual-defense alliance",
+              "node_meaning": "country",
+              "edge_meaning": "two countries are jointly covered by an active formal mutual-defense pact on the reference date",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Fix the reference date and treaty-type rule, project multilateral defense pacts to unordered country pairs, collapse overlapping pacts, and omit weights and self-loops. Treaty membership denotes a formal commitment, not observed military assistance.",
+              "grounding": [
+                {
+                  "reference": "Correlates of War Project. 2013. *Formal Alliances (v4.1)*. https://correlatesofwar.org/data-sets/formal-alliances/",
+                  "supports": "Imported source-to-graph mapping: The authoritative COW alliance data distinguish formal defense pacts from neutrality/nonaggression treaties and ententes and identify member states with effective dates. Countries are nodes, and two distinct countries jointly covered by an active defense pact on the reference date receive an undirected edge."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/SOC-POL-03"
+            },
+            {
+              "scenario_id": "SOC-POL-05",
+              "name": "Interstate economic sanctions",
+              "node_meaning": "country",
+              "edge_meaning": "country i imposes or maintains active economic sanctions against country j during a fixed period",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Fix a TIES version/window, retain imposed state-to-state sanctions only, preserve sender-to-target direction, collapse simultaneous measures, and exclude IGO-only senders and nonstate-only targets. Severity and duration do not become edge weights.",
+              "grounding": [
+                {
+                  "reference": "Morgan, T. Clifton, Navin Bapat, and Yoshiharu Kobayashi. 2014. “Threat and Imposition of Economic Sanctions 1945–2005: Updating the TIES Dataset.” *Conflict Management and Peace Science* 31 (5): 541–558. https://doi.org/10.1177/0738894213520379",
+                  "supports": "Imported source-to-graph mapping: TIES identifies sanctions cases, senders, targets, and whether sanctions were imposed rather than only threatened. Restricting endpoints to states gives country nodes, with a directed edge `i → j` when sender country `i` imposes or maintains active economic sanctions against target country `j` during the fixed period."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/SOC-POL-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "field_id": "4",
+      "name": "Information & Knowledge Systems",
+      "definition": "Graph applications representing relationships among information-bearing artifacts, media, publications, and linguistic concepts.",
+      "scope_and_boundaries": "Includes web/media, scholarly, and semantic/linguistic networks. Assign by content navigation, attribution, citation, or linguistic relation. Computational execution and security behavior belong in Computing & Cyber Systems; researcher-level social collaboration belongs in Social & Institutional Systems.",
+      "grounding": [
+        {
+          "reference": "Newman, M. E. J. 2003. “The Structure and Function of Complex Networks.” *SIAM Review* 45 (2): 167–256. https://doi.org/10.1137/S003614450342480",
+          "supports": "Provides broad context for information networks. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Fu, J. Sophia. 2016. “Leveraging Social Network Analysis for Research on Journalism in the Information Age.” *Journal of Communication* 66 (2): 299–313. https://doi.org/10.1111/jcom.12212",
+          "supports": "Grounds media and journalism network applications. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Perianes-Rodriguez, Antonio, Ludo Waltman, and Nees Jan van Eck. 2016. “Constructing Bibliometric Networks: A Comparison Between Full and Fractional Counting.” *Journal of Informetrics* 10 (4): 1178–1195. https://doi.org/10.1016/j.joi.2016.10.006",
+          "supports": "Grounds scholarly and bibliometric network construction. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Cong, Jin, and Haitao Liu. 2014. “Approaching Human Language with Complex Networks.” *Physics of Life Reviews* 11 (4): 598–618. https://doi.org/10.1016/j.plrev.2014.04.004",
+          "supports": "Grounds linguistic-network applications. The exact six-field grouping is a benchmark design choice."
+        }
+      ],
+      "domains": [
+        {
+          "domain_id": "4.1",
+          "name": "Web & Media Networks",
+          "definition": "Graph applications representing web navigation and media-content attribution.",
+          "scope_and_boundaries": "Distinguishes hyperlinks, observed immediate page transitions, and original-outlet/republication attribution. Platform-account social resharing belongs in Interpersonal & Online Social Networks; scholarly citation belongs in Scholarly & Citation Networks. Aggregated event paths do not establish a single observed user session or article-forwarding chain.",
+          "grounding": [
+            {
+              "reference": "Park, Han Woo, and Mike Thelwall. 2003. “Hyperlink Analyses of the World Wide Web: A Review.” *Journal of Computer-Mediated Communication* 8 (4). https://doi.org/10.1111/j.1083-6101.2003.tb00223.x",
+              "supports": "Inherited domain-level literature anchor for Web & Media Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Montgomery, Alan L., Shibo Li, Kannan Srinivasan, and John C. Liechty. 2004. “Modeling Online Browsing and Path Analysis Using Clickstream Data.” *Marketing Science* 23 (4): 579–595. https://doi.org/10.1287/mksc.1040.0073",
+              "supports": "Grounds the retained Clickstream navigation abstraction within this domain. Imported source-to-graph mapping: Montgomery et al. define clickstream data as sequences of pages viewed as users navigate a website and analyze page-by-page browsing paths. Web pages are nodes, and an immediate observed transition from page `i` to page `j` in any qualifying session supports `i → j`."
+            },
+            {
+              "reference": "Fleerackers, Alice, Ines Engelmann, Michelle Riedlinger, Kim Osman, Laura Vodden, Katharina Esau, Arjun Srinivas, and Axel Bruns. 2025. “Amplifying the News: An Analysis of the Factors Driving Republication and Facebook Engagement with News.” *Journalism Practice*, published online August 18. https://doi.org/10.1080/17512786.2025.2545440",
+              "supports": "Grounds the retained News republication abstraction within this domain. The source grounds original-publication/republication attribution between outlets. The current objective uses are expert mappings to retrospective graph audit selections, not evidence that partnerships create observed events or that paths transmit one article."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "IKS-WEB-01",
+              "name": "Hyperlink topology",
+              "node_meaning": "web page",
+              "edge_meaning": "one web page contains a direct hyperlink to another web page at a specified crawl snapshot",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Fix the crawl snapshot, canonicalize page URLs, preserve source-to-target direction, collapse multiple links between the same pages, and exclude same-page links. Redirect handling and the crawl boundary must be declared.",
+              "grounding": [
+                {
+                  "reference": "Park, Han Woo, and Mike Thelwall. 2003. “Hyperlink Analyses of the World Wide Web: A Review.” *Journal of Computer-Mediated Communication* 8 (4). https://doi.org/10.1111/j.1083-6101.2003.tb00223.x",
+                  "supports": "Imported source-to-graph mapping: The review treats web objects as nodes and hyperlinks as directed relations extracted by web crawling. At page granularity, a crawled web page is a node and a hyperlink contained in page `i` that targets page `j` gives `i → j`."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/IKS-WEB-01"
+            },
+            {
+              "scenario_id": "IKS-WEB-02",
+              "name": "Clickstream navigation",
+              "node_meaning": "web page",
+              "edge_meaning": "a qualifying user session contains an immediate transition from page i to page j within a fixed observation window",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. State sessionization, page canonicalization, bot filtering, and the fixed observation window; aggregate repeated transitions into a binary directed edge, discard counts/order beyond immediate adjacency, and exclude refresh-based self-transitions.",
+              "grounding": [
+                {
+                  "reference": "Montgomery, Alan L., Shibo Li, Kannan Srinivasan, and John C. Liechty. 2004. “Modeling Online Browsing and Path Analysis Using Clickstream Data.” *Marketing Science* 23 (4): 579–595. https://doi.org/10.1287/mksc.1040.0073",
+                  "supports": "Imported source-to-graph mapping: Montgomery et al. define clickstream data as sequences of pages viewed as users navigate a website and analyze page-by-page browsing paths. Web pages are nodes, and an immediate observed transition from page `i` to page `j` in any qualifying session supports `i → j`."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/IKS-WEB-02"
+            },
+            {
+              "scenario_id": "IKS-WEB-03",
+              "name": "News republication",
+              "node_meaning": "news outlet",
+              "edge_meaning": "outlet j explicitly republishes or reposts an article first published by outlet i under a defined attribution or reprint rule",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Fix the corpus/window and reproducible attribution or licensing rule. Edges run from the original publishing outlet i to explicit republisher j. Aggregate article events to a directed binary simple outlet graph, excluding within-outlet republication. A path can join attribution events for different articles and does not establish a sequential syndication route for one article. The objective uses select origin outlets and attribution paths for a retrospective structural audit on this unchanged graph. Declare audit budgets, candidate origins, and required target outlets. Path distance is unweighted attribution-hop count over reachable endpoints. Neither a future partnership nor a license is an observed republication edge. Actual forwarding, prospective dissemination, timing, exposure, and causal influence are outside this abstraction. Textual similarity alone does not establish an edge.",
+              "grounding": [
+                {
+                  "reference": "Fleerackers, Alice, Ines Engelmann, Michelle Riedlinger, Kim Osman, Laura Vodden, Katharina Esau, Arjun Srinivas, and Axel Bruns. 2025. “Amplifying the News: An Analysis of the Factors Driving Republication and Facebook Engagement with News.” *Journalism Practice*, published online August 18. https://doi.org/10.1080/17512786.2025.2545440",
+                  "supports": "The source grounds original-publication/republication attribution between outlets. The current objective uses are expert mappings to retrospective graph audit selections, not evidence that partnerships create observed events or that paths transmit one article."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/IKS-WEB-03"
+            }
+          ]
+        },
+        {
+          "domain_id": "4.2",
+          "name": "Scholarly & Citation Networks",
+          "definition": "Graph applications representing citation and content relationships among scholarly publications.",
+          "scope_and_boundaries": "Distinguishes direct citations, title/abstract content similarity, and shared-reference bibliographic coupling. Researcher coauthorship belongs in Organizational & Collaboration Networks. Preserve the construction and direction of each relation; content similarity, common references, and direct citation are not interchangeable.",
+          "grounding": [
+            {
+              "reference": "Garfield, Eugene. 1955. “Citation Indexes for Science: A New Dimension in Documentation through Association of Ideas.” *Science* 122 (3159): 108–111. https://doi.org/10.1126/science.122.3159.108",
+              "supports": "Inherited domain-level literature anchor for Scholarly & Citation Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Boyack, Kevin W., and Richard Klavans. 2010. “Co-Citation Analysis, Bibliographic Coupling, and Direct Citation: Which Citation Approach Represents the Research Front Most Accurately?” *Journal of the American Society for Information Science and Technology* 61 (12): 2389–2404. https://doi.org/10.1002/asi.21419",
+              "supports": "Grounds the retained Paper citation abstraction within this domain. Imported source-to-graph mapping: Boyack and Klavans explicitly compare direct citation relations among scholarly documents with bibliographic coupling and co-citation. A scholarly paper is a node, and a reference from citing paper `i` to cited paper `j` directly gives edge `i → j`."
+            },
+            {
+              "reference": "Boyack, Kevin W., David Newman, Russell J. Duhon, Richard Klavans, Michael Patek, Joseph R. Biberstine, Bob Schijvenaars, André Skupin, Nianli Ma, and Katy Börner. 2011. “Clustering More than Two Million Biomedical Publications: Comparing the Accuracies of Nine Text-Based Similarity Approaches.” *PLOS ONE* 6 (3): e18029. https://doi.org/10.1371/journal.pone.0018029",
+              "supports": "Grounds the retained Scholarly-paper content similarity abstraction within this domain. Imported source-to-graph mapping: Boyack et al. explicitly compute TF–IDF cosine similarities from publication title-and-abstract words and use the resulting document similarities for large-scale graph-based clustering. Under the benchmark rule, each scholarly paper is a node; concatenate its title and abstract after one declared preprocessing pipeline, fit TF–IDF on the specified corpus, and connect two distinct papers when cosine similarity meets threshold `τ`."
+            },
+            {
+              "reference": "Kessler, M. M. 1963. “Bibliographic Coupling between Scientific Papers.” *American Documentation* 14 (1): 10–25. https://doi.org/10.1002/asi.5090140103",
+              "supports": "Grounds the retained Bibliographic coupling abstraction within this domain. Imported source-to-graph mapping: Kessler defines bibliographic coupling through references shared by two scientific papers. Scholarly papers are nodes, and two distinct papers receive an undirected edge when the intersection of their reference lists contains at least the declared number `k` of resolved works."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "IKS-SCH-01",
+              "name": "Paper citation",
+              "node_meaning": "scholarly paper",
+              "edge_meaning": "one scholarly paper cites another paper",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Fix the bibliographic corpus and version, resolve paper identities, preserve citing-to-cited direction, collapse duplicate reference records, and exclude malformed self-citations at paper identity level. Citation counts are not weights.",
+              "grounding": [
+                {
+                  "reference": "Boyack, Kevin W., and Richard Klavans. 2010. “Co-Citation Analysis, Bibliographic Coupling, and Direct Citation: Which Citation Approach Represents the Research Front Most Accurately?” *Journal of the American Society for Information Science and Technology* 61 (12): 2389–2404. https://doi.org/10.1002/asi.21419",
+                  "supports": "Imported source-to-graph mapping: Boyack and Klavans explicitly compare direct citation relations among scholarly documents with bibliographic coupling and co-citation. A scholarly paper is a node, and a reference from citing paper `i` to cited paper `j` directly gives edge `i → j`."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/IKS-SCH-01"
+            },
+            {
+              "scenario_id": "IKS-SCH-02",
+              "name": "Scholarly-paper content similarity",
+              "node_meaning": "scholarly paper",
+              "edge_meaning": "cosine similarity between two papers' title-and-abstract TF-IDF vectors under a specified corpus and preprocessing pipeline meets a declared threshold",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Freeze corpus, language policy, title/abstract availability rule, tokenization, case normalization, stop-word/stemming choices, TF–IDF variant, and `τ`. Cosine is symmetric, so the binary edge is undirected; remove self-pairs, collapse duplicates, and do not output similarity weights.",
+              "grounding": [
+                {
+                  "reference": "Boyack, Kevin W., David Newman, Russell J. Duhon, Richard Klavans, Michael Patek, Joseph R. Biberstine, Bob Schijvenaars, André Skupin, Nianli Ma, and Katy Börner. 2011. “Clustering More than Two Million Biomedical Publications: Comparing the Accuracies of Nine Text-Based Similarity Approaches.” *PLOS ONE* 6 (3): e18029. https://doi.org/10.1371/journal.pone.0018029",
+                  "supports": "Imported source-to-graph mapping: Boyack et al. explicitly compute TF–IDF cosine similarities from publication title-and-abstract words and use the resulting document similarities for large-scale graph-based clustering. Under the benchmark rule, each scholarly paper is a node; concatenate its title and abstract after one declared preprocessing pipeline, fit TF–IDF on the specified corpus, and connect two distinct papers when cosine similarity meets threshold `τ`."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/IKS-SCH-02"
+            },
+            {
+              "scenario_id": "IKS-SCH-04",
+              "name": "Bibliographic coupling",
+              "node_meaning": "scholarly paper",
+              "edge_meaning": "two papers share at least a declared number of references",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Fix the corpus and reference-resolution procedure, choose `k`, form unordered distinct-paper pairs, and discard the shared-reference count after thresholding. Coupling is based on outgoing reference lists and is not co-citation.",
+              "grounding": [
+                {
+                  "reference": "Kessler, M. M. 1963. “Bibliographic Coupling between Scientific Papers.” *American Documentation* 14 (1): 10–25. https://doi.org/10.1002/asi.5090140103",
+                  "supports": "Imported source-to-graph mapping: Kessler defines bibliographic coupling through references shared by two scientific papers. Scholarly papers are nodes, and two distinct papers receive an undirected edge when the intersection of their reference lists contains at least the declared number `k` of resolved works."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/IKS-SCH-04"
+            }
+          ]
+        },
+        {
+          "domain_id": "4.3",
+          "name": "Semantic & Linguistic Networks",
+          "definition": "Graph applications representing grammatical, conceptual, and corpus-derived contextual relations among linguistic units.",
+          "scope_and_boundaries": "Includes lemma-level syntactic dependency, synset-level direct hypernymy, and normalized word-type co-occurrence. Keep token/type, lemma and synset identity rules and corpus construction rules scenario-specific. Publication relationships belong in Scholarly & Citation Networks; software execution belongs in Software & Distributed-System Networks. Co-occurrence does not imply grammatical dependency, synonymy or taxonomic entailment.",
+          "grounding": [
+            {
+              "reference": "Cong, Jin, and Haitao Liu. 2014. “Approaching Human Language with Complex Networks.” *Physics of Life Reviews* 11 (4): 598–618. https://doi.org/10.1016/j.plrev.2014.04.004",
+              "supports": "Inherited domain-level literature anchor for Semantic & Linguistic Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Čech, Radek, and Ján Mačutek. 2009. “Word Form and Lemma Syntactic Dependency Networks in Czech: A Comparative Study.” *Glottometrics* 19: 85–98. https://www.cechradek.cz/publ/2009_Cech_Macutek_Word_form_lemma_networks.pdf",
+              "supports": "Grounds the retained Word-type syntactic dependency abstraction within this domain. Imported source-to-graph mapping: Čech and Mačutek construct a corpus-level lemma network from dependency-annotated sentences: nodes are lemmas, lexical tokens are connected by binary dependency relations, and direction runs from the head/governor to its modifier/dependent. The benchmark retains `governor lemma → dependent lemma` when a named parser/scheme observes the relation at least `k` times in the fixed corpus."
+            },
+            {
+              "reference": "Miller, George A. 1995. “WordNet: A Lexical Database for English.” *Communications of the ACM* 38 (11): 39–41. https://doi.org/10.1145/219717.219748",
+              "supports": "Grounds the retained Immediate lexical hypernymy abstraction within this domain. The source grounds synsets and hypernym relations. The declared edge direction is specific-to-general. The curation uses are expert mappings constrained to independently valid direct hypernym assertions."
+            },
+            {
+              "reference": "Mihalcea, Rada, and Paul Tarau. 2004. “TextRank: Bringing Order into Text.” Proceedings of EMNLP, 404–411. https://aclanthology.org/W04-3252/.",
+              "supports": "TextRank constructs undirected unweighted lexical-unit co-occurrence graphs using a fixed word window and ranks keywords. Normalized word-type identity, sentence boundaries, a count threshold k, and analysis-view operations are explicit benchmark construction choices; this source does not validate every structural objective or intervention."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "IKS-LIN-02",
+              "name": "Word-type syntactic dependency",
+              "node_meaning": "lemma",
+              "edge_meaning": "a named parser identifies the first lemma as syntactic governor of the second at least a declared number of times in a fixed corpus",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Freeze corpus, parser/version, dependency scheme, lemmatizer, and frequency threshold `k`; aggregate token dependencies to directed lemma pairs, exclude same-lemma self-loops, collapse repeated relations, and discard counts and dependency labels.",
+              "grounding": [
+                {
+                  "reference": "Čech, Radek, and Ján Mačutek. 2009. “Word Form and Lemma Syntactic Dependency Networks in Czech: A Comparative Study.” *Glottometrics* 19: 85–98. https://www.cechradek.cz/publ/2009_Cech_Macutek_Word_form_lemma_networks.pdf",
+                  "supports": "Imported source-to-graph mapping: Čech and Mačutek construct a corpus-level lemma network from dependency-annotated sentences: nodes are lemmas, lexical tokens are connected by binary dependency relations, and direction runs from the head/governor to its modifier/dependent. The benchmark retains `governor lemma → dependent lemma` when a named parser/scheme observes the relation at least `k` times in the fixed corpus."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/IKS-LIN-02"
+            },
+            {
+              "scenario_id": "IKS-LIN-03",
+              "name": "Immediate lexical hypernymy",
+              "node_meaning": "lexical concept",
+              "edge_meaning": "synset j is a directly recorded immediate hypernym of synset i",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Use synset identities, a fixed WordNet baseline edition, and a declared part-of-speech relation. The edge is i → j from the more specific concept to its directly recorded more general hypernym; lemma strings are not nodes. Keep direct database pointers, excluding self-loops, duplicates, and inferred transitive ancestors. A curation intervention produces an explicitly edited model from that baseline. Every candidate addition must be independently accepted as a valid direct hypernym assertion under the curation rules; shorter paths alone do not justify adding a semantically unsupported shortcut. Keep the declared hierarchy constraints and admissible edit set fixed.",
+              "grounding": [
+                {
+                  "reference": "Miller, George A. 1995. “WordNet: A Lexical Database for English.” *Communications of the ACM* 38 (11): 39–41. https://doi.org/10.1145/219717.219748",
+                  "supports": "The source grounds synsets and hypernym relations. The declared edge direction is specific-to-general. The curation uses are expert mappings constrained to independently valid direct hypernym assertions."
+                },
+                {
+                  "reference": "Princeton WordNet. wninput(5WN), Pointers. https://wordnet.princeton.edu/documentation/wninput5wn",
+                  "supports": "Documents source-to-target semantic pointers and the hypernym pointer type, making the specific-to-general edge orientation explicit."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/IKS-LIN-03"
+            },
+            {
+              "scenario_id": "IKS-LIN-01",
+              "name": "Word co-occurrence",
+              "node_meaning": "normalized word type",
+              "edge_meaning": "two distinct normalized word types have at least a declared number of qualifying token-occurrence pairs within a fixed token-position gap in a fixed corpus",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Freeze corpus snapshot, sentence boundaries, tokenizer/version, normalization, inclusion filters, maximum token-position gap w >= 1 and minimum occurrence-pair count k >= 1. Count each pair of distinct token positions once when they are in the same sentence and their position gap is at most w; overlapping windows do not multiply this count. Merge counts by unordered normalized word-type pair, exclude same-type pairs, and include one edge if its count is at least k; discard counts and labels after inclusion. Model interventions may hide, retain or restore qualifying links in an explicitly declared analysis view over fixed vocabulary, with separately declared availability protection/loss tests; they do not rewrite evidence or create unsupported relations. Paths do not establish syntax, synonymy, entailment or causality.",
+              "grounding": [
+                {
+                  "reference": "Mihalcea, Rada, and Paul Tarau. 2004. “TextRank: Bringing Order into Text.” Proceedings of EMNLP, 404–411. https://aclanthology.org/W04-3252/.",
+                  "supports": "TextRank constructs undirected unweighted lexical-unit co-occurrence graphs using a fixed word window and ranks keywords. Normalized word-type identity, sentence boundaries, a count threshold k, and analysis-view operations are explicit benchmark construction choices; this source does not validate every structural objective or intervention."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/IKS-LIN-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "field_id": "5",
+      "name": "Computing & Cyber Systems",
+      "definition": "Graph applications representing software execution, computing systems, cyber threats, and hardware structure.",
+      "scope_and_boundaries": "Includes software/distributed-system dependencies, security-defined attack or propagation relations, and hardware/circuit connections. Content meaning and citation belong in Information & Knowledge Systems. Physical utility infrastructure belongs in Infrastructure & Mobility Systems; logical computational relations belong here.",
+      "grounding": [
+        {
+          "reference": "Myers, Christopher R. 2003. “Software Systems as Complex Networks: Structure, Function, and Evolvability of Software Collaboration Graphs.” *Physical Review E* 68 (4): 046116. https://doi.org/10.1103/PhysRevE.68.046116",
+          "supports": "Grounds software-system graph applications. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Wachter, Jasmin. 2023. “Graph Models for Cybersecurity—A Survey.” arXiv:2311.10050. https://doi.org/10.48550/arXiv.2311.10050",
+          "supports": "Grounds cybersecurity graph models. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "El Sayed, Ziad, Zeng Wang, Hana Selmani, Johann Knechtel, Ozgur Sinanoglu, and Lilas Alrahis. 2026. “Graph Neural Networks for Integrated Circuit Design, Reliability, and Security: Survey and Tool.” *ACM Computing Surveys* 58 (4): Article 102, 1–44. https://doi.org/10.1145/3769081",
+          "supports": "Grounds integrated-circuit graph applications. The exact six-field grouping is a benchmark design choice."
+        }
+      ],
+      "domains": [
+        {
+          "domain_id": "5.1",
+          "name": "Software & Distributed-System Networks",
+          "definition": "Graph applications representing dependency, invocation, and request relations among software and distributed-system components.",
+          "scope_and_boundaries": "Distinguishes package-release manifest dependencies, statically possible direct function calls, and observed microservice requests. Security-defined attacker or autonomous-malware capability belongs in Cybersecurity Networks. Static possibility and observed runtime events are different relations and do not establish every possible execution or failure sequence.",
+          "grounding": [
+            {
+              "reference": "Šubelj, Lovro, and Marko Bajec. 2012. “Software Systems through Complex Networks Science: Review, Analysis and Applications.” *CoRR* abs/1208.2518. https://arxiv.org/abs/1208.2518",
+              "supports": "Inherited domain-level literature anchor for Software & Distributed-System Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Riivo Kikas, Georgios Gousios, Marlon Dumas, and Dietmar Pfahl. 2017. “Structure and Evolution of Package Dependency Networks.” *Proceedings of the 14th Working Conference on Mining Software Repositories (MSR 2017)*, 102–112. [https://doi.org/10.1109/MSR.2017.55](https://doi.org/10.1109/MSR.2017.55).",
+              "supports": "Grounds the retained Package-release dependency abstraction within this domain. Imported source-to-graph mapping: Kikas et al. model package ecosystems as dependency networks and retain version-level information, directly supporting package-release nodes and declared dependency relations. GraphFormBench fixes an ecosystem snapshot and resolver, then directs an edge from a dependent release to the release selected for one declared direct dependency; transitive dependencies are not edges."
+            },
+            {
+              "reference": "Gail C. Murphy, David Notkin, and Erica S.-C. Lan. 1996. “An Empirical Study of Static Call Graph Extractors.” *Proceedings of the 18th International Conference on Software Engineering (ICSE 1996)*, 90–99. [https://doi.org/10.1145/263699.263712](https://doi.org/10.1145/263699.263712).",
+              "supports": "Grounds the retained Static function call abstraction within this domain. Imported source-to-graph mapping: Murphy et al. define call graphs as calls among program entities and show that extraction results depend on the selected static-analysis procedure. This motivates function nodes and a conservative caller-to-callee may-call edge at one source revision, with the analyzer named in each story."
+            },
+            {
+              "reference": "Xiaofeng Guo, Xin Peng, Hanzhang Wang, Wanxue Li, Huai Jiang, Dan Ding, Tao Xie, and Liangfei Su. 2020. “Graph-Based Trace Analysis for Microservice Architecture Understanding and Problem Diagnosis.” *Proceedings of the 28th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2020)*, 1387–1397. [https://doi.org/10.1145/3368089.3417066](https://doi.org/10.1145/3368089.3417066).",
+              "supports": "Grounds the retained Microservice request abstraction within this domain. Imported source-to-graph mapping: Guo et al. construct graph-based representations from production microservice traces at eBay and use them to visualize service dependencies and diagnose failures. GraphFormBench aggregates runtime instances to logical microservice identities and records sender-to-receiver adjacency when at least one direct traced request occurs in the fixed window."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "CCS-SDS-01",
+              "name": "Package-release dependency",
+              "node_meaning": "package release",
+              "edge_meaning": "release i's manifest declares a direct dependency that resolves to release j under a fixed ecosystem snapshot and named dependency class",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over package releases; duplicate dependency declarations collapse, dependency classes and resolution policy are fixed, and self-dependencies are excluded.",
+              "grounding": [
+                {
+                  "reference": "Riivo Kikas, Georgios Gousios, Marlon Dumas, and Dietmar Pfahl. 2017. “Structure and Evolution of Package Dependency Networks.” *Proceedings of the 14th Working Conference on Mining Software Repositories (MSR 2017)*, 102–112. [https://doi.org/10.1109/MSR.2017.55](https://doi.org/10.1109/MSR.2017.55).",
+                  "supports": "Imported source-to-graph mapping: Kikas et al. model package ecosystems as dependency networks and retain version-level information, directly supporting package-release nodes and declared dependency relations. GraphFormBench fixes an ecosystem snapshot and resolver, then directs an edge from a dependent release to the release selected for one declared direct dependency; transitive dependencies are not edges."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/CCS-SDS-01"
+            },
+            {
+              "scenario_id": "CCS-SDS-02",
+              "name": "Static function call",
+              "node_meaning": "software function",
+              "edge_meaning": "a named static-analysis procedure at a specified source revision identifies a direct call site at which function i may invoke function j",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over software functions; multiple call sites collapse to one edge, dynamic observations are not mixed in, and recursive self-calls are excluded under the benchmark’s simple-graph rule.",
+              "grounding": [
+                {
+                  "reference": "Gail C. Murphy, David Notkin, and Erica S.-C. Lan. 1996. “An Empirical Study of Static Call Graph Extractors.” *Proceedings of the 18th International Conference on Software Engineering (ICSE 1996)*, 90–99. [https://doi.org/10.1145/263699.263712](https://doi.org/10.1145/263699.263712).",
+                  "supports": "Imported source-to-graph mapping: Murphy et al. define call graphs as calls among program entities and show that extraction results depend on the selected static-analysis procedure. This motivates function nodes and a conservative caller-to-callee may-call edge at one source revision, with the analyzer named in each story."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/CCS-SDS-02"
+            },
+            {
+              "scenario_id": "CCS-SDS-03",
+              "name": "Microservice request",
+              "node_meaning": "logical microservice",
+              "edge_meaning": "distributed tracing records at least one direct request from service i to service j within a fixed window",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over logical microservices; request counts, latency, endpoints, and repeated spans do not become weights, and same-service calls are excluded.",
+              "grounding": [
+                {
+                  "reference": "Xiaofeng Guo, Xin Peng, Hanzhang Wang, Wanxue Li, Huai Jiang, Dan Ding, Tao Xie, and Liangfei Su. 2020. “Graph-Based Trace Analysis for Microservice Architecture Understanding and Problem Diagnosis.” *Proceedings of the 28th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2020)*, 1387–1397. [https://doi.org/10.1145/3368089.3417066](https://doi.org/10.1145/3368089.3417066).",
+                  "supports": "Imported source-to-graph mapping: Guo et al. construct graph-based representations from production microservice traces at eBay and use them to visualize service dependencies and diagnose failures. GraphFormBench aggregates runtime instances to logical microservice identities and records sender-to-receiver adjacency when at least one direct traced request occurs in the fixed window."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/CCS-SDS-03"
+            }
+          ]
+        },
+        {
+          "domain_id": "5.2",
+          "name": "Cybersecurity Networks",
+          "definition": "Graph applications representing security-defined attacker progression and autonomous malware propagation.",
+          "scope_and_boundaries": "Includes attacker-initiated host movement, complete security-state transitions, and autonomous malware opportunities. Preserve the difference between human-directed attack actions and autonomous propagation. Generic package, call, or request relations belong in Software & Distributed-System Networks unless the edge itself has the stated security semantics.",
+          "grounding": [
+            {
+              "reference": "Yan, Bo, Cheng Yang, Chuan Shi, Yong Fang, Qi Li, Yanfang Ye, and Junping Du. 2023. “Graph Mining for Cybersecurity: A Survey.” *CoRR* abs/2304.00485. https://arxiv.org/abs/2304.00485",
+              "supports": "Inherited domain-level literature anchor for Cybersecurity Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Emilie Purvine, John R. Johnson, and Christopher Lo. 2016. “A Graph-Based Impact Metric for Mitigating Lateral Movement Cyber Attacks.” *Proceedings of the 2016 ACM Workshop on Automated Decision Making for Active Cyber Defense*, 45–52. [https://doi.org/10.1145/2994475.2994476](https://doi.org/10.1145/2994475.2994476).",
+              "supports": "Grounds the retained Lateral-movement opportunity abstraction within this domain. Imported source-to-graph mapping: Purvine et al. define a machine-level dynamic reachability graph for possible adversary paths through vulnerabilities. Here an edge from controlled host i to target host j exists only when a human-directed attacker can perform one permitted authentication, credential-use, remote-execution, or exploit action under the stated capability model; autonomous malware transmission is explicitly excluded."
+            },
+            {
+              "reference": "Oleg Sheyner, Joshua Haines, Somesh Jha, Richard Lippmann, and Jeannette M. Wing. 2002. “Automated Generation and Analysis of Attack Graphs.” *Proceedings of the 2002 IEEE Symposium on Security and Privacy*, 254–265. [https://doi.org/10.1109/SECPRI.2002.1004377](https://doi.org/10.1109/SECPRI.2002.1004377).",
+              "supports": "Grounds the retained Attack-state transition abstraction within this domain. Imported source-to-graph mapping: Sheyner et al. use model checking to generate attack graphs whose paths represent changes in modeled system security state. GraphFormBench uses complete security states as homogeneous nodes and retains a directed edge only when one atomic attack action changes state i into state j."
+            },
+            {
+              "reference": "Alesia Chernikova, Nicolò Gozzi, Simona Boboila, Priyanka Angadi, John Loughner, Matthew Wilden, Nicola Perra, Tina Eliassi-Rad, and Alina Oprea. 2022. “Cyber Network Resilience Against Self-Propagating Malware Attacks.” In *Computer Security – ESORICS 2022*, 531–550. [https://doi.org/10.1007/978-3-031-17140-6_26](https://doi.org/10.1007/978-3-031-17140-6_26).",
+              "supports": "Grounds the retained Malware transmission opportunity abstraction within this domain. Imported source-to-graph mapping: Chernikova et al. model self-propagating malware over real enterprise communication graphs and evaluate node- and edge-hardening defenses. Here an edge i→j means that, once fixed-strain malware is active on i, one stated propagation mechanism can infect j without a new attacker decision; interactive credential use and attacker-directed remote execution are excluded."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "CCS-CYB-02",
+              "name": "Lateral-movement opportunity",
+              "node_meaning": "computing host",
+              "edge_meaning": "an attacker controlling host i can obtain execution on host j through one attacker-initiated authentication, credential-use, or interactive-exploitation action under a fixed security snapshot and attacker-capability model",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple feasibility graph over computing hosts at one security snapshot; vulnerability multiplicity and action costs are discarded, and only distinct host pairs are retained.",
+              "grounding": [
+                {
+                  "reference": "Emilie Purvine, John R. Johnson, and Christopher Lo. 2016. “A Graph-Based Impact Metric for Mitigating Lateral Movement Cyber Attacks.” *Proceedings of the 2016 ACM Workshop on Automated Decision Making for Active Cyber Defense*, 45–52. [https://doi.org/10.1145/2994475.2994476](https://doi.org/10.1145/2994475.2994476).",
+                  "supports": "Imported source-to-graph mapping: Purvine et al. define a machine-level dynamic reachability graph for possible adversary paths through vulnerabilities. Here an edge from controlled host i to target host j exists only when a human-directed attacker can perform one permitted authentication, credential-use, remote-execution, or exploit action under the stated capability model; autonomous malware transmission is explicitly excluded."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/CCS-CYB-02"
+            },
+            {
+              "scenario_id": "CCS-CYB-03",
+              "name": "Attack-state transition",
+              "node_meaning": "modeled security state",
+              "edge_meaning": "one atomic attack action transforms complete security state i into complete security state j under the attack-graph rules",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over complete states at one fixed abstraction level; multiple action labels between the same state pair collapse, and multi-action paths are not direct edges.",
+              "grounding": [
+                {
+                  "reference": "Oleg Sheyner, Joshua Haines, Somesh Jha, Richard Lippmann, and Jeannette M. Wing. 2002. “Automated Generation and Analysis of Attack Graphs.” *Proceedings of the 2002 IEEE Symposium on Security and Privacy*, 254–265. [https://doi.org/10.1109/SECPRI.2002.1004377](https://doi.org/10.1109/SECPRI.2002.1004377).",
+                  "supports": "Imported source-to-graph mapping: Sheyner et al. use model checking to generate attack graphs whose paths represent changes in modeled system security state. GraphFormBench uses complete security states as homogeneous nodes and retains a directed edge only when one atomic attack action changes state i into state j."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/CCS-CYB-03"
+            },
+            {
+              "scenario_id": "CCS-CYB-05",
+              "name": "Malware transmission opportunity",
+              "node_meaning": "computing host",
+              "edge_meaning": "malware of a fixed strain executing on host i can autonomously infect host j through one supported propagation mechanism under a fixed system snapshot without a new attacker action",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple feasibility graph over hosts at one system snapshot; multiple autonomous mechanisms collapse to one edge, infection events and probabilities are not encoded, and self-infection edges are excluded.",
+              "grounding": [
+                {
+                  "reference": "Alesia Chernikova, Nicolò Gozzi, Simona Boboila, Priyanka Angadi, John Loughner, Matthew Wilden, Nicola Perra, Tina Eliassi-Rad, and Alina Oprea. 2022. “Cyber Network Resilience Against Self-Propagating Malware Attacks.” In *Computer Security – ESORICS 2022*, 531–550. [https://doi.org/10.1007/978-3-031-17140-6_26](https://doi.org/10.1007/978-3-031-17140-6_26).",
+                  "supports": "Imported source-to-graph mapping: Chernikova et al. model self-propagating malware over real enterprise communication graphs and evaluate node- and edge-hardening defenses. Here an edge i→j means that, once fixed-strain malware is active on i, one stated propagation mechanism can infect j without a new attacker decision; interactive credential use and attacker-directed remote execution are excluded."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/CCS-CYB-05"
+            }
+          ]
+        },
+        {
+          "domain_id": "5.3",
+          "name": "Hardware & Circuit Networks",
+          "definition": "Graph applications representing data dependency, on-chip communication, and clock-domain interfaces in hardware.",
+          "scope_and_boundaries": "Distinguishes register-level combinational projection, router-to-router physical channels, and aggregated clock-domain crossings. Logical software calls belong in Software & Distributed-System Networks. Structural paths do not establish sensitizable signal propagation, timing closure, synchronization correctness, or physical design feasibility.",
+          "grounding": [
+            {
+              "reference": "Huang, Guyue, Jingbo Hu, Yifan He, and others. 2021. “Machine Learning for Electronic Design Automation: A Survey.” *ACM Transactions on Design Automation of Electronic Systems* 26 (5): Article 40. https://doi.org/10.1145/3451179",
+              "supports": "Inherited domain-level literature anchor for Hardware & Circuit Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Leonid Azriel and Avi Mendelson. 2023. “Towards Open Scan for the Open-source Hardware.” *IACR Cryptology ePrint Archive*, Paper 2023/1178. [https://eprint.iacr.org/2023/1178](https://eprint.iacr.org/2023/1178). Related peer-reviewed support: Leonid Azriel, Ran Ginosar, Shay Gueron, and Avi Mendelson. 2017. “Using Scan Side Channel to Detect IP Theft.” *IEEE Transactions on Very Large Scale Integration (VLSI) Systems* 25 (12): 3268–3280. [https://doi.org/10.1109/TVLSI.2017.2715188](https://doi.org/10.1109/TVLSI.2017.2715188).",
+              "supports": "Grounds the retained Register-to-register combinational reachability abstraction within this domain. Imported source-to-graph mapping: Azriel and Mendelson define a directed register-dependency graph using combinational paths between register outputs and inputs and distinguish mere structural paths from functional influence. To keep the revised scenario objective and reproducible, GraphFormBench deliberately uses **structural combinational reachability**: i→j exists when a path from register i’s output reaches register j’s input without passing through another register; no sensitization or influence claim is made."
+            },
+            {
+              "reference": "Luca Benini and Giovanni De Micheli. 2002. “Networks on Chips: A New SoC Paradigm.” *Computer* 35 (1): 70–78. [https://doi.org/10.1109/2.976921](https://doi.org/10.1109/2.976921).",
+              "supports": "Grounds the retained Network-on-chip topology abstraction within this domain. Imported source-to-graph mapping: Benini and De Micheli establish the on-chip micronetwork paradigm for communication among system-on-chip components, including router/channel topology. GraphFormBench uses on-chip routers as nodes and directs i→j when one physical channel supports direct flit transmission from i to j."
+            },
+            {
+              "reference": "Julien Schmaltz. 2007. “A Formal Model of Clock Domain Crossing and Automated Verification of Time-Triggered Hardware.” *Formal Methods in Computer-Aided Design (FMCAD 2007)*, 223–230. [https://doi.org/10.1109/FMCAD.2007.2](https://doi.org/10.1109/FMCAD.2007.2).",
+              "supports": "Grounds the retained Clock-domain crossing abstraction within this domain. Imported source-to-graph mapping: Schmaltz formalizes transfers between differently clocked hardware domains and their launch/capture behavior. GraphFormBench applies an explicit one-mode projection: clock domains are nodes, and i→j exists when at least one signal launched by a register clocked in i is captured by a register clocked in j."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "CCS-HWC-02",
+              "name": "Register-to-register combinational reachability",
+              "node_meaning": "register",
+              "edge_meaning": "a structural path carries data launched from register i to an input of register j through combinational logic without passing through another register",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over registers; all intervening combinational gates are projected away, path multiplicity and delay are discarded, and same-register feedback is excluded.",
+              "grounding": [
+                {
+                  "reference": "Leonid Azriel and Avi Mendelson. 2023. “Towards Open Scan for the Open-source Hardware.” *IACR Cryptology ePrint Archive*, Paper 2023/1178. [https://eprint.iacr.org/2023/1178](https://eprint.iacr.org/2023/1178). Related peer-reviewed support: Leonid Azriel, Ran Ginosar, Shay Gueron, and Avi Mendelson. 2017. “Using Scan Side Channel to Detect IP Theft.” *IEEE Transactions on Very Large Scale Integration (VLSI) Systems* 25 (12): 3268–3280. [https://doi.org/10.1109/TVLSI.2017.2715188](https://doi.org/10.1109/TVLSI.2017.2715188).",
+                  "supports": "Imported source-to-graph mapping: Azriel and Mendelson define a directed register-dependency graph using combinational paths between register outputs and inputs and distinguish mere structural paths from functional influence. To keep the revised scenario objective and reproducible, GraphFormBench deliberately uses **structural combinational reachability**: i→j exists when a path from register i’s output reaches register j’s input without passing through another register; no sensitization or influence claim is made."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/CCS-HWC-02"
+            },
+            {
+              "scenario_id": "CCS-HWC-03",
+              "name": "Network-on-chip topology",
+              "node_meaning": "on-chip router",
+              "edge_meaning": "a physical channel supports direct flit transmission from router i to router j",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over routers; parallel virtual channels do not produce parallel edges, a bidirectional link becomes two directed edges, and router self-links are excluded.",
+              "grounding": [
+                {
+                  "reference": "Luca Benini and Giovanni De Micheli. 2002. “Networks on Chips: A New SoC Paradigm.” *Computer* 35 (1): 70–78. [https://doi.org/10.1109/2.976921](https://doi.org/10.1109/2.976921).",
+                  "supports": "Imported source-to-graph mapping: Benini and De Micheli establish the on-chip micronetwork paradigm for communication among system-on-chip components, including router/channel topology. GraphFormBench uses on-chip routers as nodes and directs i→j when one physical channel supports direct flit transmission from i to j."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/CCS-HWC-03"
+            },
+            {
+              "scenario_id": "CCS-HWC-04",
+              "name": "Clock-domain crossing",
+              "node_meaning": "clock domain",
+              "edge_meaning": "at least one signal launched by a register in domain i is captured by a register in domain j",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over clock domains; all register-level crossings between a domain pair collapse, synchronizer details and crossing counts are not weights, and same-domain transfers are excluded.",
+              "grounding": [
+                {
+                  "reference": "Julien Schmaltz. 2007. “A Formal Model of Clock Domain Crossing and Automated Verification of Time-Triggered Hardware.” *Formal Methods in Computer-Aided Design (FMCAD 2007)*, 223–230. [https://doi.org/10.1109/FMCAD.2007.2](https://doi.org/10.1109/FMCAD.2007.2).",
+                  "supports": "Imported source-to-graph mapping: Schmaltz formalizes transfers between differently clocked hardware domains and their launch/capture behavior. GraphFormBench applies an explicit one-mode projection: clock domains are nodes, and i→j exists when at least one signal launched by a register clocked in i is captured by a register clocked in j."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/CCS-HWC-04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "field_id": "6",
+      "name": "Economic & Financial Systems",
+      "definition": "Graph applications representing financial, exchange, production, employment, and skill relationships.",
+      "scope_and_boundaries": "Includes financial institutions, trade/production/resource exchange, and labor/skill systems. Assign by the economic role of the represented relation. Physical transport routes belong in Infrastructure & Mobility Systems; generic interpersonal ties belong in Social & Institutional Systems. Structural scores do not establish economic outcomes or systemic risk.",
+      "grounding": [
+        {
+          "reference": "Emmert-Streib, Frank, Shailesh Tripathi, Olli Yli-Harja, and Matthias Dehmer. 2018. “Understanding the World Economy in Terms of Networks: A Survey of Data-Based Network Science Approaches on Economic Networks.” *Frontiers in Applied Mathematics and Statistics* 4: 37. https://doi.org/10.3389/fams.2018.00037",
+          "supports": "Grounds economic-network applications broadly. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Carvalho, Vasco M., and Alireza Tahbaz-Salehi. 2019. “Production Networks: A Primer.” *Annual Review of Economics* 11: 635–663. https://doi.org/10.1146/annurev-economics-080218-030212",
+          "supports": "Grounds production-network applications. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Summer, Martin. 2013. “Financial Contagion and Network Analysis.” *Annual Review of Financial Economics* 5: 277–297. https://doi.org/10.1146/annurev-financial-110112-120948",
+          "supports": "Grounds financial-network analysis. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Cheng, Siwei, and Barum Park. 2020. “Flows and Boundaries: A Network Approach to Studying Occupational Mobility in the Labor Market.” *American Journal of Sociology* 126 (3): 577–631. https://doi.org/10.1086/712406",
+          "supports": "Grounds occupational-mobility network applications. The exact six-field grouping is a benchmark design choice."
+        },
+        {
+          "reference": "Alabdulkareem, Ahmad, Morgan R. Frank, Lijun Sun, Bedoor AlShebli, César Hidalgo, and Iyad Rahwan. 2018. “Unpacking the Polarization of Workplace Skills.” *Science Advances* 4 (7): eaao6030. https://doi.org/10.1126/sciadv.aao6030",
+          "supports": "Grounds employment-related skill-network applications. The exact six-field grouping is a benchmark design choice."
+        }
+      ],
+      "domains": [
+        {
+          "domain_id": "6.1",
+          "name": "Financial System Networks",
+          "definition": "Graph applications representing financial exposure, payment activity, and portfolio relationships among institutions.",
+          "scope_and_boundaries": "Distinguishes gross interbank credit claims, observed directly settled payments, and thresholded portfolio overlap. These relations do not imply one another or by themselves establish liquidity, contagion, or solvency. Country/firm production exchange belongs in Trade & Production Networks; personal bank-employee ties belong in Social & Institutional Systems.",
+          "grounding": [
+            {
+              "reference": "Glasserman, Paul, and H. Peyton Young. 2016. “Contagion in Financial Networks.” *Journal of Economic Literature* 54 (3): 779–831. https://doi.org/10.1257/jel.20151228",
+              "supports": "Inherited domain-level literature anchor for Financial System Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Juraj Hledik and Riccardo Rastelli. 2023. “A Dynamic Network Model to Measure Exposure Concentration in the Austrian Interbank Market.” *Statistical Methods & Applications* 32: 1695–1722. [https://doi.org/10.1007/s10260-023-00712-2](https://doi.org/10.1007/s10260-023-00712-2). Giulia Iori, Giulia De Masi, Ovidiu Vasile Precup, Giampaolo Gabbi, and Guido Caldarelli. 2008. “A Network Analysis of the Italian Overnight Money Market.” *Journal of Economic Dynamics and Control* 32 (1): 259–278. [https://doi.org/10.1016/j.jedc.2007.01.032](https://doi.org/10.1016/j.jedc.2007.01.032).",
+              "supports": "Grounds the retained Interbank credit claim abstraction within this domain. Imported source-to-graph mapping: Hofert and Scherer define time-indexed interbank-exposure graphs whose nodes are banks and whose directed positive edge values record one bank's claim on another; Iori et al. independently supports creditor–debtor direction in observed interbank lending. GraphFormBench retains only whether a positive gross direct claim exists at the stated date, before applying bilateral or multilateral netting."
+            },
+            {
+              "reference": "Kimmo Soramäki, Morten L. Bech, Jeffrey Arnold, Robert J. Glass, and Walter E. Beyeler. 2007. “The Topology of Interbank Payment Flows.” *Physica A: Statistical Mechanics and Its Applications* 379 (1): 317–333. [https://doi.org/10.1016/j.physa.2006.11.093](https://doi.org/10.1016/j.physa.2006.11.093).",
+              "supports": "Grounds the retained Interbank payment flow abstraction within this domain. Imported source-to-graph mapping: Soramäki et al. analyze payments transferred among commercial banks over the named Fedwire Funds Service during defined observation periods. GraphFormBench similarly directs i→j when bank i sends at least one directly settled payment to bank j through the named settlement system during the fixed window."
+            },
+            {
+              "reference": "Manjin Shao and Hong Fan. 2024. “Identifying the Systemic Importance and Systemic Vulnerability of Financial Institutions Based on Portfolio Similarity Correlation Network.” *EPJ Data Science* 13: 9. [https://doi.org/10.1140/epjds/s13688-024-00449-2](https://doi.org/10.1140/epjds/s13688-024-00449-2).",
+              "supports": "Grounds the retained Portfolio overlap abstraction within this domain. Imported source-to-graph mapping: Shao and Fan make financial institutions the nodes and compute pairwise cosine similarity from the values of their asset portfolios. GraphFormBench produces an undirected binary edge when cosine similarity between same-date asset-holding value vectors meets the declared threshold."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "EFS-FIN-01",
+              "name": "Interbank credit claim",
+              "node_meaning": "bank",
+              "edge_meaning": "bank i holds at least one gross direct interbank credit claim on bank j at a specified balance-sheet date before netting",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over banks; claim values and multiple contracts collapse to existence, netting is explicitly not applied, indirect claims are excluded, and claims within the same consolidated bank are not self-edges.",
+              "grounding": [
+                {
+                  "reference": "Juraj Hledik and Riccardo Rastelli. 2023. “A Dynamic Network Model to Measure Exposure Concentration in the Austrian Interbank Market.” *Statistical Methods & Applications* 32: 1695–1722. [https://doi.org/10.1007/s10260-023-00712-2](https://doi.org/10.1007/s10260-023-00712-2). Giulia Iori, Giulia De Masi, Ovidiu Vasile Precup, Giampaolo Gabbi, and Guido Caldarelli. 2008. “A Network Analysis of the Italian Overnight Money Market.” *Journal of Economic Dynamics and Control* 32 (1): 259–278. [https://doi.org/10.1016/j.jedc.2007.01.032](https://doi.org/10.1016/j.jedc.2007.01.032).",
+                  "supports": "Imported source-to-graph mapping: Hofert and Scherer define time-indexed interbank-exposure graphs whose nodes are banks and whose directed positive edge values record one bank's claim on another; Iori et al. independently supports creditor–debtor direction in observed interbank lending. GraphFormBench retains only whether a positive gross direct claim exists at the stated date, before applying bilateral or multilateral netting."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/EFS-FIN-01"
+            },
+            {
+              "scenario_id": "EFS-FIN-03",
+              "name": "Interbank payment flow",
+              "node_meaning": "bank",
+              "edge_meaning": "bank i sends at least one payment directly settled to bank j within a named settlement system and fixed observation window",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over participating banks; payment volume, value, and repeated transfers do not become weights, off-system correspondent transfers are excluded, and internal transfers are not self-loops.",
+              "grounding": [
+                {
+                  "reference": "Kimmo Soramäki, Morten L. Bech, Jeffrey Arnold, Robert J. Glass, and Walter E. Beyeler. 2007. “The Topology of Interbank Payment Flows.” *Physica A: Statistical Mechanics and Its Applications* 379 (1): 317–333. [https://doi.org/10.1016/j.physa.2006.11.093](https://doi.org/10.1016/j.physa.2006.11.093).",
+                  "supports": "Imported source-to-graph mapping: Soramäki et al. analyze payments transferred among commercial banks over the named Fedwire Funds Service during defined observation periods. GraphFormBench similarly directs i→j when bank i sends at least one directly settled payment to bank j through the named settlement system during the fixed window."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/EFS-FIN-03"
+            },
+            {
+              "scenario_id": "EFS-FIN-04",
+              "name": "Portfolio overlap",
+              "node_meaning": "financial institution",
+              "edge_meaning": "the cosine similarity between the two institutions' asset-holding value vectors at the same reporting date meets a declared threshold",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Undirected binary simple graph over financial institutions; asset identifiers, valuation basis, reporting date, and threshold are fixed, while similarity magnitude is used only to construct adjacency.",
+              "grounding": [
+                {
+                  "reference": "Manjin Shao and Hong Fan. 2024. “Identifying the Systemic Importance and Systemic Vulnerability of Financial Institutions Based on Portfolio Similarity Correlation Network.” *EPJ Data Science* 13: 9. [https://doi.org/10.1140/epjds/s13688-024-00449-2](https://doi.org/10.1140/epjds/s13688-024-00449-2).",
+                  "supports": "Imported source-to-graph mapping: Shao and Fan make financial institutions the nodes and compute pairwise cosine similarity from the values of their asset portfolios. GraphFormBench produces an undirected binary edge when cosine similarity between same-date asset-holding value vectors meets the declared threshold."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/EFS-FIN-04"
+            }
+          ]
+        },
+        {
+          "domain_id": "6.2",
+          "name": "Trade & Production Networks",
+          "definition": "Graph applications representing goods exchange, production inputs, and residual-resource reuse among economic actors.",
+          "scope_and_boundaries": "Includes country merchandise trade, direct firm supply relationships, and facility-level industrial symbiosis. Physical routes and transport facilities belong in Infrastructure & Mobility Systems when their edges represent service or traversal. Supply/resource paths describe the declared structural relation rather than complete material compatibility, quantity balance, or realized resilience.",
+          "grounding": [
+            {
+              "reference": "Serrano, M. Ángeles, and Marián Boguñá. 2003. “Topology of the World Trade Web.” *Physical Review E* 68 (1): 015101. https://doi.org/10.1103/PhysRevE.68.015101",
+              "supports": "Inherited domain-level literature anchor for Trade & Production Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "Giorgio Fagiolo, Javier Reyes, and Stefano Schiavo. 2009. “World-Trade Web: Topological Properties, Dynamics, and Evolution.” *Physical Review E* 79 (3): 036115. [https://doi.org/10.1103/PhysRevE.79.036115](https://doi.org/10.1103/PhysRevE.79.036115).",
+              "supports": "Grounds the retained International merchandise trade abstraction within this domain. Imported source-to-graph mapping: Fagiolo et al. analyze the directed, weighted web of import–export relationships among countries. GraphFormBench directs exporter i→importer j when merchandise exports from i to j meet the stated inclusion threshold for the named data source, year, and product coverage; services are excluded."
+            },
+            {
+              "reference": "Andrew B. Bernard, Andreas Moxnes, and Yukiko U. Saito. 2019. “Production Networks, Geography, and Firm Performance.” *Journal of Political Economy* 127 (2): 639–688. [https://doi.org/10.1086/700764](https://doi.org/10.1086/700764).",
+              "supports": "Grounds the retained Firm supply chain abstraction within this domain. Imported source-to-graph mapping: Bernard et al. study observed buyer–supplier relationships in production networks and relate network position to firm performance. GraphFormBench directs supplier i→customer j when i directly supplies a production input to j during the declared active-relationship period, excluding inferred indirect tiers."
+            },
+            {
+              "reference": "Weslynne Ashton. 2008. “Understanding the Organization of Industrial Ecosystems: A Social Network Approach.” *Journal of Industrial Ecology* 12 (1): 34–51. [https://doi.org/10.1111/j.1530-9290.2008.00002.x](https://doi.org/10.1111/j.1530-9290.2008.00002.x).",
+              "supports": "Grounds the retained Industrial symbiosis abstraction within this domain. Imported source-to-graph mapping: Ashton describes industrial symbiosis as physical exchanges in which one firm’s waste or by-product becomes another firm’s input and studies such industrial ecosystems using network analysis. GraphFormBench directs residual-resource provider facility i→user facility j and excludes ordinary utilities, services, and primary raw-material purchases."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "EFS-TRP-01",
+              "name": "International merchandise trade",
+              "node_meaning": "country",
+              "edge_meaning": "country i's merchandise exports to country j meet a declared inclusion threshold in a specified year",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over countries; trade value only determines inclusion, multiple product lines collapse, and domestic trade does not create self-loops.",
+              "grounding": [
+                {
+                  "reference": "Giorgio Fagiolo, Javier Reyes, and Stefano Schiavo. 2009. “World-Trade Web: Topological Properties, Dynamics, and Evolution.” *Physical Review E* 79 (3): 036115. [https://doi.org/10.1103/PhysRevE.79.036115](https://doi.org/10.1103/PhysRevE.79.036115).",
+                  "supports": "Imported source-to-graph mapping: Fagiolo et al. analyze the directed, weighted web of import–export relationships among countries. GraphFormBench directs exporter i→importer j when merchandise exports from i to j meet the stated inclusion threshold for the named data source, year, and product coverage; services are excluded."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/EFS-TRP-01"
+            },
+            {
+              "scenario_id": "EFS-TRP-03",
+              "name": "Firm supply chain",
+              "node_meaning": "firm",
+              "edge_meaning": "firm i directly supplies a production input to firm j during a specified active-relationship period",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over firms; product variety, transaction counts, and values collapse to relationship existence, and intra-firm transfers after entity consolidation are excluded.",
+              "grounding": [
+                {
+                  "reference": "Andrew B. Bernard, Andreas Moxnes, and Yukiko U. Saito. 2019. “Production Networks, Geography, and Firm Performance.” *Journal of Political Economy* 127 (2): 639–688. [https://doi.org/10.1086/700764](https://doi.org/10.1086/700764).",
+                  "supports": "Imported source-to-graph mapping: Bernard et al. study observed buyer–supplier relationships in production networks and relate network position to firm performance. GraphFormBench directs supplier i→customer j when i directly supplies a production input to j during the declared active-relationship period, excluding inferred indirect tiers."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/EFS-TRP-03"
+            },
+            {
+              "scenario_id": "EFS-TRP-05",
+              "name": "Industrial symbiosis",
+              "node_meaning": "industrial facility",
+              "edge_meaning": "facility i sends a residual material, byproduct, waste stream, or recoverable energy stream that facility j uses as an input",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over industrial facilities; multiple eligible resource streams collapse to one edge, quantities are not weights, and internal reuse within one facility is not a self-edge.",
+              "grounding": [
+                {
+                  "reference": "Weslynne Ashton. 2008. “Understanding the Organization of Industrial Ecosystems: A Social Network Approach.” *Journal of Industrial Ecology* 12 (1): 34–51. [https://doi.org/10.1111/j.1530-9290.2008.00002.x](https://doi.org/10.1111/j.1530-9290.2008.00002.x).",
+                  "supports": "Imported source-to-graph mapping: Ashton describes industrial symbiosis as physical exchanges in which one firm’s waste or by-product becomes another firm’s input and studies such industrial ecosystems using network analysis. GraphFormBench directs residual-resource provider facility i→user facility j and excludes ordinary utilities, services, and primary raw-material purchases."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/EFS-TRP-05"
+            }
+          ]
+        },
+        {
+          "domain_id": "6.3",
+          "name": "Labor & Skill Networks",
+          "definition": "Graph applications representing occupational movement and employment-related skill structure.",
+          "scope_and_boundaries": "Distinguishes observed occupation transitions, skills co-demanded in job adverts, and occupational skill-vector similarity. Employment roles define inclusion; generic friendship belongs in Social & Institutional Systems and generic word meaning belongs in Information & Knowledge Systems. Similarity paths are not observed worker transitions or guaranteed retraining routes.",
+          "grounding": [
+            {
+              "reference": "Guerrero, Omar A., and Robert L. Axtell. 2013. “Employment Growth through Labor Flow Networks.” *PLOS ONE* 8 (5): e60808. https://doi.org/10.1371/journal.pone.0060808",
+              "supports": "Inherited domain-level literature anchor for Labor & Skill Networks. The three retained scenarios are a benchmark coverage choice."
+            },
+            {
+              "reference": "R. Maria del Rio-Chanona, Penny Mealy, Mariano Beguerisse-Díaz, François Lafond, and J. Doyne Farmer. 2021. “Occupational Mobility and Automation: A Data-Driven Network Model.” *Journal of the Royal Society Interface* 18 (174): 20200898. [https://doi.org/10.1098/rsif.2020.0898](https://doi.org/10.1098/rsif.2020.0898).",
+              "supports": "Grounds the retained Occupational mobility abstraction within this domain. Imported source-to-graph mapping: Del Rio-Chanona et al. construct a directed occupational mobility network from empirically observed worker transitions, with occupations as nodes and transition probabilities as weighted edges. GraphFormBench binarizes the same temporal relation using a declared worker-count threshold, period, and maximum gap, from prior occupation i to next occupation j."
+            },
+            {
+              "reference": "Zhaolu Liu, Jonathan M. Clarke, Bertha Rohenkohl, and Mauricio Barahona. 2025. “Patterns of Co-occurrent Skills in UK Job Adverts.” *PLOS Complex Systems* 2 (2): e0000028. [https://doi.org/10.1371/journal.pcsy.0000028](https://doi.org/10.1371/journal.pcsy.0000028).",
+              "supports": "Grounds the retained Skill co-demand abstraction within this domain. Imported source-to-graph mapping: Liu et al. construct a skills network from co-occurrence in 65 million UK job adverts and analyze its multiscale communities. GraphFormBench makes normalized skills the nodes and links a pair when it co-occurs in at least the declared number of deduplicated adverts from the fixed labor market and time window."
+            },
+            {
+              "reference": "Morgan R. Frank, Esteban Moro, Tobin South, Alex Rutherford, Alex Pentland, Bledi Taska, and Iyad Rahwan. 2024. “Network Constraints on Worker Mobility.” *Nature Cities* 1: 94–104. [https://doi.org/10.1038/s44284-023-00009-1](https://doi.org/10.1038/s44284-023-00009-1). Exact cosine-construction support: OECD. 2022. *Skills for the Digital Transition: Assessing Recent Trends Using Big Data*. Paris: OECD Publishing. [https://doi.org/10.1787/38c36777-en](https://doi.org/10.1787/38c36777-en).",
+              "supports": "Grounds the retained Occupation skill similarity abstraction within this domain. Imported source-to-graph mapping: Frank et al. construct occupation networks from similarity in occupations’ skill requirements and show that skill similarity predicts worker transitions. The OECD study explicitly computes occupational similarity as cosine similarity between occupation vectors derived from skill requirements; GraphFormBench thresholds such same-release skill-requirement vectors to form undirected adjacency."
+            }
+          ],
+          "scenarios": [
+            {
+              "scenario_id": "EFS-LAB-02",
+              "name": "Occupational mobility",
+              "node_meaning": "occupation",
+              "edge_meaning": "at least a declared number of workers in occupation i next appear in occupation j within a fixed period and maximum transition gap",
+              "scope_and_boundaries": "Graph class: static, directed, binary, simple, homogeneous; no self-loops or parallel edges. Directed binary simple graph over consistently coded occupations; workers are deduplicated, transition counts or probabilities are not weights, and remaining in the same occupation is excluded as a self-loop.",
+              "grounding": [
+                {
+                  "reference": "R. Maria del Rio-Chanona, Penny Mealy, Mariano Beguerisse-Díaz, François Lafond, and J. Doyne Farmer. 2021. “Occupational Mobility and Automation: A Data-Driven Network Model.” *Journal of the Royal Society Interface* 18 (174): 20200898. [https://doi.org/10.1098/rsif.2020.0898](https://doi.org/10.1098/rsif.2020.0898).",
+                  "supports": "Imported source-to-graph mapping: Del Rio-Chanona et al. construct a directed occupational mobility network from empirically observed worker transitions, with occupations as nodes and transition probabilities as weighted edges. GraphFormBench binarizes the same temporal relation using a declared worker-count threshold, period, and maximum gap, from prior occupation i to next occupation j."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/EFS-LAB-02"
+            },
+            {
+              "scenario_id": "EFS-LAB-03",
+              "name": "Skill co-demand",
+              "node_meaning": "skill",
+              "edge_meaning": "two normalized skills co-occur in at least a declared number of deduplicated job advertisements from a specified labor market and time window",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Undirected binary simple graph over normalized skills; each pair is counted at most once per advert, the count only determines inclusion, and identical-skill pairs are excluded.",
+              "grounding": [
+                {
+                  "reference": "Zhaolu Liu, Jonathan M. Clarke, Bertha Rohenkohl, and Mauricio Barahona. 2025. “Patterns of Co-occurrent Skills in UK Job Adverts.” *PLOS Complex Systems* 2 (2): e0000028. [https://doi.org/10.1371/journal.pcsy.0000028](https://doi.org/10.1371/journal.pcsy.0000028).",
+                  "supports": "Imported source-to-graph mapping: Liu et al. construct a skills network from co-occurrence in 65 million UK job adverts and analyze its multiscale communities. GraphFormBench makes normalized skills the nodes and links a pair when it co-occurs in at least the declared number of deduplicated adverts from the fixed labor market and time window."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/EFS-LAB-03"
+            },
+            {
+              "scenario_id": "EFS-LAB-04",
+              "name": "Occupation skill similarity",
+              "node_meaning": "occupation",
+              "edge_meaning": "the cosine similarity between two occupations' skill-requirement vectors in a specified data release meets a declared threshold",
+              "scope_and_boundaries": "Graph class: static, undirected, binary, simple, homogeneous; no self-loops or parallel edges. Undirected binary simple graph over occupations; the skill taxonomy, vector weighting, data release, and threshold are fixed, while cosine values are not retained as weights.",
+              "grounding": [
+                {
+                  "reference": "Morgan R. Frank, Esteban Moro, Tobin South, Alex Rutherford, Alex Pentland, Bledi Taska, and Iyad Rahwan. 2024. “Network Constraints on Worker Mobility.” *Nature Cities* 1: 94–104. [https://doi.org/10.1038/s44284-023-00009-1](https://doi.org/10.1038/s44284-023-00009-1). Exact cosine-construction support: OECD. 2022. *Skills for the Digital Transition: Assessing Recent Trends Using Big Data*. Paris: OECD Publishing. [https://doi.org/10.1787/38c36777-en](https://doi.org/10.1787/38c36777-en).",
+                  "supports": "Imported source-to-graph mapping: Frank et al. construct occupation networks from similarity in occupations’ skill requirements and show that skill similarity predicts worker transitions. The OECD study explicitly computes occupational similarity as cosine similarity between occupation vectors derived from skill requirements; GraphFormBench thresholds such same-release skill-requirement vectors to form undirected adjacency."
+                }
+              ],
+              "objective_portfolio_ref": "objective_portfolios.json#/scenarios/EFS-LAB-04"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

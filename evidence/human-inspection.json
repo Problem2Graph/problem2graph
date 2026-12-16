@@ -1,0 +1,406 @@
+{
+  "reviewers": 3,
+  "sample": [
+    {
+      "document_id": "BIO-ECO-01-N2-R1",
+      "scenario_id": "BIO-ECO-01",
+      "reviewed_text_sha256": "66bddece8ed27ac69fb0f574c338ce096481c3d6d6bdc92663648c0bcdf80d1b",
+      "annotation_sha256": "b01558ba97c26d7bad0997cbdee61952f78966c4d98e213ec5b94e03b86514e0",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "BIO-ECO-03-N1-R1",
+      "scenario_id": "BIO-ECO-03",
+      "reviewed_text_sha256": "be73de58cbf569ce8943e3517bb8b55b9b0d9bbbc9da93bfda6a5062c7db86bf",
+      "annotation_sha256": "c9ce7a6a2ce86095817e09ce57551e4267690bb2a4b6c7e57706f6b66aeda78f",
+      "matches_candidate_text": false
+    },
+    {
+      "document_id": "BIO-ECO-05-N3-R1",
+      "scenario_id": "BIO-ECO-05",
+      "reviewed_text_sha256": "7ba3ce63e55389f55640a29e1b53a1a93302378ade1bee6281620488bf013e69",
+      "annotation_sha256": "855632de29738d0a59663fa33584b7b0865dfa301a2849981eb2cbab0d55bcc7",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "BIO-MOL-01-N3-R2",
+      "scenario_id": "BIO-MOL-01",
+      "reviewed_text_sha256": "7b8c2b8eb6e9d6f756f7b505ffcdb9f6319e876ae83d23557978cd87f51a8489",
+      "annotation_sha256": "cebcaa306303c50df727c2161e26343d204d95fd63ea5f38f497d29a2f9d91d2",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "BIO-MOL-02-N2-R2",
+      "scenario_id": "BIO-MOL-02",
+      "reviewed_text_sha256": "534a6d42d610ee11c8f59af8e0ade8717cb1e93f80d010d67ec397bc522e6b59",
+      "annotation_sha256": "7e4f02c93f3d00a994c779a4cdcb59de4300aa289de6800644f8c191bf1df4bd",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "BIO-MOL-03-N1-R2",
+      "scenario_id": "BIO-MOL-03",
+      "reviewed_text_sha256": "ef7dab64844583a2a3631c5dc6950fb6cc61e2e6826b2be86006e06d893b14e2",
+      "annotation_sha256": "7e9d1d6b1a8e4f2192ebb6798ce2df804ec3627c0e2ab3f280576a6834a963ee",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "BIO-NEU-01-N2-R1",
+      "scenario_id": "BIO-NEU-01",
+      "reviewed_text_sha256": "c56ac95c85aa9b83bcbf88190f119f2c9e5ae54edfc701e50d1bee7e0eddc5c9",
+      "annotation_sha256": "ceab447e7cb3a8dfeb896ce0250c08e839e4e903e74d273a905252f6d18a6805",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "BIO-NEU-03-N3-R2",
+      "scenario_id": "BIO-NEU-03",
+      "reviewed_text_sha256": "6107efc4ebfe97b81a5acf029089bdc28d9afa31cfa6bfbfc09b1f79633dbff8",
+      "annotation_sha256": "1bd2323b259ba9e2013a8918bad6965edbd79f2c223d06ccdcb19a87e29e8545",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "BIO-NEU-05-N2-R1",
+      "scenario_id": "BIO-NEU-05",
+      "reviewed_text_sha256": "c6a3ddcc76840b3f5eea9c8bd0f4e9be00260723832d2c2a1198203044d560d4",
+      "annotation_sha256": "30754d30b31c9348a44cc075b59387c74721be4182767959570fe761e5e0f9a6",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "CCS-CYB-02-N3-R1",
+      "scenario_id": "CCS-CYB-02",
+      "reviewed_text_sha256": "973ecc939e44edd69ef280977586cea411098df8587c1ea9175dabb9a6ebceef",
+      "annotation_sha256": "8644743a180fbbce9d8a8d559db6fc9e6241f02507bcbe00cb7a14ea6a06c0a2",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "CCS-CYB-03-N1-R2",
+      "scenario_id": "CCS-CYB-03",
+      "reviewed_text_sha256": "899d42bbc1fea5cfc4083f4b126e0e8eeec2d8e14115d4053692efe67655f0fa",
+      "annotation_sha256": "288a056c394858a25e9e412ea1ae2346613509b7316c5338f3dc5dac7e6c42df",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "CCS-CYB-05-N2-R2",
+      "scenario_id": "CCS-CYB-05",
+      "reviewed_text_sha256": "a544cb05c1fae17f914671cf8d84d369fbee9e60be50aacf20173256d4fc2ee1",
+      "annotation_sha256": "70c7fc811b4f94d1431fd6ca3a22e57d28ff62cd59166eb929d9fb73eb83cd5f",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "CCS-HWC-02-N2-R2",
+      "scenario_id": "CCS-HWC-02",
+      "reviewed_text_sha256": "f798f60f5e0120789c34f43b83469051ff4f08a0f868ca200f0d694ce86d8b03",
+      "annotation_sha256": "61bf0bf15c572243b7575289e690f556aa2731e03334c13a240ae4726003fa53",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "CCS-HWC-03-N2-R2",
+      "scenario_id": "CCS-HWC-03",
+      "reviewed_text_sha256": "96b3d9ab5165188cd65f7d38049a2916dbc7699b9286ecf8de833888a5258598",
+      "annotation_sha256": "a2bdd6b28d02a3036b98e51c820a0f737e1dd07f41c9060889123410d83009c9",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "CCS-HWC-04-N1-R1",
+      "scenario_id": "CCS-HWC-04",
+      "reviewed_text_sha256": "83ea2d32ce97e2be6c6028a7a11432616f421e6c043bdc59559204aa1f7dbb80",
+      "annotation_sha256": "ed7487bbcc24be93b5e63af436c55e65b350ea9b8ced9f3e0489b7bc82eac83c",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "CCS-SDS-01-N1-R2",
+      "scenario_id": "CCS-SDS-01",
+      "reviewed_text_sha256": "34251e925e0c936696473ff46031974260a80627063427007d8d1154cdb55c47",
+      "annotation_sha256": "72fc3eee6884177e91e48aadd772f00a9afd10e7277283bbb114c156783a4fb4",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "CCS-SDS-02-N3-R1",
+      "scenario_id": "CCS-SDS-02",
+      "reviewed_text_sha256": "2f4d296bc65591d2f13c78aa19aa58465c137da249a5750c4af8a39f280ae933",
+      "annotation_sha256": "6430ae93e9716c24b7f23a8eaf5d2f693be5ec10accc4413438b20fa035150e6",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "CCS-SDS-03-N1-R1",
+      "scenario_id": "CCS-SDS-03",
+      "reviewed_text_sha256": "60c3e9e72ddc5531401c8b52af32c58f2b4caf87a73d5ecab3dfc4be4310e812",
+      "annotation_sha256": "deef70b74cd096b1ccb535852362241333708a9b8b89961dcfd9f810ee86e026",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "EFS-FIN-01-N1-R1",
+      "scenario_id": "EFS-FIN-01",
+      "reviewed_text_sha256": "5194173d9fb163f5552e23c9692a346dfdcac74866e55c785d30112ac4d3e9e7",
+      "annotation_sha256": "e51dbac88cfa0efd8c3ce4e9b782ffef6791531c375c7bbafb438b42a1a26d93",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "EFS-FIN-03-N2-R1",
+      "scenario_id": "EFS-FIN-03",
+      "reviewed_text_sha256": "b4b52c935409cf54cb546cfbe6d84bac997a846019113c4126692701a0b2f831",
+      "annotation_sha256": "39de24a34605396d58d8c3aa4c7f50975864c131c17f0f3a8409641f0a4a03cd",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "EFS-FIN-04-N3-R2",
+      "scenario_id": "EFS-FIN-04",
+      "reviewed_text_sha256": "97973aa3305705b6edf93354d49cbb99b0aa3bc8f7bc3b9a656bbbe1ae317071",
+      "annotation_sha256": "094b4ddf38bb19bce6374e27e5eded808e3d440d314558a74288f69de356784e",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "EFS-LAB-02-N1-R2",
+      "scenario_id": "EFS-LAB-02",
+      "reviewed_text_sha256": "2ff47524927b71bb10a4940a738e1ed1cdd4a63ceb37b46ac61aecc8ef8c54dc",
+      "annotation_sha256": "79e657bf91d4d85f4baaa3fe8d7e6185f7edc60db762dd38f971911d382f09c5",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "EFS-LAB-03-N1-R1",
+      "scenario_id": "EFS-LAB-03",
+      "reviewed_text_sha256": "64ee9ab7828ed644021ca3c926989da6eb2aaf7a64b9a2f87d09e84166275635",
+      "annotation_sha256": "918a55bc93b5c8a0c9129d4aa82ce5c1283f796a5529f8843ea94eacc6d7625c",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "EFS-LAB-04-N3-R1",
+      "scenario_id": "EFS-LAB-04",
+      "reviewed_text_sha256": "390f57d0a6c2d8a10398861082f6ab46e962d7539fcb03ca1d0c9b6c3f3a8a25",
+      "annotation_sha256": "9588abad1b3006d55734b0664535d312a7f485d31aba6a02e1f2e4a39390f180",
+      "matches_candidate_text": false
+    },
+    {
+      "document_id": "EFS-TRP-01-N3-R1",
+      "scenario_id": "EFS-TRP-01",
+      "reviewed_text_sha256": "58e0e03d92b0946cb94db9bad8078cb65b712230e3ed9a5a68d6b7ecee183e1d",
+      "annotation_sha256": "b7565bb2534f44b114efb2c97699ec5184a337e2a37a2b72f04686f16c5ecbc8",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "EFS-TRP-03-N3-R1",
+      "scenario_id": "EFS-TRP-03",
+      "reviewed_text_sha256": "f59a423d191583b9434aded243788b0c2efbe6d7a4e5c217b72cd6537408b48f",
+      "annotation_sha256": "21e3da9bc3879cb69082b34a92597da8df564d2aabd79a8183959acea8d925c1",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "EFS-TRP-05-N2-R1",
+      "scenario_id": "EFS-TRP-05",
+      "reviewed_text_sha256": "0ffb0d40a38728409ee2ce24b281f0648988474374ef22b4c89f688b36365aa9",
+      "annotation_sha256": "99c8f6b87eb7ab9afec5328a43c717fcac2fb1e6bc876b19f202acca3dc3adde",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "IKS-LIN-01-N1-R2",
+      "scenario_id": "IKS-LIN-01",
+      "reviewed_text_sha256": "8109e6575800ad2cd672e8b10e8c942c0dbb0c12bf86627a7889b57f1ed38e86",
+      "annotation_sha256": "8f31bc69fdb2420b6c160bea44610614e663ac1f2b1f8c025553cf3396310432",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "IKS-LIN-02-N3-R2",
+      "scenario_id": "IKS-LIN-02",
+      "reviewed_text_sha256": "f9490e07e9c8d958fd46fd78ee3e476124f6e28c80616cf2b4883878eb656c2c",
+      "annotation_sha256": "76eccd6eed11aed71e476b9bd0a09bad92df725d3323b1df33c9f3156d092d06",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "IKS-LIN-03-N1-R2",
+      "scenario_id": "IKS-LIN-03",
+      "reviewed_text_sha256": "5512149946d35b7a4a052db8b3d1488dc4a4dd7947e3361a6554b153a957cc48",
+      "annotation_sha256": "82b1e674544344461fa694c80c073eb2b09125a1e2395dfefcdf0bc1a1587a17",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "IKS-SCH-01-N1-R1",
+      "scenario_id": "IKS-SCH-01",
+      "reviewed_text_sha256": "8d497c129d8d50cd85f801169df5ca077589b3c364e2df8f0e16a24a20c93bb7",
+      "annotation_sha256": "c06a81f3c6f0090bfc138e79aa5664bd035816f56c6e98d15236773393c353f9",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "IKS-SCH-02-N2-R2",
+      "scenario_id": "IKS-SCH-02",
+      "reviewed_text_sha256": "957f5317579f94c42c98f2d6ac0e0b5049f89808093ad90b63cd5f8f9f1a4fd7",
+      "annotation_sha256": "6050b849694d37d3994b694d452182f3e2699ddf6424e17a10cea3415f73b958",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "IKS-SCH-04-N1-R2",
+      "scenario_id": "IKS-SCH-04",
+      "reviewed_text_sha256": "815253c7208b643731f7f83bf2c7d69d9203f2bb29967acf379e9f8a4f035853",
+      "annotation_sha256": "861266066065acf10ca2f87428035e5e8e01ec477faabac0f94ac52322a7bc3e",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "IKS-WEB-01-N1-R1",
+      "scenario_id": "IKS-WEB-01",
+      "reviewed_text_sha256": "91c28016078088ca45b5ca88adb34d43ac96928a3af46680c93df8149128889a",
+      "annotation_sha256": "6c9f42a6a1f67bd27efa4640affd6f4e843c8abe3f0903960316f009c3a21e03",
+      "matches_candidate_text": false
+    },
+    {
+      "document_id": "IKS-WEB-02-N1-R1",
+      "scenario_id": "IKS-WEB-02",
+      "reviewed_text_sha256": "f324104aeb3648a504502953a703a5f4857969bf79bedc42054dd34432eb5c4e",
+      "annotation_sha256": "b054109c6f73dc4ab70679ceddaa049ea487c6d05afff456dab318fc1bc226e0",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "IKS-WEB-03-N3-R2",
+      "scenario_id": "IKS-WEB-03",
+      "reviewed_text_sha256": "29f0f4796f823b9f5103a4390501f137c32081371fb542b29897c7aaffc2acd2",
+      "annotation_sha256": "761e3009ccdeb00d920ca4b5822b1dbc4f55d6e23b7156f25eb13f2ac332ed51",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "INF-ENU-01-N2-R2",
+      "scenario_id": "INF-ENU-01",
+      "reviewed_text_sha256": "66b28234c5ae0b984c2f9ac7e3c2cbc88c19eaed5869c50735ec0ca2806eb704",
+      "annotation_sha256": "8399440d9a107efb29c42e31aa4be63a7c42cbd4e72f57460389540d9ed11914",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "INF-ENU-02-N3-R1",
+      "scenario_id": "INF-ENU-02",
+      "reviewed_text_sha256": "01cdf152a4102ec4296c2598c81b41cce597d62da9dba17d634b9b14a749e6b9",
+      "annotation_sha256": "875603e4d07fe1e6078506956c57c355628392374491c97d0b57d7d6b57c7b3e",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "INF-ENU-04-N2-R1",
+      "scenario_id": "INF-ENU-04",
+      "reviewed_text_sha256": "582b1ab388e944c5373a674c61e7d3c745523f580268cfdd9ab9f575276e2bb4",
+      "annotation_sha256": "18a55632b59b9d147f85a04c9101246e5759faa9463901088139481ac507ab39",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "INF-FRL-02-N2-R2",
+      "scenario_id": "INF-FRL-02",
+      "reviewed_text_sha256": "ffad054180d23b4fb2306821c59e7845f6f3165806125b697098691396af02d0",
+      "annotation_sha256": "9a068ade37f1a4bdbc347f32f64174ed757c43b40ed246fb7be262b6f84fafe2",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "INF-FRL-03-N3-R1",
+      "scenario_id": "INF-FRL-03",
+      "reviewed_text_sha256": "e7df497f799ebc59deb63fa524a7f4562efe1dac641743bc2f084524b562c4a0",
+      "annotation_sha256": "66c944306a05411325c369a185fb0c114693c2d3c3519c79c92aa5a7379dcb2f",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "INF-FRL-05-N2-R2",
+      "scenario_id": "INF-FRL-05",
+      "reviewed_text_sha256": "03ff7b436315534a20acfe473fb6d95104a610390279dd1b8fbd59d501e20592",
+      "annotation_sha256": "ca264ba5fcd849b7362d62b8061d0da7352aa357f0e0a8e23dfe9608c25f24cf",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "INF-TRM-01-N3-R1",
+      "scenario_id": "INF-TRM-01",
+      "reviewed_text_sha256": "6efeec4683d8e5c55138cf564945b5332c679630dac62806fa836d5b4b5073d1",
+      "annotation_sha256": "3f7795a18f6356c4bdbc1682c2036922d73b17689ec9a67c190923b2435512cc",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "INF-TRM-02-N3-R2",
+      "scenario_id": "INF-TRM-02",
+      "reviewed_text_sha256": "507a84db02a56a16d6a14559b870576df61a311804f19a7b0db2ea3c12c68934",
+      "annotation_sha256": "282c7e4020a3d93c2c66c1037cc956ae78ec5229672f9b777416eaab1d691be1",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "INF-TRM-04-N3-R1",
+      "scenario_id": "INF-TRM-04",
+      "reviewed_text_sha256": "d614614e09c94dec946b136827609d7939da346f223001de73f101b4241150c7",
+      "annotation_sha256": "bf94ad331a98785b0b88ef4ae3bfe4d75d5b71e5f8001c8dd9d27637f112fd37",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "SOC-IOS-01-N3-R1",
+      "scenario_id": "SOC-IOS-01",
+      "reviewed_text_sha256": "bc2952e31c15181dc7ad571cd324d80c5fb35074dbfbdf698bbf8c6420535eca",
+      "annotation_sha256": "1009fe2fab9687b4d9c32d5610434064566e074b5697dc38caf250fb1ab7c09f",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "SOC-IOS-02-N2-R1",
+      "scenario_id": "SOC-IOS-02",
+      "reviewed_text_sha256": "3031de99d17ab6fd2f567b71980415d468ba3e7c5fc219439637b12d83e167a5",
+      "annotation_sha256": "472887f1ab1b5a190f57a6019144de9acd1f7f440ef6afe1a7a4e4eae4701d03",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "SOC-IOS-05-N1-R1",
+      "scenario_id": "SOC-IOS-05",
+      "reviewed_text_sha256": "a1b6b307b823468ca2d9796c07dc80e869c5e00882fac1d3d5a756f5b631e173",
+      "annotation_sha256": "004f79b505bfcb7b8ccd2cf8d351e0f7bd0343f236a595c766521e805bd3f26a",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "SOC-ORG-01-N2-R1",
+      "scenario_id": "SOC-ORG-01",
+      "reviewed_text_sha256": "fd0e72c3a601456a086592afb556a493c983220a2be02aafbc5c7087367893c8",
+      "annotation_sha256": "8438532f45111192e09773749a4e0133814cafb581a02de08e19276113c3e9d2",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "SOC-ORG-03-N1-R1",
+      "scenario_id": "SOC-ORG-03",
+      "reviewed_text_sha256": "ef330b769b13cfece2362c62c187566411cda3b5661a0098577282463829877d",
+      "annotation_sha256": "fb4f30d28d4875a9ef4a6bb095a32df7fdb2dc31cb36ae97a766107639454517",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "SOC-ORG-04-N2-R2",
+      "scenario_id": "SOC-ORG-04",
+      "reviewed_text_sha256": "91328ae40e692f7b499b79833288107358a99e704612625aebdd30a88971b6f7",
+      "annotation_sha256": "bb874b4cf449c3b9efa380d0c54f8b713047ef294ac43ee0e90de73843d8ebb0",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "SOC-POL-01-N2-R2",
+      "scenario_id": "SOC-POL-01",
+      "reviewed_text_sha256": "10951c9f3a13dd69541cf4a184189ac2dbc2d3158375e157ec214af4a1e943c8",
+      "annotation_sha256": "f61d85cc2342bc5d4650bbe0fe9fb96f0ea1f402b3c9fc8cc65105849023c17f",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "SOC-POL-03-N1-R2",
+      "scenario_id": "SOC-POL-03",
+      "reviewed_text_sha256": "6e659189e22a052ed6a1a8b670be2c487ec2ef56acbd2b69677098638bbc8470",
+      "annotation_sha256": "01c33faf33c5f0e3c65736ac1a2ab360d9891ce34e1b1be8993b10d723b1d91c",
+      "matches_candidate_text": true
+    },
+    {
+      "document_id": "SOC-POL-05-N3-R1",
+      "scenario_id": "SOC-POL-05",
+      "reviewed_text_sha256": "9997dbcbda08eb18b79f7872de1fd1bc6f4600de937e8568d63586549f01ff3d",
+      "annotation_sha256": "0a3cd5b0c69762d938adfe4ab2fe1a0e35547dff24595190baeea24dd8f76e41",
+      "matches_candidate_text": true
+    }
+  ],
+  "source_evaluation_sha256": "93e01f9a7f2bb190f1a46b5a7b38815d0435a87700265bdc624ba1e0440072b7",
+  "rating_order": [
+    "acceptable",
+    "needs_revision",
+    "cannot_judge"
+  ],
+  "ratings": {
+    "Naturalness": [
+      43,
+      10,
+      1
+    ],
+    "Realism": [
+      48,
+      6,
+      0
+    ],
+    "Semantic fidelity": [
+      53,
+      0,
+      1
+    ]
+  }
+}

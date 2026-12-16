@@ -1,0 +1,125 @@
+{
+  "standard_version": "story-quality-standard-v2",
+  "status": "fixed_three_field_requirements",
+  "purpose": "A plausible domain document with recoverable node/edge meanings and one to three structural objective triples.",
+  "properties": [
+    {
+      "property_id": "accuracy",
+      "name": "Accuracy",
+      "definition": "Faithfulness to the intended scenario and objectives, with consistent facts, quantities, relationships and constraints.",
+      "core_question": "Is the content correct within the declared abstraction and consistent with the fixed construction contract?",
+      "requirements": [
+        "Preserve entity identity, direct-relation meaning and direction, permissible decisions, binding facts and intended outcomes.",
+        "Keep constraints and calculations consistent; logical coherence belongs here.",
+        "Do not present model-view changes as altered evidence or infer unsupported physical, causal or weighted benefits.",
+        "Fictional situations are allowed when internally consistent; no complete simulator or executable optimizer is required."
+      ],
+      "failure_signals": [
+        "The relation, decision effect differs from the supplied contract.",
+        "A quantity, constraint or calculation contradicts another statement.",
+        "A structural property is asserted to guarantee a domain outcome without support."
+      ]
+    },
+    {
+      "property_id": "recoverability",
+      "name": "Recoverability",
+      "definition": "The complete intended formulation is supported by the story without an equally supported competing formulation.",
+      "core_question": "Can a reader recover both entity/relation meanings and every complete objective tuple from the document?",
+      "requirements": [
+        "Support node and direct-edge meanings and each objective family, direction and decision type. No classification of the evaluated target is required.",
+        "Give each objective an independently requested, recommended, adopted or preserved outcome.",
+        "Do not count a background problem, constraint, tolerated side effect, rejected option or incidental consequence as a goal.",
+        "Avoid omitted or competing extra adopted objectives; completeness belongs here.",
+        "Distinguish meaningful alternatives while allowing different metrics within a permitted family; exact unstated equations need not be recoverable."
+      ],
+      "failure_signals": [
+        "The intended reading depends on the gold labels rather than story evidence.",
+        "A nearby family, direction or decision-type interpretation is equally supported.",
+        "A requested goal is missing or an extra adopted goal conflicts with the fixed objective set."
+      ]
+    },
+    {
+      "property_id": "plausibility",
+      "name": "Plausibility",
+      "definition": "The actor, decision and reasons for pursuing the outcomes form a credible domain situation.",
+      "core_question": "Would this actor realistically face this decision and have a credible use for its result?",
+      "requirements": [
+        "Establish a recognizable actor, audience, decision and use for the result.",
+        "Connect each desired outcome to that use without inventing a domain benefit to justify a selected tuple.",
+        "Bind multiple objectives to one believable decision or workflow.",
+        "Planning, audits and hypothetical studies require a credible purpose and situated assumptions.",
+        "Flag a construction that cannot support a credible situation rather than changing its gold or concatenating unrelated tasks."
+      ],
+      "failure_signals": [
+        "The document requests an arbitrary structural change with no credible reason.",
+        "A generic claim about efficiency, safety or improvement substitutes for an explanation of the task.",
+        "A nominal experiment or audit merely disguises a graph exercise."
+      ]
+    },
+    {
+      "property_id": "naturalness",
+      "name": "Naturalness",
+      "definition": "Authentic expression for the domain and genre, with appropriate vocabulary, voice, organization and detail.",
+      "core_question": "Does this read like a document its participants would actually produce?",
+      "requirements": [
+        "Follow the assigned genre and the participants' communicative needs.",
+        "Let entities and relationships emerge through domain language rather than a boilerplate graph-conversion lesson.",
+        "Use formulas, denominators, filtering rules and enumerated constructions only when the recipient has a genuine reason to receive them.",
+        "Preserve essential distinctions and authentic technical language; do not impose an ordinary-word blacklist.",
+        "Do not require decorative dates, deadlines, budgets, arguments or crises, and do not pad or omit essential content for a word target."
+      ],
+      "failure_signals": [
+        "The document teaches the reader how to translate a story into nodes and edges.",
+        "Taxonomy definitions, graph-property lists, internal symbols or answer explanations dominate the prose.",
+        "The form, amount of detail or bureaucratic framing does not fit the audience's task."
+      ]
+    }
+  ],
+  "formulation_components": {
+    "relation_semantics": [
+      "node_meaning",
+      "edge_meaning"
+    ],
+    "objective_fields": [
+      "objective_family",
+      "direction",
+      "decision_type"
+    ]
+  },
+  "review_policy": {
+    "property_statuses": [
+      "pass",
+      "needs_revision",
+      "uncertain"
+    ],
+    "evidence": "Record a brief reason and relevant passages; identify absent context explicitly when no passage exists.",
+    "eligibility": "Every property must pass independently.",
+    "averaging_allowed": false,
+    "compensation_between_properties_allowed": false,
+    "uncertain_counts_as_pass": false,
+    "quota_override_allowed": false,
+    "input_problem": "Separate a repairable document defect from a construction requiring author review.",
+    "author_review": [
+      "Read the story before consulting gold; record inferred semantics and document-quality concerns.",
+      "Compare the reading with the fixed contract and inspect meaningful alternatives."
+    ],
+    "author_review_scope": "A story-first review aid, not a blind diagnostic, acceptance override or completed validation study.",
+    "acceptance_context": "Retain two final artifact-bound verdicts, actual-last-editor exclusion, bounded repair and explicit disagreement handling."
+  },
+  "pipeline_guidance": {
+    "writer": "Establish a credible decision internally and write an authentic document supporting the fixed formulation; emit no separate blueprint and flag unsuitable construction inputs.",
+    "paraphraser": "Improve expression without changing facts, decision effects or independently intended outcomes; surface substantive ambiguity instead of changing gold.",
+    "refiner_review": "Assess all four properties separately, including the underlying purpose rather than only replacement of graph vocabulary.",
+    "refiner_repair": "Repair supported defects while preserving the contract; surface input problems when a repair would require unsupported motivation or a new formulation.",
+    "final_verification": "Independently assess all four properties on the exact final text, with evidence for formulation and separate plausibility and naturalness judgments.",
+    "controller": "A matching future implementation must enforce complete property judgments, bindings, bounded repair, disagreement handling and the all-pass rule; a skipped paraphrase supplies no quality approval."
+  },
+  "runtime_integration": {
+    "status": "integrated_three_field_contract",
+    "existing_prompt_version": "story-prompts-v11",
+    "existing_controller_version": "story-controller-v11",
+    "existing_artifacts_changed": false,
+    "prior_automated_pass_certifies_this_standard": false,
+    "live_generation_enabled": false
+  }
+}

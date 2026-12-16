@@ -1,0 +1,154 @@
+{
+  "source_snapshot_sha256": "007a1ec4bf0e1b4b45249108f1bb14e8d8378cda67d53728bd34b1465d03bf6c",
+  "documents_sha256": "842623c757302d0d034c08b62a7484f398da48498be4f03eeacdfb70168d4645",
+  "revised": [
+    {
+      "document_id": "EFS-LAB-04-N3-R1",
+      "source_text_sha256": "390f57d0a6c2d8a10398861082f6ab46e962d7539fcb03ca1d0c9b6c3f3a8a25",
+      "release_text_sha256": "e742bdcb1f9c872c1be5f27eeee654075d8da63834051121e79a546bb9dd9b5d",
+      "annotation_sha256": "9588abad1b3006d55734b0664535d312a7f485d31aba6a02e1f2e4a39390f180",
+      "exact_text_verification": "two_model_pass",
+      "source_human_review_applies_to_release_text": false,
+      "review_report_statuses": {
+        "openai": "valid",
+        "google": "valid"
+      }
+    },
+    {
+      "document_id": "BIO-ECO-03-N1-R1",
+      "source_text_sha256": "be73de58cbf569ce8943e3517bb8b55b9b0d9bbbc9da93bfda6a5062c7db86bf",
+      "release_text_sha256": "af5244cf3ab4d1ac2ef61a51945980f84e21742c2e76b1b58c97e2752ee4b5a2",
+      "annotation_sha256": "c9ce7a6a2ce86095817e09ce57551e4267690bb2a4b6c7e57706f6b66aeda78f",
+      "exact_text_verification": "two_model_pass",
+      "source_human_review_applies_to_release_text": false,
+      "review_report_statuses": {
+        "openai": "valid",
+        "google": "valid"
+      }
+    },
+    {
+      "document_id": "SOC-ORG-04-N1-R1",
+      "source_text_sha256": "9bea1cef6f7e53c069074f2d45e5f152c9b06ed730eebfa54a4a51782db3641e",
+      "release_text_sha256": "b35f02b6ec4ba9ec90dfe5fac97de08d2877c7b24e3bcc804a85d6e894bf11cd",
+      "annotation_sha256": "68b88c0c4ce7f59d16b7f8bc5f7a68a35173b14b82ec41884e4fb3ecdd0d3b46",
+      "exact_text_verification": "two_model_pass",
+      "source_human_review_applies_to_release_text": false,
+      "review_report_statuses": {
+        "openai": "valid",
+        "google": "valid"
+      }
+    },
+    {
+      "document_id": "SOC-POL-05-N2-R2",
+      "source_text_sha256": "9d48ae087fa7f4de119c9e8c61c6c09adbd1714cf969d06d762893af9a3bed4e",
+      "release_text_sha256": "3f16859eea446bb72991341bd94ada5f2e572b1ed74c8a135091c5b1134b8f64",
+      "annotation_sha256": "b6f684f517bc62e4938f904c0e93d41301ddf34a436327b6259d98ba5d5e123e",
+      "exact_text_verification": "two_model_pass_after_report_correction",
+      "source_human_review_applies_to_release_text": false,
+      "review_report_statuses": {
+        "openai": "valid",
+        "google": "invalid_report"
+      },
+      "report_corrections": {
+        "google": "remove_extra_metadata"
+      }
+    },
+    {
+      "document_id": "CCS-HWC-04-N1-R2",
+      "source_text_sha256": "c4f4e4423253468b5b828c4cba86efa6e421e71953f571ca4fbac3f9577a9e87",
+      "release_text_sha256": "eb6ffea7949d610cfb84c3be7dc55951b9cf380a2ce5afb08167025cca11e226",
+      "annotation_sha256": "ea9391992b636ae750b0d1203aeaa050aa0cdacfab20d9f8cd5c6300d092833f",
+      "exact_text_verification": "two_model_pass",
+      "source_human_review_applies_to_release_text": false,
+      "review_report_statuses": {
+        "openai": "valid",
+        "google": "valid"
+      }
+    },
+    {
+      "document_id": "EFS-TRP-03-N1-R1",
+      "source_text_sha256": "3912c35acfcf20ddf8e9b046c2b943990285eb253bd24745cce10ac4f03c69cb",
+      "release_text_sha256": "d17b66ef770c4b0c1bfe71418bcb0951e86b3f484af8971ca37ed632cd165b8a",
+      "annotation_sha256": "a5d3a91ba8c59ba49a2bedd423d073c6fe7da1ea6050a5d1dacf40eaecd67aa2",
+      "exact_text_verification": "two_model_pass",
+      "source_human_review_applies_to_release_text": false,
+      "review_report_statuses": {
+        "openai": "valid",
+        "google": "valid"
+      }
+    },
+    {
+      "document_id": "BIO-MOL-02-N3-R2",
+      "source_text_sha256": "36779e7e04b34e022a623ea00b5fabcf53bfc5fe9067344546af2a84aaa760dd",
+      "release_text_sha256": "cd27f030dddc471680e3d858c476ce4246c36ad892f63e5cfccac1966e3426e5",
+      "annotation_sha256": "84ba7387b1edf975a27e1d8a1861dd331e5e8f04046a232b4d2d940fa37a3372",
+      "exact_text_verification": "two_model_pass_after_report_correction",
+      "source_human_review_applies_to_release_text": false,
+      "review_report_statuses": {
+        "openai": "valid",
+        "google": "invalid_report"
+      },
+      "report_corrections": {
+        "google": "remove_extra_metadata"
+      }
+    },
+    {
+      "document_id": "EFS-FIN-01-N2-R2",
+      "source_text_sha256": "594c26f65d757696210ae47d218d4139377c73b1326647b4bfb99f5d68458597",
+      "release_text_sha256": "f434238ec9cbeb6ff8b9b578aec497ba83570c8ae8c68e9348035b1cc3dfb016",
+      "annotation_sha256": "eb1da8633d64c27ffd0878b1aa1ab3bc456bd47c5a43a13af5c4d44509d69b28",
+      "exact_text_verification": "two_model_pass_after_report_correction",
+      "source_human_review_applies_to_release_text": false,
+      "review_report_statuses": {
+        "openai": "invalid_report",
+        "google": "valid"
+      },
+      "report_corrections": {
+        "openai": "restore_request_metadata"
+      }
+    },
+    {
+      "document_id": "EFS-FIN-04-N2-R1",
+      "source_text_sha256": "63d5d3273118f554376a131f1be7e7a0cabaf7133d801694ad093707880ca834",
+      "release_text_sha256": "e7198a9cddd938574dda0e8c570e5e1a988d7a9e8c5952cdee73806286cd4c33",
+      "annotation_sha256": "e5eee28de6be63c30d2acad9f0f13e5a5bb3258d434c0666afd3b080cf2dfdf4",
+      "exact_text_verification": "two_model_pass_after_report_correction",
+      "source_human_review_applies_to_release_text": false,
+      "review_report_statuses": {
+        "openai": "invalid_report",
+        "google": "invalid_report"
+      },
+      "report_corrections": {
+        "openai": "restore_request_metadata",
+        "google": "remove_extra_metadata"
+      }
+    },
+    {
+      "document_id": "EFS-FIN-01-N3-R2",
+      "source_text_sha256": "5dbf7169bc498568c580095c99fa2a9ff0749b2ec8302ab95958ea44b35720d4",
+      "release_text_sha256": "f252f56b9c62f8c85accc5bd4ab90457f72746d3af916c60691ae9bb8b246e0a",
+      "annotation_sha256": "fa656c9b9deed49f51b497effbf6a93c852c85ed6be58512ca22c3668b1f9a6e",
+      "exact_text_verification": "two_model_pass_after_report_correction",
+      "source_human_review_applies_to_release_text": false,
+      "review_report_statuses": {
+        "openai": "valid",
+        "google": "invalid_report"
+      },
+      "report_corrections": {
+        "google": "restore_unique_verbatim_quote"
+      }
+    },
+    {
+      "document_id": "IKS-WEB-01-N1-R1",
+      "source_text_sha256": "91c28016078088ca45b5ca88adb34d43ac96928a3af46680c93df8149128889a",
+      "release_text_sha256": "4a1d60d71fe83b41324422796a7a90d0b191cdd2de6e43e8e77d3be86dd62fc9",
+      "annotation_sha256": "6c9f42a6a1f67bd27efa4640affd6f4e843c8abe3f0903960316f009c3a21e03",
+      "exact_text_verification": "two_model_pass",
+      "source_human_review_applies_to_release_text": false,
+      "review_report_statuses": {
+        "openai": "valid",
+        "google": "valid"
+      }
+    }
+  ]
+}

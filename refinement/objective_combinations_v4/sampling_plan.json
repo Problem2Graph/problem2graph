@@ -1,0 +1,2943 @@
+{
+  "schema_version": "graphformbench.objective_sampling_plan.v4",
+  "pool_version": "objective-combinations-v4",
+  "status": "draft_not_generated",
+  "seed": 20261103,
+  "target_slots": 324,
+  "policy": {
+    "stories_per_scenario_and_objective_count": 2,
+    "genres_per_scenario": {
+      "operational_email": 2,
+      "team_conversation": 2,
+      "meeting_notes": 2
+    },
+    "fixed_model_roles": {
+      "writer": "openai:gpt-6.1-terra",
+      "paraphraser": "anthropic:claude-haiku-5-5",
+      "refiner": "google:gemini-3.8-flash"
+    },
+    "exact_balance_required": false,
+    "semantic_acceptance_override": false,
+    "ablations": "deferred",
+    "projected_existing_slots": 323,
+    "duplicate_replacements": 1
+  },
+  "slots": [
+    {
+      "slot_id": "INF-ENU-01-N1-R1",
+      "scenario_id": "INF-ENU-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "INF-ENU-01-C-12d1ae0dfcd2",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-01-N1-R2",
+      "scenario_id": "INF-ENU-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-ENU-01-C-7b8aba8f6187",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-01-N2-R1",
+      "scenario_id": "INF-ENU-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-ENU-01-C-7feb16a3cebc",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-01-N2-R2",
+      "scenario_id": "INF-ENU-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-ENU-01-C-8ec1b685620b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-01-N3-R1",
+      "scenario_id": "INF-ENU-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-ENU-01-C-f07d6c700dac",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-01-N3-R2",
+      "scenario_id": "INF-ENU-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "INF-ENU-01-C-66c0dd8bf592",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-02-N1-R1",
+      "scenario_id": "INF-ENU-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-ENU-02-C-a3652d6e79de",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-02-N1-R2",
+      "scenario_id": "INF-ENU-02",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-ENU-02-C-837724f119d1",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-02-N2-R1",
+      "scenario_id": "INF-ENU-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-ENU-02-C-047d1deec4b4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-02-N2-R2",
+      "scenario_id": "INF-ENU-02",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "INF-ENU-02-C-345045c73c76",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-02-N3-R1",
+      "scenario_id": "INF-ENU-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "INF-ENU-02-C-61675a613ebc",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-02-N3-R2",
+      "scenario_id": "INF-ENU-02",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-ENU-02-C-2070cda4fea8",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-04-N1-R1",
+      "scenario_id": "INF-ENU-04",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-ENU-04-C-3ba0fd435451",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-04-N1-R2",
+      "scenario_id": "INF-ENU-04",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "INF-ENU-04-C-40e0c7af8e80",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-04-N2-R1",
+      "scenario_id": "INF-ENU-04",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "INF-ENU-04-C-18ff1cf4a020",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-04-N2-R2",
+      "scenario_id": "INF-ENU-04",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-ENU-04-C-990173d5e7dd",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-04-N3-R1",
+      "scenario_id": "INF-ENU-04",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-ENU-04-C-59ef129e1428",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-ENU-04-N3-R2",
+      "scenario_id": "INF-ENU-04",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-ENU-04-C-5cf0fc01ceae",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-01-N1-R1",
+      "scenario_id": "INF-TRM-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "INF-TRM-01-C-7b72240bc1d6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-01-N1-R2",
+      "scenario_id": "INF-TRM-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-TRM-01-C-a0cdb08c69f4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-01-N2-R1",
+      "scenario_id": "INF-TRM-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-TRM-01-C-cb80220f05fa",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-01-N2-R2",
+      "scenario_id": "INF-TRM-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-TRM-01-C-18ff1cf4a020",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-01-N3-R1",
+      "scenario_id": "INF-TRM-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-TRM-01-C-d3d4f6ba09db",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-01-N3-R2",
+      "scenario_id": "INF-TRM-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "INF-TRM-01-C-4d94566ce599",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-02-N1-R1",
+      "scenario_id": "INF-TRM-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-TRM-02-C-83b7070c060b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-02-N1-R2",
+      "scenario_id": "INF-TRM-02",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-TRM-02-C-0d7f38205d5a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-02-N2-R1",
+      "scenario_id": "INF-TRM-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-TRM-02-C-e18e4db8708a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-02-N2-R2",
+      "scenario_id": "INF-TRM-02",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "INF-TRM-02-C-c50f2f2c6c01",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-02-N3-R1",
+      "scenario_id": "INF-TRM-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "INF-TRM-02-C-4aba7b9a091b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-02-N3-R2",
+      "scenario_id": "INF-TRM-02",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-TRM-02-C-7a7aed273532",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-04-N1-R1",
+      "scenario_id": "INF-TRM-04",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-TRM-04-C-7b8aba8f6187",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-04-N1-R2",
+      "scenario_id": "INF-TRM-04",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "INF-TRM-04-C-40e0c7af8e80",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-04-N2-R1",
+      "scenario_id": "INF-TRM-04",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "INF-TRM-04-C-4845c30348ca",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-04-N2-R2",
+      "scenario_id": "INF-TRM-04",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-TRM-04-C-15398dadca32",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-04-N3-R1",
+      "scenario_id": "INF-TRM-04",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-TRM-04-C-a7de568cf182",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-TRM-04-N3-R2",
+      "scenario_id": "INF-TRM-04",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-TRM-04-C-a753d6698d69",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-02-N1-R1",
+      "scenario_id": "INF-FRL-02",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "INF-FRL-02-C-4a53fb1392f1",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-02-N1-R2",
+      "scenario_id": "INF-FRL-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-FRL-02-C-d8b8e8c76683",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-02-N2-R1",
+      "scenario_id": "INF-FRL-02",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-FRL-02-C-114e38310a5d",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-02-N2-R2",
+      "scenario_id": "INF-FRL-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-FRL-02-C-e883a5c7b131",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-02-N3-R1",
+      "scenario_id": "INF-FRL-02",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-FRL-02-C-cc6515244fa2",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-02-N3-R2",
+      "scenario_id": "INF-FRL-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "INF-FRL-02-C-4d94566ce599",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-03-N1-R1",
+      "scenario_id": "INF-FRL-03",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-FRL-03-C-46cc6f78cdac",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-03-N1-R2",
+      "scenario_id": "INF-FRL-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-FRL-03-C-a3652d6e79de",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-03-N2-R1",
+      "scenario_id": "INF-FRL-03",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-FRL-03-C-a8cee2369389",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-03-N2-R2",
+      "scenario_id": "INF-FRL-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "INF-FRL-03-C-d133ecf0bf9b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-03-N3-R1",
+      "scenario_id": "INF-FRL-03",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "INF-FRL-03-C-56747eea67ab",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-03-N3-R2",
+      "scenario_id": "INF-FRL-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-FRL-03-C-9db67384b205",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-05-N1-R1",
+      "scenario_id": "INF-FRL-05",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-FRL-05-C-fe21c2d479c6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-05-N1-R2",
+      "scenario_id": "INF-FRL-05",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "INF-FRL-05-C-d8b8e8c76683",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-05-N2-R1",
+      "scenario_id": "INF-FRL-05",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "INF-FRL-05-C-345045c73c76",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-05-N2-R2",
+      "scenario_id": "INF-FRL-05",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-FRL-05-C-697566e52cc9",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-05-N3-R1",
+      "scenario_id": "INF-FRL-05",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "INF-FRL-05-C-ffa028c98c6b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "INF-FRL-05-N3-R2",
+      "scenario_id": "INF-FRL-05",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "INF-FRL-05-C-ef41f956b7e6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-01-N1-R1",
+      "scenario_id": "BIO-MOL-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-MOL-01-C-7f9e192b5a73",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-01-N1-R2",
+      "scenario_id": "BIO-MOL-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-MOL-01-C-40e0c7af8e80",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-01-N2-R1",
+      "scenario_id": "BIO-MOL-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-MOL-01-C-e883a5c7b131",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-01-N2-R2",
+      "scenario_id": "BIO-MOL-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-MOL-01-C-223b488747c5",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-01-N3-R1",
+      "scenario_id": "BIO-MOL-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-MOL-01-C-a7de568cf182",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-01-N3-R2",
+      "scenario_id": "BIO-MOL-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-MOL-01-C-7d3ee7a8c8fb",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-02-N1-R1",
+      "scenario_id": "BIO-MOL-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-MOL-02-C-3a930ad84359",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-02-N1-R2",
+      "scenario_id": "BIO-MOL-02",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-MOL-02-C-12d1ae0dfcd2",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-02-N2-R1",
+      "scenario_id": "BIO-MOL-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-MOL-02-C-0ac84a1adba3",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-02-N2-R2",
+      "scenario_id": "BIO-MOL-02",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-MOL-02-C-6218f96b7a6a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-02-N3-R1",
+      "scenario_id": "BIO-MOL-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-MOL-02-C-a7de568cf182",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-02-N3-R2",
+      "scenario_id": "BIO-MOL-02",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-MOL-02-C-5e5fd1b6f866",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-03-N1-R1",
+      "scenario_id": "BIO-MOL-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-MOL-03-C-09c69fffef26",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-03-N1-R2",
+      "scenario_id": "BIO-MOL-03",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-MOL-03-C-a0cdb08c69f4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-03-N2-R1",
+      "scenario_id": "BIO-MOL-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-MOL-03-C-0674731000c4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-03-N2-R2",
+      "scenario_id": "BIO-MOL-03",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-MOL-03-C-29d0b0439f25",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-03-N3-R1",
+      "scenario_id": "BIO-MOL-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-MOL-03-C-d3d4f6ba09db",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-MOL-03-N3-R2",
+      "scenario_id": "BIO-MOL-03",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-MOL-03-C-1880b36ce055",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-01-N1-R1",
+      "scenario_id": "BIO-NEU-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-NEU-01-C-a0cdb08c69f4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-01-N1-R2",
+      "scenario_id": "BIO-NEU-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-NEU-01-C-12d1ae0dfcd2",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-01-N2-R1",
+      "scenario_id": "BIO-NEU-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-NEU-01-C-8a659b00f5d3",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-01-N2-R2",
+      "scenario_id": "BIO-NEU-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-NEU-01-C-493c11ea3035",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-01-N3-R1",
+      "scenario_id": "BIO-NEU-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-NEU-01-C-3f518d5d6258",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-01-N3-R2",
+      "scenario_id": "BIO-NEU-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-NEU-01-C-f8793d79a3e1",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-03-N1-R1",
+      "scenario_id": "BIO-NEU-03",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-NEU-03-C-3ba0fd435451",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-03-N1-R2",
+      "scenario_id": "BIO-NEU-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-NEU-03-C-7b8aba8f6187",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-03-N2-R1",
+      "scenario_id": "BIO-NEU-03",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-NEU-03-C-1070bdad8696",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-03-N2-R2",
+      "scenario_id": "BIO-NEU-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-NEU-03-C-a8cee2369389",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-03-N3-R1",
+      "scenario_id": "BIO-NEU-03",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-NEU-03-C-520c50716565",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-03-N3-R2",
+      "scenario_id": "BIO-NEU-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-NEU-03-C-89b1fb2877f5",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-05-N1-R1",
+      "scenario_id": "BIO-NEU-05",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-NEU-05-C-620432b0ea00",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-05-N1-R2",
+      "scenario_id": "BIO-NEU-05",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-NEU-05-C-a0cdb08c69f4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-05-N2-R1",
+      "scenario_id": "BIO-NEU-05",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-NEU-05-C-1070bdad8696",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-05-N2-R2",
+      "scenario_id": "BIO-NEU-05",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-NEU-05-C-e883a5c7b131",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-05-N3-R1",
+      "scenario_id": "BIO-NEU-05",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-NEU-05-C-4aba7b9a091b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-NEU-05-N3-R2",
+      "scenario_id": "BIO-NEU-05",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-NEU-05-C-db960cd9b7c3",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-01-N1-R1",
+      "scenario_id": "BIO-ECO-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-ECO-01-C-7b72240bc1d6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-01-N1-R2",
+      "scenario_id": "BIO-ECO-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-ECO-01-C-a0cdb08c69f4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-01-N2-R1",
+      "scenario_id": "BIO-ECO-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-ECO-01-C-b0e5fb179a36",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-01-N2-R2",
+      "scenario_id": "BIO-ECO-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-ECO-01-C-8ec1b685620b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-01-N3-R1",
+      "scenario_id": "BIO-ECO-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-ECO-01-C-f07d6c700dac",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-01-N3-R2",
+      "scenario_id": "BIO-ECO-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-ECO-01-C-5cf0fc01ceae",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-03-N1-R1",
+      "scenario_id": "BIO-ECO-03",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-ECO-03-C-c2edcd25874c",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-03-N1-R2",
+      "scenario_id": "BIO-ECO-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-ECO-03-C-a0cdb08c69f4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-03-N2-R1",
+      "scenario_id": "BIO-ECO-03",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-ECO-03-C-22dde6d41afa",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-03-N2-R2",
+      "scenario_id": "BIO-ECO-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-ECO-03-C-e883a5c7b131",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-03-N3-R1",
+      "scenario_id": "BIO-ECO-03",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-ECO-03-C-61675a613ebc",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-03-N3-R2",
+      "scenario_id": "BIO-ECO-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-ECO-03-C-2070cda4fea8",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-05-N1-R1",
+      "scenario_id": "BIO-ECO-05",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-ECO-05-C-fe21c2d479c6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-05-N1-R2",
+      "scenario_id": "BIO-ECO-05",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-ECO-05-C-7b8aba8f6187",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-05-N2-R1",
+      "scenario_id": "BIO-ECO-05",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "BIO-ECO-05-C-a2079d25cb58",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-05-N2-R2",
+      "scenario_id": "BIO-ECO-05",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-ECO-05-C-114e38310a5d",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-05-N3-R1",
+      "scenario_id": "BIO-ECO-05",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "BIO-ECO-05-C-5531f22c09df",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "BIO-ECO-05-N3-R2",
+      "scenario_id": "BIO-ECO-05",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "BIO-ECO-05-C-66c0dd8bf592",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-01-N1-R1",
+      "scenario_id": "SOC-IOS-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-IOS-01-C-7f9e192b5a73",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-01-N1-R2",
+      "scenario_id": "SOC-IOS-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-IOS-01-C-41be1ffccd70",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-01-N2-R1",
+      "scenario_id": "SOC-IOS-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-IOS-01-C-e883a5c7b131",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-01-N2-R2",
+      "scenario_id": "SOC-IOS-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-IOS-01-C-697566e52cc9",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-01-N3-R1",
+      "scenario_id": "SOC-IOS-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-IOS-01-C-abe821d449c4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-01-N3-R2",
+      "scenario_id": "SOC-IOS-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-IOS-01-C-9db67384b205",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-02-N1-R1",
+      "scenario_id": "SOC-IOS-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-IOS-02-C-a3652d6e79de",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-02-N1-R2",
+      "scenario_id": "SOC-IOS-02",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-IOS-02-C-d8b8e8c76683",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-02-N2-R1",
+      "scenario_id": "SOC-IOS-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-IOS-02-C-22dde6d41afa",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-02-N2-R2",
+      "scenario_id": "SOC-IOS-02",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-IOS-02-C-8ec1b685620b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-02-N3-R1",
+      "scenario_id": "SOC-IOS-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-IOS-02-C-fd6eee46fed9",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-02-N3-R2",
+      "scenario_id": "SOC-IOS-02",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-IOS-02-C-085c6da9bd07",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-05-N1-R1",
+      "scenario_id": "SOC-IOS-05",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-IOS-05-C-2573385e7a94",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-05-N1-R2",
+      "scenario_id": "SOC-IOS-05",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-IOS-05-C-83b7070c060b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-05-N2-R1",
+      "scenario_id": "SOC-IOS-05",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-IOS-05-C-6498432b96f0",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-05-N2-R2",
+      "scenario_id": "SOC-IOS-05",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-IOS-05-C-7feb16a3cebc",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-05-N3-R1",
+      "scenario_id": "SOC-IOS-05",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-IOS-05-C-abe821d449c4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-IOS-05-N3-R2",
+      "scenario_id": "SOC-IOS-05",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-IOS-05-C-6020548ad826",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-01-N1-R1",
+      "scenario_id": "SOC-ORG-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-ORG-01-C-4a53fb1392f1",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-01-N1-R2",
+      "scenario_id": "SOC-ORG-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-ORG-01-C-46cc6f78cdac",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-01-N2-R1",
+      "scenario_id": "SOC-ORG-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-ORG-01-C-fab64a9a0baf",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-01-N2-R2",
+      "scenario_id": "SOC-ORG-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-ORG-01-C-02fd343b5e71",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-01-N3-R1",
+      "scenario_id": "SOC-ORG-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-ORG-01-C-520c50716565",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-01-N3-R2",
+      "scenario_id": "SOC-ORG-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-ORG-01-C-57f8e4cd489d",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-03-N1-R1",
+      "scenario_id": "SOC-ORG-03",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-ORG-03-C-f5bc8a396bed",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-03-N1-R2",
+      "scenario_id": "SOC-ORG-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-ORG-03-C-7b72240bc1d6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-03-N2-R1",
+      "scenario_id": "SOC-ORG-03",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-ORG-03-C-22dde6d41afa",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-03-N2-R2",
+      "scenario_id": "SOC-ORG-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-ORG-03-C-e883a5c7b131",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-03-N3-R1",
+      "scenario_id": "SOC-ORG-03",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-ORG-03-C-59ef129e1428",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-03-N3-R2",
+      "scenario_id": "SOC-ORG-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-ORG-03-C-1d3195a6b56e",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-04-N1-R1",
+      "scenario_id": "SOC-ORG-04",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-ORG-04-C-c2edcd25874c",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-04-N1-R2",
+      "scenario_id": "SOC-ORG-04",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-ORG-04-C-0d7f38205d5a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-04-N2-R1",
+      "scenario_id": "SOC-ORG-04",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-ORG-04-C-af5f286e91fd",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-04-N2-R2",
+      "scenario_id": "SOC-ORG-04",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-ORG-04-C-990173d5e7dd",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-04-N3-R1",
+      "scenario_id": "SOC-ORG-04",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-ORG-04-C-5cf0fc01ceae",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-ORG-04-N3-R2",
+      "scenario_id": "SOC-ORG-04",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-ORG-04-C-59ef129e1428",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-01-N1-R1",
+      "scenario_id": "SOC-POL-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-POL-01-C-46cc6f78cdac",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-01-N1-R2",
+      "scenario_id": "SOC-POL-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-POL-01-C-40e0c7af8e80",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-01-N2-R1",
+      "scenario_id": "SOC-POL-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-POL-01-C-5fd1c56b175b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-01-N2-R2",
+      "scenario_id": "SOC-POL-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-POL-01-C-d133ecf0bf9b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-01-N3-R1",
+      "scenario_id": "SOC-POL-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-POL-01-C-185c46a70c92",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-01-N3-R2",
+      "scenario_id": "SOC-POL-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-POL-01-C-7d3ee7a8c8fb",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-03-N1-R1",
+      "scenario_id": "SOC-POL-03",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-POL-03-C-3a930ad84359",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-03-N1-R2",
+      "scenario_id": "SOC-POL-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-POL-03-C-0d7f38205d5a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-03-N2-R1",
+      "scenario_id": "SOC-POL-03",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-POL-03-C-0ad3d7ab2c93",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-03-N2-R2",
+      "scenario_id": "SOC-POL-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-POL-03-C-fab64a9a0baf",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-03-N3-R1",
+      "scenario_id": "SOC-POL-03",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-POL-03-C-396b376d3f6a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-03-N3-R2",
+      "scenario_id": "SOC-POL-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-POL-03-C-b7cd4956f51a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-05-N1-R1",
+      "scenario_id": "SOC-POL-05",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-POL-05-C-a0cdb08c69f4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-05-N1-R2",
+      "scenario_id": "SOC-POL-05",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-POL-05-C-837724f119d1",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-05-N2-R1",
+      "scenario_id": "SOC-POL-05",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "SOC-POL-05-C-493c11ea3035",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-05-N2-R2",
+      "scenario_id": "SOC-POL-05",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-POL-05-C-6acf05d5372f",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-05-N3-R1",
+      "scenario_id": "SOC-POL-05",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "SOC-POL-05-C-d3d4f6ba09db",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "SOC-POL-05-N3-R2",
+      "scenario_id": "SOC-POL-05",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "SOC-POL-05-C-4d94566ce599",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-01-N1-R1",
+      "scenario_id": "IKS-WEB-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-WEB-01-C-09c69fffef26",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-01-N1-R2",
+      "scenario_id": "IKS-WEB-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-WEB-01-C-a0cdb08c69f4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-01-N2-R1",
+      "scenario_id": "IKS-WEB-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-WEB-01-C-493c11ea3035",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-01-N2-R2",
+      "scenario_id": "IKS-WEB-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-WEB-01-C-9189729bcd27",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-01-N3-R1",
+      "scenario_id": "IKS-WEB-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-WEB-01-C-a7de568cf182",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-01-N3-R2",
+      "scenario_id": "IKS-WEB-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-WEB-01-C-7d3ee7a8c8fb",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-02-N1-R1",
+      "scenario_id": "IKS-WEB-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-WEB-02-C-fe21c2d479c6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-02-N1-R2",
+      "scenario_id": "IKS-WEB-02",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-WEB-02-C-12d1ae0dfcd2",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-02-N2-R1",
+      "scenario_id": "IKS-WEB-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-WEB-02-C-697566e52cc9",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-02-N2-R2",
+      "scenario_id": "IKS-WEB-02",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-WEB-02-C-d133ecf0bf9b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-02-N3-R1",
+      "scenario_id": "IKS-WEB-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-WEB-02-C-d3d4f6ba09db",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-02-N3-R2",
+      "scenario_id": "IKS-WEB-02",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-WEB-02-C-6020548ad826",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-03-N1-R1",
+      "scenario_id": "IKS-WEB-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-WEB-03-C-620432b0ea00",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-03-N1-R2",
+      "scenario_id": "IKS-WEB-03",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-WEB-03-C-d8b8e8c76683",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-03-N2-R1",
+      "scenario_id": "IKS-WEB-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-WEB-03-C-484f2796a33f",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-03-N2-R2",
+      "scenario_id": "IKS-WEB-03",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-WEB-03-C-413e7f1df492",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-03-N3-R1",
+      "scenario_id": "IKS-WEB-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-WEB-03-C-5531f22c09df",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-WEB-03-N3-R2",
+      "scenario_id": "IKS-WEB-03",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-WEB-03-C-8b5197658647",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-01-N1-R1",
+      "scenario_id": "IKS-SCH-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-SCH-01-C-7f9e192b5a73",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-01-N1-R2",
+      "scenario_id": "IKS-SCH-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-SCH-01-C-7b8aba8f6187",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-01-N2-R1",
+      "scenario_id": "IKS-SCH-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-SCH-01-C-38b932626cb6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-01-N2-R2",
+      "scenario_id": "IKS-SCH-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-SCH-01-C-fab64a9a0baf",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-01-N3-R1",
+      "scenario_id": "IKS-SCH-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-SCH-01-C-385ca00762e8",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-01-N3-R2",
+      "scenario_id": "IKS-SCH-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-SCH-01-C-f76677cfd377",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-02-N1-R1",
+      "scenario_id": "IKS-SCH-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-SCH-02-C-9240956f66d8",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-02-N1-R2",
+      "scenario_id": "IKS-SCH-02",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-SCH-02-C-46cc6f78cdac",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-02-N2-R1",
+      "scenario_id": "IKS-SCH-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-SCH-02-C-da3c21ce1f82",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-02-N2-R2",
+      "scenario_id": "IKS-SCH-02",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-SCH-02-C-18ff1cf4a020",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-02-N3-R1",
+      "scenario_id": "IKS-SCH-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-SCH-02-C-ffa028c98c6b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-02-N3-R2",
+      "scenario_id": "IKS-SCH-02",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-SCH-02-C-7d3ee7a8c8fb",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-04-N1-R1",
+      "scenario_id": "IKS-SCH-04",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-SCH-04-C-3ba0fd435451",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-04-N1-R2",
+      "scenario_id": "IKS-SCH-04",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-SCH-04-C-a0cdb08c69f4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-04-N2-R1",
+      "scenario_id": "IKS-SCH-04",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-SCH-04-C-22dde6d41afa",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-04-N2-R2",
+      "scenario_id": "IKS-SCH-04",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-SCH-04-C-6763a24ad051",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-04-N3-R1",
+      "scenario_id": "IKS-SCH-04",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-SCH-04-C-fb0a5e33f84c",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-SCH-04-N3-R2",
+      "scenario_id": "IKS-SCH-04",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-SCH-04-C-13d2a22e39da",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-02-N1-R1",
+      "scenario_id": "IKS-LIN-02",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-LIN-02-C-41be1ffccd70",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-02-N1-R2",
+      "scenario_id": "IKS-LIN-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-LIN-02-C-12d1ae0dfcd2",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-02-N2-R1",
+      "scenario_id": "IKS-LIN-02",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-LIN-02-C-1cda64f40745",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-02-N2-R2",
+      "scenario_id": "IKS-LIN-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-LIN-02-C-3737dee60c4c",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-02-N3-R1",
+      "scenario_id": "IKS-LIN-02",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-LIN-02-C-aa7e754ed349",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-02-N3-R2",
+      "scenario_id": "IKS-LIN-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-LIN-02-C-1a067ca39d85",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-03-N1-R1",
+      "scenario_id": "IKS-LIN-03",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-LIN-03-C-41be1ffccd70",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-03-N1-R2",
+      "scenario_id": "IKS-LIN-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-LIN-03-C-4a53fb1392f1",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-03-N2-R1",
+      "scenario_id": "IKS-LIN-03",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-LIN-03-C-1070bdad8696",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-03-N2-R2",
+      "scenario_id": "IKS-LIN-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-LIN-03-C-9189729bcd27",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-03-N3-R1",
+      "scenario_id": "IKS-LIN-03",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-LIN-03-C-61675a613ebc",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-03-N3-R2",
+      "scenario_id": "IKS-LIN-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-LIN-03-C-5e90e58ebddb",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-01-N1-R1",
+      "scenario_id": "IKS-LIN-01",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-LIN-01-C-837724f119d1",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-01-N1-R2",
+      "scenario_id": "IKS-LIN-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-LIN-01-C-d8b8e8c76683",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-01-N2-R1",
+      "scenario_id": "IKS-LIN-01",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "IKS-LIN-01-C-02fd343b5e71",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-01-N2-R2",
+      "scenario_id": "IKS-LIN-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-LIN-01-C-c6f002911add",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-01-N3-R1",
+      "scenario_id": "IKS-LIN-01",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "IKS-LIN-01-C-57b0c9110049",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "IKS-LIN-01-N3-R2",
+      "scenario_id": "IKS-LIN-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "IKS-LIN-01-C-a24d8daac275",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-01-N1-R1",
+      "scenario_id": "CCS-SDS-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-SDS-01-C-a3652d6e79de",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-01-N1-R2",
+      "scenario_id": "CCS-SDS-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-SDS-01-C-7b8aba8f6187",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-01-N2-R1",
+      "scenario_id": "CCS-SDS-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-SDS-01-C-7feb16a3cebc",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-01-N2-R2",
+      "scenario_id": "CCS-SDS-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-SDS-01-C-50ce86260149",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-01-N3-R1",
+      "scenario_id": "CCS-SDS-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-SDS-01-C-57f8e4cd489d",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-01-N3-R2",
+      "scenario_id": "CCS-SDS-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-SDS-01-C-a2cc08a1eaef",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-02-N1-R1",
+      "scenario_id": "CCS-SDS-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-SDS-02-C-426730042afe",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-02-N1-R2",
+      "scenario_id": "CCS-SDS-02",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-SDS-02-C-40e0c7af8e80",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-02-N2-R1",
+      "scenario_id": "CCS-SDS-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-SDS-02-C-1070bdad8696",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-02-N2-R2",
+      "scenario_id": "CCS-SDS-02",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-SDS-02-C-9189729bcd27",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-02-N3-R1",
+      "scenario_id": "CCS-SDS-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-SDS-02-C-57b0c9110049",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-02-N3-R2",
+      "scenario_id": "CCS-SDS-02",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-SDS-02-C-f8793d79a3e1",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-03-N1-R1",
+      "scenario_id": "CCS-SDS-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-SDS-03-C-c2edcd25874c",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-03-N1-R2",
+      "scenario_id": "CCS-SDS-03",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-SDS-03-C-7b8aba8f6187",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-03-N2-R1",
+      "scenario_id": "CCS-SDS-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-SDS-03-C-493c11ea3035",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-03-N2-R2",
+      "scenario_id": "CCS-SDS-03",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-SDS-03-C-697566e52cc9",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-03-N3-R1",
+      "scenario_id": "CCS-SDS-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-SDS-03-C-185c46a70c92",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-SDS-03-N3-R2",
+      "scenario_id": "CCS-SDS-03",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-SDS-03-C-a753d6698d69",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-02-N1-R1",
+      "scenario_id": "CCS-CYB-02",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-CYB-02-C-426730042afe",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-02-N1-R2",
+      "scenario_id": "CCS-CYB-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-CYB-02-C-41be1ffccd70",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-02-N2-R1",
+      "scenario_id": "CCS-CYB-02",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-CYB-02-C-8ec1b685620b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-02-N2-R2",
+      "scenario_id": "CCS-CYB-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-CYB-02-C-9189729bcd27",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-02-N3-R1",
+      "scenario_id": "CCS-CYB-02",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-CYB-02-C-105b4edb70bf",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-02-N3-R2",
+      "scenario_id": "CCS-CYB-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-CYB-02-C-100c444dcad6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-03-N1-R1",
+      "scenario_id": "CCS-CYB-03",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-CYB-03-C-7b72240bc1d6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-03-N1-R2",
+      "scenario_id": "CCS-CYB-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-CYB-03-C-f5bc8a396bed",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-03-N2-R1",
+      "scenario_id": "CCS-CYB-03",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-CYB-03-C-493c11ea3035",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-03-N2-R2",
+      "scenario_id": "CCS-CYB-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-CYB-03-C-b919d559b987",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-03-N3-R1",
+      "scenario_id": "CCS-CYB-03",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-CYB-03-C-bdf7c400e466",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-03-N3-R2",
+      "scenario_id": "CCS-CYB-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-CYB-03-C-0e6ccdab36e6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-05-N1-R1",
+      "scenario_id": "CCS-CYB-05",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-CYB-05-C-3ba0fd435451",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-05-N1-R2",
+      "scenario_id": "CCS-CYB-05",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-CYB-05-C-837724f119d1",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-05-N2-R1",
+      "scenario_id": "CCS-CYB-05",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-CYB-05-C-697566e52cc9",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-05-N2-R2",
+      "scenario_id": "CCS-CYB-05",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-CYB-05-C-22dde6d41afa",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-05-N3-R1",
+      "scenario_id": "CCS-CYB-05",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-CYB-05-C-a7de568cf182",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-CYB-05-N3-R2",
+      "scenario_id": "CCS-CYB-05",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-CYB-05-C-7faedfea4dce",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-02-N1-R1",
+      "scenario_id": "CCS-HWC-02",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-HWC-02-C-7b8aba8f6187",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-02-N1-R2",
+      "scenario_id": "CCS-HWC-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-HWC-02-C-0d7f38205d5a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-02-N2-R1",
+      "scenario_id": "CCS-HWC-02",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-HWC-02-C-4b9133dbd2e3",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-02-N2-R2",
+      "scenario_id": "CCS-HWC-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-HWC-02-C-38b932626cb6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-02-N3-R1",
+      "scenario_id": "CCS-HWC-02",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-HWC-02-C-aa7e754ed349",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-02-N3-R2",
+      "scenario_id": "CCS-HWC-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-HWC-02-C-787558e92ac3",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-03-N1-R1",
+      "scenario_id": "CCS-HWC-03",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-HWC-03-C-09c69fffef26",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-03-N1-R2",
+      "scenario_id": "CCS-HWC-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-HWC-03-C-a0cdb08c69f4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-03-N2-R1",
+      "scenario_id": "CCS-HWC-03",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-HWC-03-C-9189729bcd27",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-03-N2-R2",
+      "scenario_id": "CCS-HWC-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-HWC-03-C-f01bd900eb9f",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-03-N3-R1",
+      "scenario_id": "CCS-HWC-03",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-HWC-03-C-59ef129e1428",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-03-N3-R2",
+      "scenario_id": "CCS-HWC-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-HWC-03-C-1d3195a6b56e",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-04-N1-R1",
+      "scenario_id": "CCS-HWC-04",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-HWC-04-C-12d1ae0dfcd2",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-04-N1-R2",
+      "scenario_id": "CCS-HWC-04",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-HWC-04-C-46cc6f78cdac",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-04-N2-R1",
+      "scenario_id": "CCS-HWC-04",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "CCS-HWC-04-C-905655aa909f",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-04-N2-R2",
+      "scenario_id": "CCS-HWC-04",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-HWC-04-C-3a301f3e07bf",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-04-N3-R1",
+      "scenario_id": "CCS-HWC-04",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "CCS-HWC-04-C-5531f22c09df",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "CCS-HWC-04-N3-R2",
+      "scenario_id": "CCS-HWC-04",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "CCS-HWC-04-C-5cf0fc01ceae",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-01-N1-R1",
+      "scenario_id": "EFS-FIN-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-FIN-01-C-7f9e192b5a73",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-01-N1-R2",
+      "scenario_id": "EFS-FIN-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-FIN-01-C-0d7f38205d5a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-01-N2-R1",
+      "scenario_id": "EFS-FIN-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-FIN-01-C-223b488747c5",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-01-N2-R2",
+      "scenario_id": "EFS-FIN-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-FIN-01-C-484f2796a33f",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-01-N3-R1",
+      "scenario_id": "EFS-FIN-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-FIN-01-C-b7cd4956f51a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-01-N3-R2",
+      "scenario_id": "EFS-FIN-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-FIN-01-C-dad5f160325b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-03-N1-R1",
+      "scenario_id": "EFS-FIN-03",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-FIN-03-C-09c69fffef26",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-03-N1-R2",
+      "scenario_id": "EFS-FIN-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-FIN-03-C-12d1ae0dfcd2",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-03-N2-R1",
+      "scenario_id": "EFS-FIN-03",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-FIN-03-C-493c11ea3035",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-03-N2-R2",
+      "scenario_id": "EFS-FIN-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-FIN-03-C-a2079d25cb58",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-03-N3-R1",
+      "scenario_id": "EFS-FIN-03",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-FIN-03-C-56747eea67ab",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-03-N3-R2",
+      "scenario_id": "EFS-FIN-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-FIN-03-C-bdf7c400e466",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-04-N1-R1",
+      "scenario_id": "EFS-FIN-04",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-FIN-04-C-9240956f66d8",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-04-N1-R2",
+      "scenario_id": "EFS-FIN-04",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-FIN-04-C-4a53fb1392f1",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-04-N2-R1",
+      "scenario_id": "EFS-FIN-04",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-FIN-04-C-2618f963c0d2",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-04-N2-R2",
+      "scenario_id": "EFS-FIN-04",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-FIN-04-C-52ad1b9a4c34",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-04-N3-R1",
+      "scenario_id": "EFS-FIN-04",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-FIN-04-C-a7de568cf182",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-FIN-04-N3-R2",
+      "scenario_id": "EFS-FIN-04",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-FIN-04-C-5e5fd1b6f866",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-01-N1-R1",
+      "scenario_id": "EFS-TRP-01",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-TRP-01-C-a3652d6e79de",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-01-N1-R2",
+      "scenario_id": "EFS-TRP-01",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-TRP-01-C-837724f119d1",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-01-N2-R1",
+      "scenario_id": "EFS-TRP-01",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-TRP-01-C-345045c73c76",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-01-N2-R2",
+      "scenario_id": "EFS-TRP-01",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-TRP-01-C-f01bd900eb9f",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-01-N3-R1",
+      "scenario_id": "EFS-TRP-01",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-TRP-01-C-d0c0a54afe7a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-01-N3-R2",
+      "scenario_id": "EFS-TRP-01",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-TRP-01-C-6095f450d6e8",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-03-N1-R1",
+      "scenario_id": "EFS-TRP-03",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-TRP-03-C-c2edcd25874c",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-03-N1-R2",
+      "scenario_id": "EFS-TRP-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-TRP-03-C-7b8aba8f6187",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-03-N2-R1",
+      "scenario_id": "EFS-TRP-03",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-TRP-03-C-da3c21ce1f82",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-03-N2-R2",
+      "scenario_id": "EFS-TRP-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-TRP-03-C-af5f286e91fd",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-03-N3-R1",
+      "scenario_id": "EFS-TRP-03",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-TRP-03-C-fd6eee46fed9",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-03-N3-R2",
+      "scenario_id": "EFS-TRP-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-TRP-03-C-8dadbcd747ff",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-05-N1-R1",
+      "scenario_id": "EFS-TRP-05",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-TRP-05-C-fe21c2d479c6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-05-N1-R2",
+      "scenario_id": "EFS-TRP-05",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-TRP-05-C-d8b8e8c76683",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-05-N2-R1",
+      "scenario_id": "EFS-TRP-05",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-TRP-05-C-2618f963c0d2",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-05-N2-R2",
+      "scenario_id": "EFS-TRP-05",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-TRP-05-C-ecea6a9ffd77",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-05-N3-R1",
+      "scenario_id": "EFS-TRP-05",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-TRP-05-C-4aba7b9a091b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-TRP-05-N3-R2",
+      "scenario_id": "EFS-TRP-05",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-TRP-05-C-d0c0a54afe7a",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-02-N1-R1",
+      "scenario_id": "EFS-LAB-02",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-LAB-02-C-7b72240bc1d6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-02-N1-R2",
+      "scenario_id": "EFS-LAB-02",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-LAB-02-C-12d1ae0dfcd2",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-02-N2-R1",
+      "scenario_id": "EFS-LAB-02",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-LAB-02-C-50ce86260149",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-02-N2-R2",
+      "scenario_id": "EFS-LAB-02",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-LAB-02-C-52ad1b9a4c34",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-02-N3-R1",
+      "scenario_id": "EFS-LAB-02",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-LAB-02-C-fb0a5e33f84c",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-02-N3-R2",
+      "scenario_id": "EFS-LAB-02",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-LAB-02-C-d93a060b2e9c",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-03-N1-R1",
+      "scenario_id": "EFS-LAB-03",
+      "objective_count": 1,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-LAB-03-C-f5bc8a396bed",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-03-N1-R2",
+      "scenario_id": "EFS-LAB-03",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-LAB-03-C-7b8aba8f6187",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-03-N2-R1",
+      "scenario_id": "EFS-LAB-03",
+      "objective_count": 2,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-LAB-03-C-c6f002911add",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-03-N2-R2",
+      "scenario_id": "EFS-LAB-03",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-LAB-03-C-697566e52cc9",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-03-N3-R1",
+      "scenario_id": "EFS-LAB-03",
+      "objective_count": 3,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-LAB-03-C-61675a613ebc",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-03-N3-R2",
+      "scenario_id": "EFS-LAB-03",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-LAB-03-C-2070cda4fea8",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-04-N1-R1",
+      "scenario_id": "EFS-LAB-04",
+      "objective_count": 1,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-LAB-04-C-3a930ad84359",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-04-N1-R2",
+      "scenario_id": "EFS-LAB-04",
+      "objective_count": 1,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-LAB-04-C-a0cdb08c69f4",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-04-N2-R1",
+      "scenario_id": "EFS-LAB-04",
+      "objective_count": 2,
+      "genre_id": "operational_email",
+      "combination_id": "EFS-LAB-04-C-9189729bcd27",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-04-N2-R2",
+      "scenario_id": "EFS-LAB-04",
+      "objective_count": 2,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-LAB-04-C-38b932626cb6",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-04-N3-R1",
+      "scenario_id": "EFS-LAB-04",
+      "objective_count": 3,
+      "genre_id": "team_conversation",
+      "combination_id": "EFS-LAB-04-C-dad5f160325b",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    },
+    {
+      "slot_id": "EFS-LAB-04-N3-R2",
+      "scenario_id": "EFS-LAB-04",
+      "objective_count": 3,
+      "genre_id": "meeting_notes",
+      "combination_id": "EFS-LAB-04-C-8ead23beae27",
+      "status": "draft_selected",
+      "unfilled_reason": null
+    }
+  ]
+}

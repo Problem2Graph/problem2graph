@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GraphFormLib application taxonomy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "taxonomy_version",
+    "status",
+    "interpretation",
+    "fields"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "graphformbench.application_taxonomy.v2"
+    },
+    "taxonomy_version": {
+      "const": "taxonomy-v7"
+    },
+    "status": {
+      "const": "fixed_internal_taxonomy"
+    },
+    "interpretation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "task_scope",
+        "assignment_rule",
+        "abstraction_policy",
+        "objective_policy",
+        "grounding_policy",
+        "evaluation_boundary"
+      ],
+      "properties": {
+        "task_scope": {
+          "$ref": "#/$defs/text"
+        },
+        "assignment_rule": {
+          "$ref": "#/$defs/text"
+        },
+        "abstraction_policy": {
+          "$ref": "#/$defs/text"
+        },
+        "objective_policy": {
+          "$ref": "#/$defs/text"
+        },
+        "grounding_policy": {
+          "$ref": "#/$defs/text"
+        },
+        "evaluation_boundary": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "fields": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "$ref": "#/$defs/field"
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenario": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scenario_id",
+        "name",
+        "node_meaning",
+        "edge_meaning",
+        "scope_and_boundaries",
+        "grounding"
+      ],
+      "properties": {
+        "scenario_id": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}-[A-Z]{3}-[0-9]{2}$"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "node_meaning": {
+          "$ref": "#/$defs/text"
+        },
+        "edge_meaning": {
+          "$ref": "#/$defs/text"
+        },
+        "scope_and_boundaries": {
+          "$ref": "#/$defs/text"
+        },
+        "grounding": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "reference",
+              "supports"
+            ],
+            "properties": {
+              "reference": {
+                "$ref": "#/$defs/text"
+              },
+              "supports": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
+        }
+      }
+    },
+    "domain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "domain_id",
+        "name",
+        "definition",
+        "scope_and_boundaries",
+        "grounding",
+        "scenarios"
+      ],
+      "properties": {
+        "domain_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "definition": {
+          "$ref": "#/$defs/text"
+        },
+        "scope_and_boundaries": {
+          "$ref": "#/$defs/text"
+        },
+        "grounding": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "reference",
+              "supports"
+            ],
+            "properties": {
+              "reference": {
+                "$ref": "#/$defs/text"
+              },
+              "supports": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
+        },
+        "scenarios": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/scenario"
+          }
+        }
+      }
+    },
+    "field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "field_id",
+        "name",
+        "definition",
+        "scope_and_boundaries",
+        "grounding",
+        "domains"
+      ],
+      "properties": {
+        "field_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "definition": {
+          "$ref": "#/$defs/text"
+        },
+        "scope_and_boundaries": {
+          "$ref": "#/$defs/text"
+        },
+        "grounding": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "reference",
+              "supports"
+            ],
+            "properties": {
+              "reference": {
+                "$ref": "#/$defs/text"
+              },
+              "supports": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
+        },
+        "domains": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/domain"
+          }
+        }
+      }
+    }
+  }
+}

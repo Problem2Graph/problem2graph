@@ -1,0 +1,83 @@
+{
+  "schema_version": "graphformbench.genre_library.v1",
+  "library_version": "genre-library-v2",
+  "status": "fixed_internal_genres",
+  "shared_interpretation": {
+    "purpose": "Genres specify the communicative form of an operational document. The scenario and selected approved objectives specify its graph meaning and intended decision.",
+    "assignment": "Assign the genre from the principal document form presented to the reader. Use one principal genre per item rather than combining an email wrapper, attached memo, and conversation into one item.",
+    "semantic_invariants": [
+      "Every selected objective must be independently recoverable from the actor's requested, recommended, or adopted decision and desired outcomes.",
+      "Distinguish background problems, constraints, proposed or rejected options, adopted decisions, and incidental consequences.",
+      "Preserve the scenario's node and edge meanings, graph abstraction, evaluated targets, and each selected objective's family, direction, object level, and decision type.",
+      "Every genre may express graph-object selection or graph intervention. Genre does not determine an objective family, direction, decision type, or objective count.",
+      "Use the shared writing and review instructions for semantic completeness, naturalness, and internal-metadata leakage. Do not require graph-theory labels or an explicit answer list in the story."
+    ],
+    "generation_parameters": [
+      "Length budget",
+      "Formality within the genre's natural range",
+      "Urgency when warranted by the scenario",
+      "Concrete author, recipient, and participant identities or roles",
+      "Surface wording and optional formatting details"
+    ],
+    "review": "The Refiner and final verifiers assess genre fidelity against format_conventions and writing_guidelines through the shared pipeline review procedure. Genre records have no validation_rules field, mandatory keyword list, or fixed wording template."
+  },
+  "genres": [
+    {
+      "genre_id": "operational_email",
+      "name": "Operational email",
+      "definition": "A single operational message from one author to specified recipients that communicates a request, recommendation, instruction, or adopted plan together with the context needed to act on it.",
+      "scope_and_boundaries": "Includes messages by researchers, engineers, managers, coordinators, and other domain actors. The principal form is an email addressed to its recipients, even when it contains bullets or short headings. A multi-message exchange belongs to Team conversation; a standalone memo or analytical report without an email form is outside this genre. Generic announcements with no recoverable operational decision are outside this benchmark's use of the genre.",
+      "format_conventions": [
+        "Use a recognizable subject line and a message addressed to the intended recipient or team.",
+        "Present the context and requested or adopted action in readable paragraphs; use bullets when they help organize details.",
+        "A greeting, recipient metadata, and a sign-off may be included where natural; full mail-system headers and attachments are not required.",
+        "Keep one principal sender and one self-contained message rather than quoting a separate conversation or attached document."
+      ],
+      "writing_guidelines": [
+        "Write in the voice of a domain actor communicating with people who need to understand or carry out the decision.",
+        "Make the purpose of the message and desired outcomes clear through operational language, with enough context for a reader outside the organization.",
+        "Connect requested actions to their evaluated targets without converting the message into a list of taxonomy labels.",
+        "Keep background concerns, constraints, and anticipated side effects distinct from the sender's intended goals.",
+        "Choose a degree of formality and urgency appropriate to the setting rather than making every email an executive directive or an emergency."
+      ]
+    },
+    {
+      "genre_id": "team_conversation",
+      "name": "Team conversation",
+      "definition": "A self-contained written exchange among multiple participants who clarify an operational problem and establish a requested, recommended, or agreed course of action through conversational turns.",
+      "scope_and_boundaries": "Includes workplace chat and comparable short team exchanges without requiring a particular platform. The information is conveyed through actual attributed turns, not prose describing a conversation. A single sender's message belongs to Operational email; a condensed record of a meeting belongs to Meeting notes. No interview, argument, or emergency framing is required.",
+      "format_conventions": [
+        "Use multiple turns with clearly attributed speakers and more than one participating speaker.",
+        "Let messages respond to one another so the exchange forms a coherent conversation rather than several unrelated statements.",
+        "Timestamps, handles, channel names, acknowledgments, and brief reactions are optional; no particular platform syntax or fixed turn count is required.",
+        "Present the exchange itself without an external narrator explaining the answer or appending an analytical summary."
+      ],
+      "writing_guidelines": [
+        "Distribute context and decision information naturally across speakers while making the final requested, recommended, or agreed action recoverable from the exchange as a whole.",
+        "Give speakers plausible operational roles and contributions rather than making each speaker recite a different objective label.",
+        "Resolve pronouns and references clearly enough that target entities, relationships, and evaluated populations can be identified.",
+        "If alternatives or disagreements occur, make their disposition clear so an abandoned suggestion is not mistaken for an additional adopted goal.",
+        "Use concise conversational language without artificial confusion, filler exchanges, or mandatory slang and emojis."
+      ]
+    },
+    {
+      "genre_id": "meeting_notes",
+      "name": "Meeting notes",
+      "definition": "A concise written record of an operational meeting that summarizes relevant context and distinguishes discussion, recommendations or decisions, and resulting follow-up actions.",
+      "scope_and_boundaries": "The principal form is a summarized meeting record rather than a verbatim transcript or an author-to-recipient message. Attributed conversational turns belong to Team conversation; a standalone recommendation without meeting proceedings is outside this genre. An agenda that only lists topics without a recoverable decision or request is outside this benchmark's use of the genre.",
+      "format_conventions": [
+        "Use a recognizable meeting-notes form with a short context or meeting identifier and compact entries organized by topic or function.",
+        "Use headings, bullets, or short labeled paragraphs to distinguish relevant discussion, decisions or recommendations, and follow-up actions; exact section names are flexible.",
+        "Include participants or responsible roles where needed to attribute a decision or action. A formal attendee list, exact date, and timestamp are optional.",
+        "Summarize the meeting rather than reproducing a full dialogue or adding a separate explanatory essay."
+      ],
+      "writing_guidelines": [
+        "Record what participants requested, recommended, or agreed and why it matters to the operational task.",
+        "Clearly distinguish an adopted or recommended plan from an unresolved question, rejected proposal, or background observation.",
+        "Keep the desired outcomes and evaluated targets explicit enough to survive the compressed note-taking style.",
+        "Assign ownership or next steps where natural without inventing deadlines, budgets, or additional objectives just to fill a template.",
+        "Use concise, factual language and consistent references to entities, groups, and relationships across entries."
+      ]
+    }
+  ]
+}

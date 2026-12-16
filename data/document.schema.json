@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Problem2Graph problem description and reference graph formulation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "document_id",
+    "scenario_id",
+    "genre_id",
+    "text",
+    "text_sha256",
+    "annotation_sha256",
+    "annotations"
+  ],
+  "properties": {
+    "document_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "scenario_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "genre_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "text_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "annotation_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "annotations": {
+      "title": "GraphFormBench formulation: task contract v2",
+      "description": "Unordered one-to-three structural objective triples.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "node_meaning",
+        "edge_meaning",
+        "objectives"
+      ],
+      "properties": {
+        "node_meaning": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "edge_meaning": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "objectives": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/objective"
+          },
+          "allOf": [
+            {
+              "contains": {
+                "properties": {
+                  "objective_family": {
+                    "const": "reachability"
+                  }
+                },
+                "required": [
+                  "objective_family"
+                ]
+              },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "objective_family": {
+                    "const": "robustness"
+                  }
+                },
+                "required": [
+                  "objective_family"
+                ]
+              },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "objective_family": {
+                    "const": "centrality"
+                  }
+                },
+                "required": [
+                  "objective_family"
+                ]
+              },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "objective_family": {
+                    "const": "density"
+                  }
+                },
+                "required": [
+                  "objective_family"
+                ]
+              },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "objective_family": {
+                    "const": "community_separation"
+                  }
+                },
+                "required": [
+                  "objective_family"
+                ]
+              },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": {
+                "properties": {
+                  "objective_family": {
+                    "const": "path_distance"
+                  }
+                },
+                "required": [
+                  "objective_family"
+                ]
+              },
+              "minContains": 0,
+              "maxContains": 1
+            }
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "objective": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "objective_family",
+        "direction",
+        "decision_type"
+      ],
+      "properties": {
+        "objective_family": {
+          "enum": [
+            "reachability",
+            "robustness",
+            "centrality",
+            "density",
+            "community_separation",
+            "path_distance"
+          ]
+        },
+        "direction": {
+          "enum": [
+            "promote",
+            "reduce"
+          ]
+        },
+        "decision_type": {
+          "enum": [
+            "graph_object_selection",
+            "graph_intervention"
+          ]
+        }
+      }
+    }
+  }
+}

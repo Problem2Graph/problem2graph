@@ -1,0 +1,239 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "library_version",
+    "status",
+    "objective_tuple_fields",
+    "directions",
+    "decision_types",
+    "objective_set_policy",
+    "approved_semantic_rules",
+    "families"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "graphformbench.objective_library.v3"
+    },
+    "library_version": {
+      "const": "objective-library-v3"
+    },
+    "status": {
+      "const": "fixed_objective_core"
+    },
+    "objective_tuple_fields": {
+      "const": [
+        "objective_family",
+        "direction",
+        "decision_type"
+      ]
+    },
+    "directions": {
+      "const": {
+        "promote": "Increase, establish, maximize, or preserve the named structural property.",
+        "reduce": "Decrease, eliminate, minimize, or suppress the named structural property."
+      }
+    },
+    "decision_types": {
+      "const": {
+        "graph_object_selection": "Select an existing graph-supported object or organization without changing the evaluated graph.",
+        "graph_intervention": "Choose an action that changes usable topology or its state under disruption."
+      }
+    },
+    "objective_set_policy": {
+      "const": {
+        "minimum_count": 1,
+        "maximum_count": 3,
+        "unordered": true,
+        "repeated_family_allowed": false
+      }
+    },
+    "approved_semantic_rules": {
+      "const": [
+        "The six structural families retain their mathematical kernels. Each objective contains only objective_family, direction and decision_type.",
+        "Reachability is ordinary path existence; robustness is connectedness under a separately declared further loss; path_distance is shortest unweighted hop length over reachable targets. Disconnection is not longer distance.",
+        "Centrality is topology-based prominence, brokerage or a gateway role of an entity or relation. External attributes alone are not centrality.",
+        "Density is direct relationship abundance relative to possible pairs in the stated context. Community separation compares connectivity within groups with connectivity between groups.",
+        "The decision label follows the effect, not a verb such as choose. Returning an existing supported object, organization or reference case is selection; applying a change to topology or availability, including a counterfactual planning model, is intervention.",
+        "Direction describes the desired structural outcome. A constraint, background fact or incidental consequence is not an additional independently adopted objective.",
+        "A story contains one to three distinct families. Operational details about participants, connections, comparisons and disruptions remain when useful to understand the task; no categorical classification of the evaluated target is required.",
+        "Application possibilities are conditional constructions. References ground abstractions and meanings rather than independent validation of generated documents."
+      ]
+    },
+    "families": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "objective_family_id",
+          "name",
+          "definition",
+          "direction_semantics",
+          "scope_and_boundaries",
+          "grounding"
+        ],
+        "properties": {
+          "objective_family_id": {
+            "enum": [
+              "reachability",
+              "robustness",
+              "centrality",
+              "density",
+              "community_separation",
+              "path_distance"
+            ]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "definition": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "direction_semantics": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "promote",
+              "reduce"
+            ],
+            "properties": {
+              "promote": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "reduce": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          },
+          "scope_and_boundaries": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "grounding": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "reference",
+                "supports"
+              ],
+              "properties": {
+                "reference": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "supports": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "objective_family_id": {
+                "const": "reachability"
+              }
+            },
+            "required": [
+              "objective_family_id"
+            ]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "objective_family_id": {
+                "const": "robustness"
+              }
+            },
+            "required": [
+              "objective_family_id"
+            ]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "objective_family_id": {
+                "const": "centrality"
+              }
+            },
+            "required": [
+              "objective_family_id"
+            ]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "objective_family_id": {
+                "const": "density"
+              }
+            },
+            "required": [
+              "objective_family_id"
+            ]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "objective_family_id": {
+                "const": "community_separation"
+              }
+            },
+            "required": [
+              "objective_family_id"
+            ]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "objective_family_id": {
+                "const": "path_distance"
+              }
+            },
+            "required": [
+              "objective_family_id"
+            ]
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ]
+    }
+  }
+}

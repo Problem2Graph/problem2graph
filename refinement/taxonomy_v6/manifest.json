@@ -1,0 +1,67 @@
+{
+  "snapshot_version": "taxonomy-v6",
+  "status": "fixed_internal_taxonomy",
+  "counts": {
+    "fields": 6,
+    "domains": 18,
+    "scenarios": 54,
+    "objective_uses": 167,
+    "bundles": 106
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 334,
+      "sha256": "34db3f63f775e415f21c29ec272e98a52d3a2ddc14abe3ff3487f915884502ff"
+    },
+    {
+      "path": "application_taxonomy.md",
+      "bytes": 5168,
+      "sha256": "d6713323b48fce597b78a8fa921d6215a8182889bbe2defc583a785d111d7dd5"
+    },
+    {
+      "path": "objective_portfolios.json",
+      "bytes": 309935,
+      "sha256": "58b9120067f8184ad5ce427223089f30175217f2aacdfda525d4fcadaafe5cf6"
+    },
+    {
+      "path": "scenario_details.md",
+      "bytes": 33754,
+      "sha256": "993c84ee1957feb0f3888a813a981e65d062c188b71dfbcb18030b4996a24e8c"
+    },
+    {
+      "path": "story_impact.json",
+      "bytes": 351,
+      "sha256": "7ebcb9576deceabba6f680dbfdbc83d751771b8df35e399e1ee06681a477e789"
+    },
+    {
+      "path": "task_output.schema.json",
+      "bytes": 3402,
+      "sha256": "8a00742bcbdb310308b3ddfa54f781772689e8b6d49ca6374ab701771d678bf4"
+    },
+    {
+      "path": "taxonomy.json",
+      "bytes": 166203,
+      "sha256": "73960e35677624818032c999665a6bc91c2c23578b6048a28bcfb3ee77360589"
+    },
+    {
+      "path": "taxonomy.schema.json",
+      "bytes": 5379,
+      "sha256": "8510b72cad1747b392a373cccf5d1c460bf8e2e7b729bf5bae73d31cd2e021f3"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "tools/build_scope_free.py",
+      "sha256": "2320d0e1fd419ea484e6448de7453cbe406aec4ad951df2d758273336644cac8"
+    },
+    {
+      "path": "refinement/taxonomy_v5/manifest.json",
+      "sha256": "e160be08de7438bf9b55181a40fa4e392c0874235c243cec6dd8e199eb1d65ba"
+    },
+    {
+      "path": "refinement/objective_library_v3/manifest.json",
+      "sha256": "62d310a150ffa6db1be3d1ee8c5470e80d140c609fd024355357fbeeef8a0ae3"
+    }
+  ]
+}

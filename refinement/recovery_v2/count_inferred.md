@@ -1,0 +1,1 @@
+Infer how many independently intended structural objectives the document contains. Return the complete most likely set of one to three objective tuples; no item-specific count is supplied.

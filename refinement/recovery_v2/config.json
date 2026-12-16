@@ -1,0 +1,84 @@
+{
+  "protocol_version": "recovery-protocol-v2",
+  "models": {
+    "luna": {
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "role": "solver",
+      "reasoning": "low",
+      "input_rate": 0.1,
+      "output_rate": 0.5,
+      "cache_rate": 0.01,
+      "write_rate": 0.125
+    },
+    "flash_lite": {
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "role": "solver",
+      "reasoning": "low",
+      "input_rate": 0.3,
+      "output_rate": 2.5,
+      "cache_rate": 0.03,
+      "write_rate": 0.375
+    },
+    "terra": {
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "role": "judge",
+      "reasoning": "medium",
+      "input_rate": 1.0,
+      "output_rate": 5.0,
+      "cache_rate": 0.05,
+      "write_rate": 1.25
+    },
+    "haiku": {
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5",
+      "role": "judge",
+      "reasoning": "medium",
+      "input_rate": 0.1,
+      "output_rate": 0.5,
+      "cache_rate": 0.01,
+      "write_rate": 0.125
+    },
+    "flash": {
+      "provider": "google",
+      "model": "gemini-3.8-flash",
+      "role": "judge",
+      "reasoning": "medium",
+      "input_rate": 0.75,
+      "output_rate": 3.75,
+      "cache_rate": 0.075,
+      "write_rate": 0.9375
+    }
+  },
+  "solvers": [
+    "luna",
+    "flash_lite"
+  ],
+  "judges": [
+    "terra",
+    "haiku",
+    "flash"
+  ],
+  "modes": [
+    "count_hinted",
+    "count_inferred"
+  ],
+  "max_response_tokens": 8192,
+  "sampling_overrides": null,
+  "timeout_seconds": 180,
+  "explicit_transient_http_retries": 2,
+  "content_retries": 0,
+  "formatting_corrections": 0,
+  "tools_enabled": false,
+  "hard_cost_cap": null,
+  "random_seed": 20261105,
+  "pricing_checked_utc": "2026-11-05",
+  "pricing_sources": [
+    "https://developers.openai.com/api/docs/pricing",
+    "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+    "https://aistudio.google.com/docs/pricing"
+  ],
+  "price_scope": "Standard paid text pricing; Google Flash promotional rate through 2026-12-31; Haiku <=100k prompts. No tools. Missing usage is unknown, not zero."
+}

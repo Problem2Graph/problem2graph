@@ -1,0 +1,125 @@
+{
+  "library_version": "objective-library-v3",
+  "tuples": [
+    {
+      "objective_family": "reachability",
+      "direction": "promote",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "reachability",
+      "direction": "promote",
+      "decision_type": "graph_intervention"
+    },
+    {
+      "objective_family": "reachability",
+      "direction": "reduce",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "reachability",
+      "direction": "reduce",
+      "decision_type": "graph_intervention"
+    },
+    {
+      "objective_family": "robustness",
+      "direction": "promote",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "robustness",
+      "direction": "promote",
+      "decision_type": "graph_intervention"
+    },
+    {
+      "objective_family": "robustness",
+      "direction": "reduce",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "robustness",
+      "direction": "reduce",
+      "decision_type": "graph_intervention"
+    },
+    {
+      "objective_family": "centrality",
+      "direction": "promote",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "centrality",
+      "direction": "promote",
+      "decision_type": "graph_intervention"
+    },
+    {
+      "objective_family": "centrality",
+      "direction": "reduce",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "centrality",
+      "direction": "reduce",
+      "decision_type": "graph_intervention"
+    },
+    {
+      "objective_family": "density",
+      "direction": "promote",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "density",
+      "direction": "promote",
+      "decision_type": "graph_intervention"
+    },
+    {
+      "objective_family": "density",
+      "direction": "reduce",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "density",
+      "direction": "reduce",
+      "decision_type": "graph_intervention"
+    },
+    {
+      "objective_family": "community_separation",
+      "direction": "promote",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "community_separation",
+      "direction": "promote",
+      "decision_type": "graph_intervention"
+    },
+    {
+      "objective_family": "community_separation",
+      "direction": "reduce",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "community_separation",
+      "direction": "reduce",
+      "decision_type": "graph_intervention"
+    },
+    {
+      "objective_family": "path_distance",
+      "direction": "promote",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "path_distance",
+      "direction": "promote",
+      "decision_type": "graph_intervention"
+    },
+    {
+      "objective_family": "path_distance",
+      "direction": "reduce",
+      "decision_type": "graph_object_selection"
+    },
+    {
+      "objective_family": "path_distance",
+      "direction": "reduce",
+      "decision_type": "graph_intervention"
+    }
+  ]
+}

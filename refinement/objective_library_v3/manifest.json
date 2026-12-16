@@ -1,0 +1,62 @@
+{
+  "snapshot_version": "objective-library-v3",
+  "status": "fixed_objective_core",
+  "counts": {
+    "objective_families": 6,
+    "objective_tuple_fields": 3,
+    "directions": 2,
+    "decision_types": 2,
+    "compatible_tuples": 24
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 428,
+      "sha256": "c868411a09b986000db0c4552dcfce5fce41524facf58ffaf41d6b6015c2847c"
+    },
+    {
+      "path": "objective_tuple.schema.json",
+      "bytes": 624,
+      "sha256": "0b210b717dc61afe25c4a9a12d2182c70c3dbde407fe8fe1ae50592068471941"
+    },
+    {
+      "path": "objectives.json",
+      "bytes": 8337,
+      "sha256": "103d1b367cb4b7b40b42c4c80828bb02831110ebd417f9a02f914c61721867eb"
+    },
+    {
+      "path": "objectives.md",
+      "bytes": 4490,
+      "sha256": "34eea9b514b458554ec329a8a20d2ebb4325ac7293360e5b2f23825b47cf802d"
+    },
+    {
+      "path": "objectives.schema.json",
+      "bytes": 7292,
+      "sha256": "06e305c2e311cd314e2633277adebe78871fe57becfded5f3fa1d0b836ff0c2d"
+    },
+    {
+      "path": "task_output.schema.json",
+      "bytes": 3402,
+      "sha256": "8a00742bcbdb310308b3ddfa54f781772689e8b6d49ca6374ab701771d678bf4"
+    },
+    {
+      "path": "valid_objective_tuples.json",
+      "bytes": 3198,
+      "sha256": "f36d11d3dab4b24e47eb2fd3c6988df545ee06ee2bf0cc4bd9bf274681c7161b"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "tools/scope_free_contract.py",
+      "sha256": "c6642bfb7a8003712b636427dbb7f7e8359045fb0731953a843b629634978eb5"
+    },
+    {
+      "path": "tools/build_scope_free.py",
+      "sha256": "2320d0e1fd419ea484e6448de7453cbe406aec4ad951df2d758273336644cac8"
+    },
+    {
+      "path": "refinement/objective_library_v2/manifest.json",
+      "sha256": "3d062597570d774dceb068b3bb60c3271b42dba31473a31c036987a5932ad0fb"
+    }
+  ]
+}

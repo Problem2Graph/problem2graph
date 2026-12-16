@@ -1,0 +1,42 @@
+{
+  "schema_version": "graphformbench.genre_snapshot_manifest.v1",
+  "snapshot_version": "genre-library-v2",
+  "status": "fixed_internal_genres",
+  "counts": {
+    "genres": 3,
+    "genre_information_fields": 6
+  },
+  "derived_from": {
+    "version": "genre-library-v1",
+    "manifest": "genre_library_v1/manifest.json",
+    "manifest_sha256": "c9e61be230fefce06a8461e45da1509f2a14014fc4476f4b88219fbd22e19c12"
+  },
+  "approval_basis": "Author chose to retain the previous three genres after reviewing the added Decision memo.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2226,
+      "sha256": "25407e3aca164aad2afb4eea3cf01658823284a5830bd7447d4a90e7ff7f98ce"
+    },
+    {
+      "path": "changes.json",
+      "bytes": 4470,
+      "sha256": "f501f1d376df16115ee1dea65f0b1ad637770c59f110519afa80696ccf8eaab1"
+    },
+    {
+      "path": "genres.json",
+      "bytes": 8131,
+      "sha256": "5156537496997390dfaefb12ddc021db51d8363725e4e10bb3ab666056c3684e"
+    },
+    {
+      "path": "genres.md",
+      "bytes": 7512,
+      "sha256": "7fa17663945efb455d237967583514e9bf175a545df71efeb21ceea65a1a711d"
+    },
+    {
+      "path": "genres.schema.json",
+      "bytes": 5439,
+      "sha256": "97da015be9ff4898ffe629deaf792b3b5fe428e794f58ba9c0dd82f3d9910ddb"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "snapshot_version": "task-contract-v2",
+  "files": [
+    {
+      "path": "task.md",
+      "bytes": 1495,
+      "sha256": "efbc6f5c148ba897fee6569e53c16842d2bd5f86b537d55411277f79ac2b42f4"
+    },
+    {
+      "path": "task_output.schema.json",
+      "bytes": 3402,
+      "sha256": "8a00742bcbdb310308b3ddfa54f781772689e8b6d49ca6374ab701771d678bf4"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "tools/scope_free_contract.py",
+      "sha256": "c6642bfb7a8003712b636427dbb7f7e8359045fb0731953a843b629634978eb5"
+    },
+    {
+      "path": "refinement/objective_library_v3/manifest.json",
+      "sha256": "62d310a150ffa6db1be3d1ee8c5470e80d140c609fd024355357fbeeef8a0ae3"
+    }
+  ]
+}
