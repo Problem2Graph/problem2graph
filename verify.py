@@ -91,22 +91,23 @@ def main():
 
     editorial = load("evidence/editorial-status.json")
     assert editorial["documents_sha256"] == data_hash
-    assert len({r["document_id"] for r in editorial["revised"]}) == 11
+    assert len(editorial["revised"]) == len({r["document_id"] for r in editorial["revised"]}) == 102
     editorial_counts = Counter()
     for revision in editorial["revised"]:
         doc = by_id[revision["document_id"]]
-        assert revision["release_text_sha256"] == doc["text_sha256"] != revision["source_text_sha256"]
+        assert revision["text_sha256"] == doc["text_sha256"] != revision["source_text_sha256"]
         assert revision["annotation_sha256"] == doc["annotation_sha256"]
-        status = revision["exact_text_verification"]
-        assert status in {"pending", "two_model_pass", "two_model_pass_after_report_correction"}
-        if status == "two_model_pass":
-            assert revision["review_report_statuses"] == {"openai": "valid", "google": "valid"}
-        elif status == "two_model_pass_after_report_correction":
-            reports = revision["review_report_statuses"]
-            assert set(reports) == {"openai", "google"}
-            assert set(reports.values()) <= {"valid", "invalid_report"}
-            assert set(revision["report_corrections"]) == {k for k, v in reports.items() if v == "invalid_report"}
-        editorial_counts[status] += 1
+        assert revision["passed"] and revision["editorial"] == "acceptance_eligible"
+        assert revision["status"] == {"openai": "pass", "google": "pass", "luna": "exact", "flash36": "exact"}
+        editorial_counts["two_model_pass"] += 1
+        if "restored_metadata" in revision:
+            assert revision["restored_metadata"] == "input_sha256"
+            editorial_counts["input_checksum_restored"] += 1
+    assert editorial_counts["input_checksum_restored"] == 2
+    prompts = load("refinement/prompts_v1_0_2/manifest.json")
+    assert prompts["version"] == production.VERSION
+    for name, pin in prompts["files"].items():
+        assert digest((production.DIRECTORY / name).read_bytes()) == pin
     human = load("evidence/human-inspection.json")
     assert human["reviewers"] == 3
     assert len(human["sample"]) == 54 and {row["scenario_id"] for row in human["sample"]} == set(scenarios)
@@ -116,7 +117,7 @@ def main():
         assert item["scenario_id"] == doc["scenario_id"]
         assert item["matches_candidate_text"] == (doc["text_sha256"] == item["reviewed_text_sha256"])
     matches = sum(item["matches_candidate_text"] for item in human["sample"])
-    assert matches == 51
+    assert matches == 37
     assert human["ratings"] == {"Naturalness": [43, 10, 1], "Realism": [48, 6, 0],
                                  "Semantic fidelity": [53, 0, 1]}
 

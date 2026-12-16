@@ -15,6 +15,8 @@ Write these temporary outputs outside the bundle when checking its manifest agai
 
 ## Generation and editorial review
 
+The current workflow renders the templates in `refinement/prompts_v1_0_2/`. They clarify how to describe comparative preferences and which connections must survive a disruption. The original templates used for verification remain in `refinement/production_v4/prompts/`. For the original runnable workflow, use [v1.0.1](https://github.com/Problem2Graph/problem2graph/releases/tag/v1.0.1).
+
 The bundle includes the actual production prompt templates and contracts. The offline CLI exposes their rendering, response validation, and two-reviewer disposition. It uses saved or externally obtained responses rather than replaying the lab's service-specific batch and authorization database.
 
 1. **Prepare.** Use `workflow.py prepare` to prepare a scheduled input. The released schedule resolves scenario, objective combination, and genre. The prepared brief includes context, requested action, desired results, and shared working materials. The intended annotation is kept in the input packet.

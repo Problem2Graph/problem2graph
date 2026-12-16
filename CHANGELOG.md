@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.2
+
+- Clarified 102 descriptions while preserving all identifiers, formulations, genres, and taxonomies. We clarified comparisons across groups in 49 descriptions and specified which connections are tested in 70. Seventeen received both changes.
+- Rechecked all 102 edited descriptions with two editorial reviewers and two objective recovery models. Retained earlier results only for identical texts and formulations. See the resource card for version-specific human inspection details.
+- Added guidance for future generation and review on comparing alternatives and describing what must remain connected.
+
 ## v1.0.1
 
 - Renamed GraphFormLib to Problem2Graph. Updated documentation, citation, project links, and display text.

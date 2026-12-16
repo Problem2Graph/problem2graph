@@ -2,7 +2,7 @@
 
 Problem2Graph pairs 324 synthetic problem descriptions grounded in 54 real-world application scenarios with reference graph formulations. Each formulation specifies what nodes and edges represent and records one to three objectives. The collection is intended for exercises in graph formulation and for research on extracting objectives from text.
 
-Browse the [dataset](https://problem2graph.github.io/) or [download v1.0.1](https://github.com/Problem2Graph/problem2graph/releases/download/v1.0.1/problem2graph-v1.0.1.tar.gz). See [the resource card](RESOURCE_CARD.md) for provenance and limits, and [the workflow guide](WORKFLOW.md) for reproduction and extension.
+Browse the [dataset](https://problem2graph.github.io/) or [download v1.0.2](https://github.com/Problem2Graph/problem2graph/releases/download/v1.0.2/problem2graph-v1.0.2.tar.gz). See [the resource card](RESOURCE_CARD.md) for provenance and limits, and [the workflow guide](WORKFLOW.md) for reproduction and extension.
 
 ## Browse offline
 

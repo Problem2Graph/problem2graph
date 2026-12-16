@@ -8,8 +8,8 @@ The Problem2Graph problem descriptions, reference formulations, supported semant
 and explanatory resource documentation are licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Attribution: Fanchen Bu, Soo Yong Lee, and Kijung Shin. 2026. Problem2Graph: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations (version 1.0.1).
-Release: https://github.com/Problem2Graph/problem2graph/releases/tag/v1.0.1. Indicate changes when sharing adaptations.
+Attribution: Fanchen Bu, Soo Yong Lee, and Kijung Shin. 2026. Problem2Graph: A Dataset Pairing Problem Descriptions Grounded in Real-World Scenarios with Graph Formulations (version 1.0.2).
+Release: https://github.com/Problem2Graph/problem2graph/releases/tag/v1.0.2. Indicate changes when sharing adaptations.
 
 ## Code and technical assets
 

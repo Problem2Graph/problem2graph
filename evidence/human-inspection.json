@@ -20,14 +20,14 @@
       "scenario_id": "BIO-ECO-05",
       "reviewed_text_sha256": "7ba3ce63e55389f55640a29e1b53a1a93302378ade1bee6281620488bf013e69",
       "annotation_sha256": "855632de29738d0a59663fa33584b7b0865dfa301a2849981eb2cbab0d55bcc7",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "BIO-MOL-01-N3-R2",
       "scenario_id": "BIO-MOL-01",
       "reviewed_text_sha256": "7b8c2b8eb6e9d6f756f7b505ffcdb9f6319e876ae83d23557978cd87f51a8489",
       "annotation_sha256": "cebcaa306303c50df727c2161e26343d204d95fd63ea5f38f497d29a2f9d91d2",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "BIO-MOL-02-N2-R2",
@@ -55,7 +55,7 @@
       "scenario_id": "BIO-NEU-03",
       "reviewed_text_sha256": "6107efc4ebfe97b81a5acf029089bdc28d9afa31cfa6bfbfc09b1f79633dbff8",
       "annotation_sha256": "1bd2323b259ba9e2013a8918bad6965edbd79f2c223d06ccdcb19a87e29e8545",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "BIO-NEU-05-N2-R1",
@@ -69,7 +69,7 @@
       "scenario_id": "CCS-CYB-02",
       "reviewed_text_sha256": "973ecc939e44edd69ef280977586cea411098df8587c1ea9175dabb9a6ebceef",
       "annotation_sha256": "8644743a180fbbce9d8a8d559db6fc9e6241f02507bcbe00cb7a14ea6a06c0a2",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "CCS-CYB-03-N1-R2",
@@ -90,7 +90,7 @@
       "scenario_id": "CCS-HWC-02",
       "reviewed_text_sha256": "f798f60f5e0120789c34f43b83469051ff4f08a0f868ca200f0d694ce86d8b03",
       "annotation_sha256": "61bf0bf15c572243b7575289e690f556aa2731e03334c13a240ae4726003fa53",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "CCS-HWC-03-N2-R2",
@@ -139,14 +139,14 @@
       "scenario_id": "EFS-FIN-03",
       "reviewed_text_sha256": "b4b52c935409cf54cb546cfbe6d84bac997a846019113c4126692701a0b2f831",
       "annotation_sha256": "39de24a34605396d58d8c3aa4c7f50975864c131c17f0f3a8409641f0a4a03cd",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "EFS-FIN-04-N3-R2",
       "scenario_id": "EFS-FIN-04",
       "reviewed_text_sha256": "97973aa3305705b6edf93354d49cbb99b0aa3bc8f7bc3b9a656bbbe1ae317071",
       "annotation_sha256": "094b4ddf38bb19bce6374e27e5eded808e3d440d314558a74288f69de356784e",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "EFS-LAB-02-N1-R2",
@@ -181,7 +181,7 @@
       "scenario_id": "EFS-TRP-03",
       "reviewed_text_sha256": "f59a423d191583b9434aded243788b0c2efbe6d7a4e5c217b72cd6537408b48f",
       "annotation_sha256": "21e3da9bc3879cb69082b34a92597da8df564d2aabd79a8183959acea8d925c1",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "EFS-TRP-05-N2-R1",
@@ -223,7 +223,7 @@
       "scenario_id": "IKS-SCH-02",
       "reviewed_text_sha256": "957f5317579f94c42c98f2d6ac0e0b5049f89808093ad90b63cd5f8f9f1a4fd7",
       "annotation_sha256": "6050b849694d37d3994b694d452182f3e2699ddf6424e17a10cea3415f73b958",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "IKS-SCH-04-N1-R2",
@@ -272,7 +272,7 @@
       "scenario_id": "INF-ENU-04",
       "reviewed_text_sha256": "582b1ab388e944c5373a674c61e7d3c745523f580268cfdd9ab9f575276e2bb4",
       "annotation_sha256": "18a55632b59b9d147f85a04c9101246e5759faa9463901088139481ac507ab39",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "INF-FRL-02-N2-R2",
@@ -307,7 +307,7 @@
       "scenario_id": "INF-TRM-02",
       "reviewed_text_sha256": "507a84db02a56a16d6a14559b870576df61a311804f19a7b0db2ea3c12c68934",
       "annotation_sha256": "282c7e4020a3d93c2c66c1037cc956ae78ec5229672f9b777416eaab1d691be1",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "INF-TRM-04-N3-R1",
@@ -321,7 +321,7 @@
       "scenario_id": "SOC-IOS-01",
       "reviewed_text_sha256": "bc2952e31c15181dc7ad571cd324d80c5fb35074dbfbdf698bbf8c6420535eca",
       "annotation_sha256": "1009fe2fab9687b4d9c32d5610434064566e074b5697dc38caf250fb1ab7c09f",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "SOC-IOS-02-N2-R1",
@@ -363,14 +363,14 @@
       "scenario_id": "SOC-POL-01",
       "reviewed_text_sha256": "10951c9f3a13dd69541cf4a184189ac2dbc2d3158375e157ec214af4a1e943c8",
       "annotation_sha256": "f61d85cc2342bc5d4650bbe0fe9fb96f0ea1f402b3c9fc8cc65105849023c17f",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "SOC-POL-03-N1-R2",
       "scenario_id": "SOC-POL-03",
       "reviewed_text_sha256": "6e659189e22a052ed6a1a8b670be2c487ec2ef56acbd2b69677098638bbc8470",
       "annotation_sha256": "01c33faf33c5f0e3c65736ac1a2ab360d9891ce34e1b1be8993b10d723b1d91c",
-      "matches_candidate_text": true
+      "matches_candidate_text": false
     },
     {
       "document_id": "SOC-POL-05-N3-R1",

@@ -14,9 +14,9 @@ else:
     import scope_free_contract as sc
 
 ROOT = sc.ROOT
-DIRECTORY = ROOT / 'refinement/production_v4/prompts'
+DIRECTORY = ROOT / 'refinement/prompts_v1_0_2'
 BRIEF_CATALOG = ROOT / 'refinement/production_v1/presentation_briefs.json'
-VERSION = 'production-prompts-v3'
+VERSION = 'problem2graph-1.0.2'
 INPUTS_VERSION = 'production-inputs-v1'
 STANDARD_VERSION = 'story-quality-standard-v2'
 STANDARD = ROOT / 'refinement/story_generation_v2/quality_standard_v2'

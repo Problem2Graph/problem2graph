@@ -1,0 +1,13 @@
+{
+  "version": "problem2graph-1.0.2",
+  "parent_template_sha256": "e90c1a3064c72e40bb3f86690025d74f0edbe078b100bdd5600ecae8dd7f20fa",
+  "files": {
+    "README.md": "177a54e6943cfc57d84fbcaf69b1d46779eaebe21e56908c0d89be9acb65fc42",
+    "final_verifier.md": "5a656388fc8980b7ca90d3b4300525d3cc1bbfb2deceb6baf58d98ae9881bdfa",
+    "paraphraser.md": "10e384407185d5bdc53cc7ea0fbe4cd367928d68a2b4c60baf93af0b9884bf9a",
+    "refiner_repair.md": "473c462d51ee4b74f88d04f48d60863e5f4541f6f91b9ddfc07e462781281b73",
+    "refiner_review.md": "2606cf1282876277bd9101e34c1ac32d000a9920363565d1aca224cd070db37e",
+    "shared.md": "39ffd7a540befec125cd4b0c72ce65924110841eee28adb9a4820d90db2ce590",
+    "writer.md": "7c9ca6b1c2ce6c2140b74ca39e8a6d643001acfc177b2bf008ed93000b34b372"
+  }
+}
